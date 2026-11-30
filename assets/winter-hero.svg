@@ -1,0 +1,504 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" role="img" aria-label="Harshit Baghel - Always write your ideas - Cozy Winter Cabin Pixel Art Banner">
+  <title>HARSHIT BAGHEL — Always write your ideas</title>
+  <defs>
+    <clipPath id="banner-clip">
+      <rect x="0" y="0" width="900" height="280" rx="12" ry="12" />
+    </clipPath>
+    <linearGradient id="night-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B172A" />
+      <stop offset="55%" stop-color="#13233F" />
+      <stop offset="100%" stop-color="#1E3A5F" />
+    </linearGradient>
+    <linearGradient id="lake-ice" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1A355B" />
+      <stop offset="50%" stop-color="#224470" />
+      <stop offset="100%" stop-color="#152B4A" />
+    </linearGradient>
+    <radialGradient id="window-halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FBBF24" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#FBBF24" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <style>
+    .pixel { shape-rendering: crispEdges; }
+
+    @keyframes snowSlow {
+      0% { transform: translate3d(0, -24px, 0); opacity: 0; }
+      10% { opacity: 0.9; }
+      90% { opacity: 0.85; }
+      100% { transform: translate3d(14px, 290px, 0); opacity: 0; }
+    }
+    @keyframes snowMed {
+      0% { transform: translate3d(0, -20px, 0); opacity: 0; }
+      12% { opacity: 0.85; }
+      88% { opacity: 0.8; }
+      100% { transform: translate3d(-16px, 290px, 0); opacity: 0; }
+    }
+    @keyframes snowFast {
+      0% { transform: translate3d(0, -16px, 0); opacity: 0; }
+      10% { opacity: 0.95; }
+      90% { opacity: 0.85; }
+      100% { transform: translate3d(8px, 290px, 0); opacity: 0; }
+    }
+
+    @keyframes smokeRiseA {
+      0% { transform: translate3d(0, 0, 0); opacity: 0.85; }
+      50% { transform: translate3d(6px, -24px, 0); opacity: 0.55; }
+      100% { transform: translate3d(14px, -52px, 0); opacity: 0; }
+    }
+    @keyframes smokeRiseB {
+      0% { transform: translate3d(0, 0, 0); opacity: 0; }
+      15% { opacity: 0.78; }
+      65% { transform: translate3d(8px, -30px, 0); opacity: 0.45; }
+      100% { transform: translate3d(18px, -56px, 0); opacity: 0; }
+    }
+
+    @keyframes windowFlicker {
+      0%, 100% { opacity: 1; }
+      22% { opacity: 0.88; }
+      45% { opacity: 0.96; }
+      68% { opacity: 0.82; }
+      84% { opacity: 0.98; }
+    }
+
+    @keyframes lanternGlow {
+      0%, 100% { opacity: 0.92; }
+      50% { opacity: 0.62; }
+    }
+
+    @keyframes starTwinkle {
+      0%, 100% { opacity: 0.95; }
+      50% { opacity: 0.35; }
+    }
+
+    @keyframes iceShimmer {
+      0%, 100% { opacity: 0.55; transform: translateX(0px); }
+      50% { opacity: 0.85; transform: translateX(3px); }
+    }
+
+    .snow-a { animation: snowSlow 9.5s linear infinite; }
+    .snow-b { animation: snowSlow 11s linear infinite; animation-delay: -4.2s; }
+    .snow-c { animation: snowMed 7.8s linear infinite; animation-delay: -2.1s; }
+    .snow-d { animation: snowMed 8.6s linear infinite; animation-delay: -5.8s; }
+    .snow-e { animation: snowFast 6.4s linear infinite; animation-delay: -1.4s; }
+    .snow-f { animation: snowFast 7.1s linear infinite; animation-delay: -3.9s; }
+
+    .smoke-1 { animation: smokeRiseA 4.2s steps(12, end) infinite; }
+    .smoke-2 { animation: smokeRiseB 4.2s steps(12, end) infinite; animation-delay: -1.4s; }
+    .smoke-3 { animation: smokeRiseB 4.2s steps(12, end) infinite; animation-delay: -2.8s; }
+
+    .win-flicker { animation: windowFlicker 3.6s ease-in-out infinite; }
+    .lantern { animation: lanternGlow 2.4s ease-in-out infinite; }
+    .star-1 { animation: starTwinkle 3.2s ease-in-out infinite; }
+    .star-2 { animation: starTwinkle 4.4s ease-in-out infinite; animation-delay: -1.7s; }
+    .star-3 { animation: starTwinkle 2.8s ease-in-out infinite; animation-delay: -0.9s; }
+    .shimmer { animation: iceShimmer 3.8s ease-in-out infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .snow-a, .snow-b, .snow-c, .snow-d, .snow-e, .snow-f,
+      .smoke-1, .smoke-2, .smoke-3,
+      .win-flicker, .lantern, .star-1, .star-2, .star-3, .shimmer {
+        animation: none !important;
+      }
+    }
+  </style>
+
+  <g clip-path="url(#banner-clip)">
+    <!-- Sky -->
+    <rect x="0" y="0" width="900" height="280" fill="url(#night-sky)" />
+
+    <!-- Subtle stepped pixel sky horizon glow -->
+    <rect class="pixel" x="0" y="156" width="900" height="28" fill="#183052" opacity="0.55" />
+    <rect class="pixel" x="0" y="176" width="900" height="24" fill="#1E3A5F" opacity="0.7" />
+
+    <!-- Pixel Stars -->
+    <g class="pixel">
+      <rect class="star-1" x="72" y="28" width="4" height="4" fill="#BAE6FD" />
+      <rect class="star-2" x="148" y="44" width="3" height="3" fill="#F8FAFC" />
+      <rect class="star-3" x="236" y="22" width="4" height="4" fill="#FDE68A" />
+      <rect class="star-1" x="334" y="38" width="3" height="3" fill="#93C5FD" />
+      <rect class="star-2" x="422" y="24" width="4" height="4" fill="#F8FAFC" />
+      <rect class="star-3" x="498" y="48" width="3" height="3" fill="#BAE6FD" />
+      <rect class="star-1" x="580" y="26" width="4" height="4" fill="#F8FAFC" />
+      <rect class="star-2" x="676" y="34" width="3" height="3" fill="#FDE68A" />
+      <rect class="star-3" x="752" y="20" width="4" height="4" fill="#BAE6FD" />
+      <rect class="star-1" x="854" y="42" width="3" height="3" fill="#F8FAFC" />
+      <rect class="star-2" x="396" y="64" width="3" height="3" fill="#93C5FD" />
+      <rect class="star-3" x="532" y="68" width="3" height="3" fill="#F8FAFC" />
+    </g>
+
+    <!-- Pixel Crescent Moon (upper right) -->
+    <g class="pixel" transform="translate(804, 30)">
+      <rect x="8" y="0" width="16" height="4" fill="#FEF3C7" />
+      <rect x="4" y="4" width="16" height="4" fill="#FEF3C7" />
+      <rect x="0" y="8" width="12" height="16" fill="#FDE68A" />
+      <rect x="12" y="8" width="4" height="4" fill="#FDE68A" />
+      <rect x="12" y="20" width="4" height="4" fill="#FDE68A" />
+      <rect x="4" y="24" width="16" height="4" fill="#FDE68A" />
+      <rect x="8" y="28" width="16" height="4" fill="#FBBF24" />
+    </g>
+
+    <!-- Distant Stepped Pixel Mountains -->
+    <g class="pixel">
+      <!-- Left ridge -->
+      <polygon points="0,196 0,148 48,148 48,136 84,136 84,124 124,124 124,136 160,136 160,152 210,152 210,196" fill="#152A4A" />
+      <rect x="84" y="124" width="40" height="6" fill="#CBD5E1" opacity="0.45" />
+      <rect x="92" y="130" width="24" height="4" fill="#93C5FD" opacity="0.3" />
+      <!-- Center-right ridge -->
+      <polygon points="410,196 410,158 468,158 468,140 520,140 520,122 572,122 572,138 624,138 624,152 700,152 700,132 756,132 756,118 812,118 812,136 864,136 864,150 900,150 900,196" fill="#162D50" />
+      <rect x="520" y="122" width="52" height="6" fill="#E2E8F0" opacity="0.4" />
+      <rect x="756" y="118" width="56" height="6" fill="#E2E8F0" opacity="0.45" />
+      <rect x="768" y="124" width="32" height="4" fill="#93C5FD" opacity="0.3" />
+    </g>
+
+    <!-- Background Pine Forest Silhouette -->
+    <g class="pixel" fill="#1A3A36">
+      <rect x="440" y="168" width="16" height="28" />
+      <rect x="444" y="156" width="8" height="12" />
+      <rect x="472" y="162" width="20" height="34" />
+      <rect x="478" y="150" width="8" height="12" />
+      <rect x="506" y="166" width="18" height="30" />
+      <rect x="712" y="164" width="20" height="32" />
+      <rect x="718" y="152" width="8" height="12" />
+      <rect x="852" y="160" width="24" height="36" />
+      <rect x="860" y="148" width="8" height="12" />
+    </g>
+
+    <!-- Snow-covered shoreline & ground -->
+    <g class="pixel">
+      <rect x="0" y="192" width="900" height="18" fill="#CBD5E1" />
+      <rect x="0" y="190" width="260" height="10" fill="#E2E8F0" />
+      <rect x="0" y="194" width="190" height="12" fill="#F8FAFC" />
+      <rect x="460" y="188" width="440" height="14" fill="#E2E8F0" />
+      <rect x="520" y="184" width="380" height="12" fill="#F8FAFC" />
+      <!-- Curved pixel shoreline steps -->
+      <rect x="190" y="202" width="110" height="6" fill="#CBD5E1" />
+      <rect x="460" y="200" width="140" height="6" fill="#E2E8F0" />
+      <rect x="600" y="196" width="300" height="12" fill="#F8FAFC" />
+      <rect x="680" y="206" width="220" height="6" fill="#CBD5E1" />
+    </g>
+
+    <!-- Frozen Lake -->
+    <g class="pixel">
+      <rect x="0" y="208" width="900" height="72" fill="url(#lake-ice)" />
+      <rect x="0" y="208" width="900" height="4" fill="#3B6998" opacity="0.7" />
+      <rect x="0" y="212" width="240" height="3" fill="#93C5FD" opacity="0.28" />
+      <rect x="610" y="212" width="290" height="3" fill="#93C5FD" opacity="0.28" />
+
+      <!-- Pixel Ice Cracks -->
+      <g fill="#93C5FD" opacity="0.45">
+        <rect x="88" y="226" width="28" height="2" />
+        <rect x="116" y="228" width="16" height="2" />
+        <rect x="132" y="230" width="20" height="2" />
+        <rect x="122" y="224" width="12" height="2" />
+        <rect x="268" y="246" width="36" height="2" />
+        <rect x="304" y="244" width="18" height="2" />
+        <rect x="322" y="242" width="24" height="2" />
+        <rect x="308" y="248" width="16" height="2" />
+        <rect x="742" y="234" width="32" height="2" />
+        <rect x="774" y="236" width="20" height="2" />
+        <rect x="760" y="232" width="12" height="2" />
+        <rect x="412" y="262" width="44" height="2" />
+        <rect x="456" y="260" width="18" height="2" />
+      </g>
+      <g fill="#BAE6FD" opacity="0.35">
+        <rect x="96" y="226" width="12" height="2" />
+        <rect x="282" y="246" width="14" height="2" />
+        <rect x="752" y="234" width="16" height="2" />
+      </g>
+
+      <!-- Warm Amber Window Reflections on Frozen Lake -->
+      <g class="shimmer">
+        <rect x="598" y="224" width="28" height="3" fill="#FBBF24" opacity="0.42" />
+        <rect x="646" y="224" width="24" height="3" fill="#FBBF24" opacity="0.42" />
+        <rect x="602" y="232" width="22" height="3" fill="#F59E0B" opacity="0.34" />
+        <rect x="648" y="232" width="20" height="3" fill="#F59E0B" opacity="0.34" />
+        <rect x="606" y="240" width="18" height="2" fill="#FBBF24" opacity="0.26" />
+        <rect x="650" y="240" width="16" height="2" fill="#FBBF24" opacity="0.26" />
+        <rect x="610" y="248" width="12" height="2" fill="#F59E0B" opacity="0.18" />
+        <rect x="652" y="248" width="12" height="2" fill="#F59E0B" opacity="0.18" />
+        <rect x="562" y="220" width="10" height="2" fill="#FDE68A" opacity="0.35" />
+        <rect x="564" y="226" width="8" height="2" fill="#FBBF24" opacity="0.22" />
+      </g>
+    </g>
+
+    <!-- Wooden Dock on Frozen Lake -->
+    <g class="pixel" transform="translate(474, 198)">
+      <!-- Dock Support Posts -->
+      <rect x="4" y="10" width="6" height="22" fill="#432818" />
+      <rect x="34" y="10" width="6" height="24" fill="#432818" />
+      <rect x="64" y="10" width="6" height="22" fill="#432818" />
+      <!-- Horizontal Beam -->
+      <rect x="0" y="8" width="84" height="4" fill="#5C3A21" />
+      <!-- Planks -->
+      <rect x="0" y="4" width="14" height="4" fill="#7C4D2B" />
+      <rect x="16" y="4" width="14" height="4" fill="#8D5A36" />
+      <rect x="32" y="4" width="14" height="4" fill="#7C4D2B" />
+      <rect x="48" y="4" width="14" height="4" fill="#8D5A36" />
+      <rect x="64" y="4" width="18" height="4" fill="#7C4D2B" />
+      <!-- Snow patches on dock -->
+      <rect x="4" y="2" width="10" height="2" fill="#F8FAFC" />
+      <rect x="36" y="2" width="12" height="2" fill="#E2E8F0" />
+      <rect x="66" y="2" width="14" height="2" fill="#F8FAFC" />
+      <!-- Dock bollard post with tiny snow cap -->
+      <rect x="2" y="-6" width="6" height="10" fill="#5C3A21" />
+      <rect x="2" y="-8" width="6" height="2" fill="#F8FAFC" />
+    </g>
+
+    <!-- Left Foreground Snow-Capped Pixel Pine Trees -->
+    <g class="pixel">
+      <!-- Tree 1 (far left, tall) -->
+      <g transform="translate(18, 92)">
+        <rect x="22" y="88" width="10" height="20" fill="#432818" />
+        <rect x="24" y="88" width="4" height="20" fill="#5C3A21" />
+        <!-- Bottom tier -->
+        <rect x="4" y="68" width="46" height="20" fill="#1B4332" />
+        <rect x="8" y="64" width="38" height="8" fill="#2D6A4F" />
+        <rect x="4" y="68" width="14" height="4" fill="#F8FAFC" />
+        <rect x="36" y="68" width="14" height="4" fill="#E2E8F0" />
+        <!-- Mid tier -->
+        <rect x="10" y="44" width="34" height="20" fill="#1B4332" />
+        <rect x="14" y="40" width="26" height="8" fill="#2D6A4F" />
+        <rect x="10" y="44" width="12" height="4" fill="#F8FAFC" />
+        <rect x="32" y="44" width="12" height="4" fill="#F8FAFC" />
+        <!-- Upper tier -->
+        <rect x="16" y="20" width="22" height="20" fill="#2D6A4F" />
+        <rect x="20" y="12" width="14" height="12" fill="#2D6A4F" />
+        <rect x="24" y="4" width="6" height="10" fill="#40916C" />
+        <rect x="24" y="0" width="6" height="6" fill="#F8FAFC" />
+        <rect x="18" y="16" width="18" height="4" fill="#F8FAFC" />
+      </g>
+
+      <!-- Tree 2 (left inner, medium) -->
+      <g transform="translate(78, 128)">
+        <rect x="16" y="56" width="8" height="16" fill="#432818" />
+        <rect x="2" y="40" width="36" height="16" fill="#1B4332" />
+        <rect x="6" y="36" width="28" height="6" fill="#2D6A4F" />
+        <rect x="2" y="40" width="10" height="4" fill="#F8FAFC" />
+        <rect x="28" y="40" width="10" height="4" fill="#E2E8F0" />
+        <rect x="8" y="20" width="24" height="16" fill="#2D6A4F" />
+        <rect x="8" y="20" width="10" height="4" fill="#F8FAFC" />
+        <rect x="24" y="20" width="8" height="4" fill="#F8FAFC" />
+        <rect x="14" y="6" width="12" height="14" fill="#2D6A4F" />
+        <rect x="17" y="0" width="6" height="8" fill="#F8FAFC" />
+      </g>
+    </g>
+
+    <!-- Cozy Wooden Cabin (right-center) -->
+    <g transform="translate(556, 98)">
+      <!-- Subtle warm aura behind cabin windows -->
+      <ellipse cx="74" cy="70" rx="54" ry="26" fill="url(#window-halo)" />
+
+      <!-- Chimney & Rising Pixel Smoke -->
+      <g class="pixel">
+        <!-- Smoke puffs -->
+        <g class="smoke-1">
+          <rect x="104" y="-12" width="8" height="8" fill="#CBD5E1" />
+          <rect x="108" y="-16" width="8" height="8" fill="#E2E8F0" />
+        </g>
+        <g class="smoke-2">
+          <rect x="102" y="-10" width="10" height="8" fill="#94A3B8" />
+          <rect x="106" y="-14" width="8" height="8" fill="#CBD5E1" />
+        </g>
+        <g class="smoke-3">
+          <rect x="106" y="-8" width="8" height="6" fill="#CBD5E1" />
+          <rect x="110" y="-12" width="6" height="6" fill="#E2E8F0" />
+        </g>
+
+        <!-- Stone Chimney -->
+        <rect x="98" y="2" width="18" height="36" fill="#475569" />
+        <rect x="100" y="4" width="6" height="6" fill="#64748B" />
+        <rect x="108" y="10" width="6" height="6" fill="#64748B" />
+        <rect x="100" y="18" width="6" height="6" fill="#334155" />
+        <rect x="96" y="0" width="22" height="4" fill="#F8FAFC" />
+
+        <!-- Cabin Roof (stepped pixel gable) -->
+        <rect x="52" y="12" width="32" height="6" fill="#432818" />
+        <rect x="40" y="18" width="56" height="6" fill="#5C3A21" />
+        <rect x="28" y="24" width="80" height="6" fill="#5C3A21" />
+        <rect x="16" y="30" width="104" height="6" fill="#432818" />
+        <rect x="4" y="36" width="128" height="8" fill="#432818" />
+
+        <!-- Heavy Snow Blanket on Roof -->
+        <rect x="50" y="8" width="36" height="6" fill="#F8FAFC" />
+        <rect x="38" y="14" width="60" height="6" fill="#F8FAFC" />
+        <rect x="24" y="20" width="88" height="6" fill="#E2E8F0" />
+        <rect x="12" y="26" width="112" height="6" fill="#F8FAFC" />
+        <rect x="0" y="32" width="136" height="6" fill="#F8FAFC" />
+        <rect x="0" y="38" width="136" height="4" fill="#BAE6FD" />
+        <!-- Roof icicles -->
+        <rect x="6" y="42" width="3" height="6" fill="#BAE6FD" />
+        <rect x="24" y="42" width="3" height="4" fill="#93C5FD" />
+        <rect x="54" y="42" width="3" height="5" fill="#BAE6FD" />
+        <rect x="98" y="42" width="3" height="6" fill="#BAE6FD" />
+        <rect x="124" y="42" width="3" height="4" fill="#93C5FD" />
+
+        <!-- Log Cabin Walls -->
+        <rect x="12" y="44" width="112" height="50" fill="#7C4D2B" />
+        <!-- Horizontal log grooves -->
+        <rect x="12" y="52" width="112" height="2" fill="#5C3A21" />
+        <rect x="12" y="60" width="112" height="2" fill="#5C3A21" />
+        <rect x="12" y="68" width="112" height="2" fill="#5C3A21" />
+        <rect x="12" y="76" width="112" height="2" fill="#5C3A21" />
+        <rect x="12" y="84" width="112" height="2" fill="#5C3A21" />
+        <!-- Corner log ends -->
+        <rect x="8" y="46" width="4" height="46" fill="#432818" />
+        <rect x="124" y="46" width="4" height="46" fill="#432818" />
+        <!-- Snow drift base -->
+        <rect x="6" y="90" width="124" height="6" fill="#F8FAFC" />
+
+        <!-- Wooden Front Door (left side of cabin) -->
+        <rect x="20" y="58" width="18" height="34" fill="#432818" />
+        <rect x="22" y="60" width="14" height="30" fill="#5C3A21" />
+        <rect x="32" y="74" width="3" height="4" fill="#FBBF24" />
+        <!-- Porch Lantern -->
+        <rect x="4" y="56" width="6" height="2" fill="#334155" />
+        <rect class="lantern" x="4" y="58" width="6" height="8" fill="#FBBF24" />
+        <rect class="lantern" x="5" y="60" width="4" height="4" fill="#FEF3C7" />
+
+        <!-- Warm Glowing Cabin Window 1 -->
+        <rect x="46" y="56" width="26" height="24" fill="#432818" />
+        <g class="win-flicker">
+          <rect x="48" y="58" width="22" height="20" fill="#F59E0B" />
+          <rect x="50" y="60" width="18" height="16" fill="#FBBF24" />
+          <rect x="52" y="62" width="14" height="10" fill="#FEF3C7" />
+        </g>
+        <!-- Window 1 mullions -->
+        <rect x="58" y="58" width="2" height="20" fill="#432818" />
+        <rect x="48" y="67" width="22" height="2" fill="#432818" />
+        <rect x="44" y="80" width="30" height="3" fill="#F8FAFC" />
+
+        <!-- Warm Glowing Cabin Window 2 -->
+        <rect x="86" y="56" width="26" height="24" fill="#432818" />
+        <g class="win-flicker">
+          <rect x="88" y="58" width="22" height="20" fill="#F59E0B" />
+          <rect x="90" y="60" width="18" height="16" fill="#FBBF24" />
+          <rect x="92" y="62" width="14" height="10" fill="#FEF3C7" />
+        </g>
+        <!-- Window 2 mullions -->
+        <rect x="98" y="58" width="2" height="20" fill="#432818" />
+        <rect x="88" y="67" width="22" height="2" fill="#432818" />
+        <rect x="84" y="80" width="30" height="3" fill="#F8FAFC" />
+      </g>
+    </g>
+
+    <!-- Right Foreground Snow-Capped Pixel Pine Trees -->
+    <g class="pixel">
+      <!-- Tree 3 (beside cabin) -->
+      <g transform="translate(724, 114)">
+        <rect x="18" y="64" width="8" height="18" fill="#432818" />
+        <rect x="2" y="48" width="40" height="16" fill="#1B4332" />
+        <rect x="6" y="44" width="32" height="6" fill="#2D6A4F" />
+        <rect x="2" y="48" width="12" height="4" fill="#F8FAFC" />
+        <rect x="30" y="48" width="12" height="4" fill="#F8FAFC" />
+        <rect x="8" y="28" width="28" height="16" fill="#2D6A4F" />
+        <rect x="8" y="28" width="10" height="4" fill="#F8FAFC" />
+        <rect x="26" y="28" width="10" height="4" fill="#E2E8F0" />
+        <rect x="14" y="10" width="16" height="18" fill="#2D6A4F" />
+        <rect x="18" y="0" width="8" height="10" fill="#F8FAFC" />
+      </g>
+
+      <!-- Tree 4 (far right, tall) -->
+      <g transform="translate(788, 86)">
+        <rect x="24" y="92" width="12" height="22" fill="#432818" />
+        <rect x="26" y="92" width="4" height="22" fill="#5C3A21" />
+        <rect x="4" y="70" width="52" height="22" fill="#1B4332" />
+        <rect x="10" y="66" width="40" height="8" fill="#2D6A4F" />
+        <rect x="4" y="70" width="16" height="4" fill="#F8FAFC" />
+        <rect x="40" y="70" width="16" height="4" fill="#F8FAFC" />
+        <rect x="10" y="46" width="40" height="20" fill="#1B4332" />
+        <rect x="14" y="42" width="32" height="8" fill="#2D6A4F" />
+        <rect x="10" y="46" width="14" height="4" fill="#F8FAFC" />
+        <rect x="36" y="46" width="14" height="4" fill="#E2E8F0" />
+        <rect x="18" y="22" width="24" height="20" fill="#2D6A4F" />
+        <rect x="22" y="10" width="16" height="14" fill="#2D6A4F" />
+        <rect x="26" y="0" width="8" height="12" fill="#F8FAFC" />
+        <rect x="20" y="16" width="20" height="4" fill="#F8FAFC" />
+      </g>
+    </g>
+
+    <!-- Gently Falling Pixel Snowflakes (3 depth layers, behind text plaque for crisp legibility) -->
+    <g class="pixel">
+      <g class="snow-a" fill="#F8FAFC">
+        <rect x="44" y="0" width="3" height="3" />
+        <rect x="192" y="18" width="4" height="4" />
+        <rect x="348" y="6" width="3" height="3" />
+        <rect x="518" y="24" width="4" height="4" />
+        <rect x="684" y="10" width="3" height="3" />
+        <rect x="836" y="28" width="4" height="4" />
+      </g>
+      <g class="snow-b" fill="#BAE6FD">
+        <rect x="112" y="12" width="3" height="3" />
+        <rect x="274" y="2" width="4" height="4" />
+        <rect x="446" y="20" width="3" height="3" />
+        <rect x="614" y="8" width="3" height="3" />
+        <rect x="768" y="26" width="4" height="4" />
+      </g>
+      <g class="snow-c" fill="#F8FAFC">
+        <rect x="84" y="4" width="4" height="4" />
+        <rect x="242" y="32" width="3" height="3" />
+        <rect x="392" y="14" width="4" height="4" />
+        <rect x="560" y="4" width="3" height="3" />
+        <rect x="722" y="18" width="4" height="4" />
+        <rect x="874" y="8" width="3" height="3" />
+      </g>
+      <g class="snow-d" fill="#93C5FD">
+        <rect x="164" y="22" width="3" height="3" />
+        <rect x="318" y="10" width="3" height="3" />
+        <rect x="484" y="28" width="4" height="4" />
+        <rect x="648" y="16" width="3" height="3" />
+        <rect x="802" y="4" width="3" height="3" />
+      </g>
+      <g class="snow-e" fill="#F8FAFC">
+        <rect x="26" y="14" width="4" height="4" />
+        <rect x="218" y="6" width="3" height="3" />
+        <rect x="418" y="22" width="4" height="4" />
+        <rect x="594" y="12" width="4" height="4" />
+        <rect x="748" y="2" width="3" height="3" />
+      </g>
+      <g class="snow-f" fill="#E2E8F0">
+        <rect x="136" y="8" width="3" height="3" />
+        <rect x="364" y="24" width="3" height="3" />
+        <rect x="536" y="14" width="4" height="4" />
+        <rect x="698" y="28" width="3" height="3" />
+        <rect x="858" y="16" width="4" height="4" />
+      </g>
+    </g>
+
+    <!-- Typography Plaque Area (Left-Center over deep sky, clear of trees and unobstructed by snow) -->
+    <g transform="translate(150, 62)">
+      <!-- Subtle frost-navy pixel frame backing for ultra-crisp legibility -->
+      <rect class="pixel" x="0" y="0" width="366" height="114" rx="6" fill="#0B172A" fill-opacity="0.72" stroke="#3B6998" stroke-width="1.5" stroke-opacity="0.7" />
+      <!-- Pixel corner accents in warm amber -->
+      <rect class="pixel" x="-1" y="-1" width="5" height="5" fill="#FBBF24" />
+      <rect class="pixel" x="362" y="-1" width="5" height="5" fill="#FBBF24" />
+      <rect class="pixel" x="-1" y="110" width="5" height="5" fill="#FBBF24" />
+      <rect x="362" y="110" width="5" height="5" fill="#FBBF24" class="pixel" />
+
+      <text x="24" y="26" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="11" font-weight="600" letter-spacing="2.5" fill="#93C5FD">
+        @HARSHITBAGHEL420
+      </text>
+
+      <!-- Pixel shadow + crisp main name -->
+      <text x="26" y="62" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="30" font-weight="800" letter-spacing="1.5" fill="#091220">
+        HARSHIT BAGHEL
+      </text>
+      <text x="24" y="60" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="30" font-weight="800" letter-spacing="1.5" fill="#F8FAFC">
+        HARSHIT BAGHEL
+      </text>
+
+      <!-- Warm amber pixel accent bar -->
+      <rect class="pixel" x="24" y="72" width="72" height="3" fill="#FBBF24" />
+      <rect class="pixel" x="102" y="72" width="14" height="3" fill="#2D6A4F" />
+      <rect class="pixel" x="122" y="72" width="6" height="3" fill="#93C5FD" />
+
+      <text x="24" y="96" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="14" font-weight="600" letter-spacing="0.4" fill="#FBBF24">
+        "Always write your ideas"
+      </text>
+    </g>
+
+    <!-- Subtle inner border frame in winter frost blue -->
+    <rect x="0.75" y="0.75" width="898.5" height="278.5" rx="11.5" ry="11.5" fill="none" stroke="#3B6998" stroke-width="1.5" stroke-opacity="0.75" />
+  </g>
+</svg>

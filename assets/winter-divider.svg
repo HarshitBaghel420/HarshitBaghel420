@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 90" width="900" height="90" role="img" aria-label="Minimalist Winter Cabin Pixel Art Section Divider">
+  <title>Winter Cabin Divider</title>
+  <defs>
+    <clipPath id="divider-clip">
+      <rect x="0" y="0" width="900" height="90" rx="8" ry="8" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .pixel { shape-rendering: crispEdges; }
+
+    @keyframes divSnowA {
+      0% { transform: translate3d(0, -10px, 0); opacity: 0; }
+      15% { opacity: 0.9; }
+      85% { opacity: 0.85; }
+      100% { transform: translate3d(8px, 96px, 0); opacity: 0; }
+    }
+    @keyframes divSnowB {
+      0% { transform: translate3d(0, -10px, 0); opacity: 0; }
+      15% { opacity: 0.8; }
+      85% { opacity: 0.75; }
+      100% { transform: translate3d(-8px, 96px, 0); opacity: 0; }
+    }
+    @keyframes divSmoke {
+      0% { transform: translate3d(0, 0, 0); opacity: 0.8; }
+      55% { transform: translate3d(4px, -10px, 0); opacity: 0.45; }
+      100% { transform: translate3d(8px, -22px, 0); opacity: 0; }
+    }
+    @keyframes divGlow {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.78; }
+    }
+
+    .ds-1 { animation: divSnowA 6.8s linear infinite; }
+    .ds-2 { animation: divSnowA 7.4s linear infinite; animation-delay: -3.1s; }
+    .ds-3 { animation: divSnowB 6.2s linear infinite; animation-delay: -1.6s; }
+    .ds-4 { animation: divSnowB 8.0s linear infinite; animation-delay: -4.5s; }
+    .d-smoke-a { animation: divSmoke 3.4s steps(8, end) infinite; }
+    .d-smoke-b { animation: divSmoke 3.4s steps(8, end) infinite; animation-delay: -1.7s; }
+    .d-win { animation: divGlow 3s ease-in-out infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .ds-1, .ds-2, .ds-3, .ds-4, .d-smoke-a, .d-smoke-b, .d-win {
+        animation: none !important;
+      }
+    }
+  </style>
+
+  <g clip-path="url(#divider-clip)">
+    <!-- Deep Navy Background (#1D3557) -->
+    <rect x="0" y="0" width="900" height="90" fill="#1D3557" />
+
+    <!-- Subtle Night Stars -->
+    <g class="pixel" fill="#93C5FD" opacity="0.6">
+      <rect x="76" y="18" width="2" height="2" />
+      <rect x="194" y="28" width="2" height="2" />
+      <rect x="312" y="16" width="2" height="2" fill="#FDE68A" />
+      <rect x="578" y="20" width="2" height="2" />
+      <rect x="692" y="14" width="2" height="2" fill="#F8FAFC" />
+      <rect x="818" y="26" width="2" height="2" />
+    </g>
+
+    <!-- Minimalist Horizontal Frost Horizon Rules -->
+    <g class="pixel">
+      <rect x="28" y="68" width="324" height="2" fill="#3B6998" opacity="0.6" />
+      <rect x="548" y="68" width="324" height="2" fill="#3B6998" opacity="0.6" />
+      <!-- Dashed pixel snow accents along horizon -->
+      <rect x="120" y="66" width="12" height="2" fill="#BAE6FD" opacity="0.5" />
+      <rect x="240" y="66" width="8" height="2" fill="#F8FAFC" opacity="0.6" />
+      <rect x="652" y="66" width="8" height="2" fill="#F8FAFC" opacity="0.6" />
+      <rect x="768" y="66" width="12" height="2" fill="#BAE6FD" opacity="0.5" />
+    </g>
+
+    <!-- Snow Drift Center Base -->
+    <g class="pixel">
+      <rect x="364" y="66" width="172" height="6" fill="#E2E8F0" />
+      <rect x="378" y="64" width="144" height="4" fill="#F8FAFC" />
+      <rect x="352" y="68" width="196" height="4" fill="#CBD5E1" opacity="0.7" />
+    </g>
+
+    <!-- Left Tiny Pixel Pine Tree -->
+    <g class="pixel" transform="translate(384, 34)">
+      <rect x="7" y="24" width="4" height="6" fill="#432818" />
+      <rect x="1" y="18" width="16" height="6" fill="#1B4332" />
+      <rect x="3" y="12" width="12" height="6" fill="#2D6A4F" />
+      <rect x="5" y="6" width="8" height="6" fill="#2D6A4F" />
+      <rect x="7" y="2" width="4" height="4" fill="#F8FAFC" />
+      <rect x="1" y="18" width="4" height="2" fill="#F8FAFC" />
+      <rect x="13" y="18" width="4" height="2" fill="#F8FAFC" />
+    </g>
+
+    <!-- Right Tiny Pixel Pine Tree -->
+    <g class="pixel" transform="translate(496, 36)">
+      <rect x="6" y="22" width="4" height="6" fill="#432818" />
+      <rect x="1" y="16" width="14" height="6" fill="#1B4332" />
+      <rect x="3" y="10" width="10" height="6" fill="#2D6A4F" />
+      <rect x="5" y="4" width="6" height="6" fill="#2D6A4F" />
+      <rect x="6" y="0" width="4" height="4" fill="#F8FAFC" />
+      <rect x="1" y="16" width="4" height="2" fill="#F8FAFC" />
+      <rect x="11" y="16" width="4" height="2" fill="#F8FAFC" />
+    </g>
+
+    <!-- Tiny Center Snow-Covered Pixel Cabin -->
+    <g class="pixel" transform="translate(422, 26)">
+      <!-- Rising chimney smoke -->
+      <rect class="d-smoke-a" x="34" y="-4" width="4" height="4" fill="#CBD5E1" />
+      <rect class="d-smoke-b" x="36" y="-2" width="4" height="4" fill="#E2E8F0" />
+
+      <!-- Chimney -->
+      <rect x="32" y="2" width="6" height="12" fill="#475569" />
+      <rect x="31" y="0" width="8" height="2" fill="#F8FAFC" />
+
+      <!-- Pitched Roof + Snow -->
+      <rect x="18" y="6" width="16" height="3" fill="#5C3A21" />
+      <rect x="12" y="9" width="28" height="3" fill="#5C3A21" />
+      <rect x="6" y="12" width="40" height="3" fill="#432818" />
+      <rect x="0" y="15" width="52" height="3" fill="#432818" />
+      <!-- Snow layer -->
+      <rect x="16" y="4" width="20" height="3" fill="#F8FAFC" />
+      <rect x="10" y="7" width="32" height="3" fill="#F8FAFC" />
+      <rect x="4" y="10" width="44" height="3" fill="#E2E8F0" />
+      <rect x="-2" y="13" width="56" height="3" fill="#F8FAFC" />
+
+      <!-- Cabin Body -->
+      <rect x="4" y="18" width="44" height="20" fill="#7C4D2B" />
+      <rect x="4" y="24" width="44" height="2" fill="#5C3A21" />
+      <rect x="4" y="31" width="44" height="2" fill="#5C3A21" />
+
+      <!-- Door -->
+      <rect x="10" y="24" width="8" height="14" fill="#432818" />
+      <rect x="16" y="30" width="2" height="2" fill="#FBBF24" />
+
+      <!-- Glowing Warm Amber Windows -->
+      <g class="d-win">
+        <rect x="24" y="22" width="8" height="8" fill="#432818" />
+        <rect x="25" y="23" width="6" height="6" fill="#FBBF24" />
+        <rect x="26" y="24" width="4" height="4" fill="#FEF3C7" />
+
+        <rect x="36" y="22" width="8" height="8" fill="#432818" />
+        <rect x="37" y="23" width="6" height="6" fill="#FBBF24" />
+        <rect x="38" y="24" width="4" height="4" fill="#FEF3C7" />
+      </g>
+    </g>
+
+    <!-- Falling Pixel Snow -->
+    <g class="pixel">
+      <g class="ds-1" fill="#F8FAFC">
+        <rect x="64" y="0" width="3" height="3" />
+        <rect x="218" y="4" width="2" height="2" />
+        <rect x="372" y="2" width="3" height="3" />
+        <rect x="530" y="6" width="3" height="3" />
+        <rect x="688" y="2" width="2" height="2" />
+        <rect x="832" y="4" width="3" height="3" />
+      </g>
+      <g class="ds-2" fill="#BAE6FD">
+        <rect x="136" y="2" width="2" height="2" />
+        <rect x="296" y="6" width="3" height="3" />
+        <rect x="454" y="0" width="2" height="2" />
+        <rect x="614" y="4" width="3" height="3" />
+        <rect x="768" y="2" width="2" height="2" />
+      </g>
+      <g class="ds-3" fill="#F8FAFC">
+        <rect x="98" y="4" width="2" height="2" />
+        <rect x="256" y="0" width="3" height="3" />
+        <rect x="414" y="6" width="2" height="2" />
+        <rect x="572" y="2" width="3" height="3" />
+        <rect x="728" y="6" width="2" height="2" />
+        <rect x="866" y="0" width="3" height="3" />
+      </g>
+      <g class="ds-4" fill="#93C5FD">
+        <rect x="172" y="6" width="2" height="2" />
+        <rect x="334" y="2" width="2" height="2" />
+        <rect x="488" y="4" width="3" height="3" />
+        <rect x="646" y="0" width="2" height="2" />
+        <rect x="802" y="6" width="2" height="2" />
+      </g>
+    </g>
+
+    <!-- Subtle Frost Border -->
+    <rect x="0.5" y="0.5" width="899" height="89" rx="7.5" ry="7.5" fill="none" stroke="#3B6998" stroke-width="1" stroke-opacity="0.55" />
+  </g>
+</svg>
