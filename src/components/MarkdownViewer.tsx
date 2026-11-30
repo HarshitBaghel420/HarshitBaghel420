@@ -1,11 +1,22 @@
 import { useState } from 'react';
 import { Check, Copy, Download, FileCode2 } from 'lucide-react';
 import readmeRaw from '../../README.md?raw';
+import workflowRaw from '../../.github/workflows/update-winter-stats.yml?raw';
+import statsScriptRaw from '../../scripts/update-winter-stats.mjs?raw';
 import heroSvgRaw from '../../assets/winter-hero.svg?raw';
 import dividerSvgRaw from '../../assets/winter-divider.svg?raw';
+import statsSvgRaw from '../../assets/winter-stats.svg?raw';
+import activitySvgRaw from '../../assets/winter-activity-graph.svg?raw';
 import { copyTextToClipboard, downloadTextFile } from '../utils/fileActions';
 
-type FileKey = 'readme' | 'hero' | 'divider';
+type FileKey =
+  | 'readme'
+  | 'workflow'
+  | 'script'
+  | 'hero'
+  | 'stats'
+  | 'activity'
+  | 'divider';
 
 const FILES: Record<
   FileKey,
@@ -17,11 +28,35 @@ const FILES: Record<
     mime: 'text/markdown;charset=utf-8',
     content: readmeRaw,
   },
+  workflow: {
+    path: '.github/workflows/update-winter-stats.yml',
+    downloadName: 'update-winter-stats.yml',
+    mime: 'text/yaml;charset=utf-8',
+    content: workflowRaw,
+  },
+  script: {
+    path: 'scripts/update-winter-stats.mjs',
+    downloadName: 'update-winter-stats.mjs',
+    mime: 'text/javascript;charset=utf-8',
+    content: statsScriptRaw,
+  },
   hero: {
     path: 'assets/winter-hero.svg',
     downloadName: 'winter-hero.svg',
     mime: 'image/svg+xml',
     content: heroSvgRaw,
+  },
+  stats: {
+    path: 'assets/winter-stats.svg',
+    downloadName: 'winter-stats.svg',
+    mime: 'image/svg+xml',
+    content: statsSvgRaw,
+  },
+  activity: {
+    path: 'assets/winter-activity-graph.svg',
+    downloadName: 'winter-activity-graph.svg',
+    mime: 'image/svg+xml',
+    content: activitySvgRaw,
   },
   divider: {
     path: 'assets/winter-divider.svg',
@@ -99,7 +134,11 @@ export function MarkdownViewer() {
       <div className="overflow-hidden rounded-xl border border-[#3B6998]/55 bg-[#0D1117]">
         {/* File selector bar */}
         <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#3B6998]/40 bg-[#13233F] px-4 py-2.5">
-          <div role="tablist" aria-label="Deliverable files" className="flex items-center gap-1.5">
+          <div
+            role="tablist"
+            aria-label="Deliverable files"
+            className="flex flex-wrap items-center gap-1.5"
+          >
             {(Object.keys(FILES) as FileKey[]).map((key) => {
               const isSelected = selectedFile === key;
               return (

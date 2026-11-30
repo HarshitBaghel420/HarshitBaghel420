@@ -1,0 +1,43 @@
+name: Update Winter Stats & Activity Graph
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/update-winter-stats.mjs"
+      - ".github/workflows/update-winter-stats.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  update-winter-svgs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Generate winter-stats.svg & winter-activity-graph.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: node scripts/update-winter-stats.mjs
+
+      - name: Commit updated SVG cards if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/winter-stats.svg assets/winter-activity-graph.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update winter stats and activity graph SVGs"
+            git push
+          fi

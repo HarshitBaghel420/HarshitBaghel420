@@ -2,6 +2,17 @@ import { CheckCircle2, XCircle } from 'lucide-react';
 import readmeRaw from '../../README.md?raw';
 import heroSvgRaw from '../../assets/winter-hero.svg?raw';
 import dividerSvgRaw from '../../assets/winter-divider.svg?raw';
+import statsSvgRaw from '../../assets/winter-stats.svg?raw';
+import activitySvgRaw from '../../assets/winter-activity-graph.svg?raw';
+import cardTabpulseDescRaw from '../../assets/card-tabpulse-desc.svg?raw';
+import cardTabpulseImgRaw from '../../assets/card-tabpulse-img.svg?raw';
+import cardRotoscopeImgRaw from '../../assets/card-rotoscope-img.svg?raw';
+import cardRotoscopeDescRaw from '../../assets/card-rotoscope-desc.svg?raw';
+import cardNl2sqlDescRaw from '../../assets/card-nl2sql-desc.svg?raw';
+import cardNl2sqlImgRaw from '../../assets/card-nl2sql-img.svg?raw';
+import cardMentalHealthRaw from '../../assets/card-mental-health.svg?raw';
+import cardDailyNotebookRaw from '../../assets/card-daily-notebook.svg?raw';
+import cardPortfolioRaw from '../../assets/card-portfolio.svg?raw';
 import { auditKitCompliance, WINTER_PALETTE } from '../data/profileKit';
 
 const SWATCHES = [
@@ -19,6 +30,19 @@ export function ComplianceChecklist() {
     readme: readmeRaw,
     heroSvg: heroSvgRaw,
     dividerSvg: dividerSvgRaw,
+    cardSvgs: {
+      'card-tabpulse-desc.svg': cardTabpulseDescRaw,
+      'card-tabpulse-img.svg': cardTabpulseImgRaw,
+      'card-rotoscope-img.svg': cardRotoscopeImgRaw,
+      'card-rotoscope-desc.svg': cardRotoscopeDescRaw,
+      'card-nl2sql-desc.svg': cardNl2sqlDescRaw,
+      'card-nl2sql-img.svg': cardNl2sqlImgRaw,
+      'card-mental-health.svg': cardMentalHealthRaw,
+      'card-daily-notebook.svg': cardDailyNotebookRaw,
+      'card-portfolio.svg': cardPortfolioRaw,
+      'winter-stats.svg': statsSvgRaw,
+      'winter-activity-graph.svg': activitySvgRaw,
+    },
   });
 
   return (
@@ -31,7 +55,7 @@ export function ComplianceChecklist() {
           Specification &amp; Publish Checklist
         </h1>
         <p className="mt-1 text-sm text-[#CBD5E1]">
-          Automated checks against your winter-cabin theme rules and GitHub repository deployment steps.
+          Automated checks against your winter-cabin theme rules, curved SVG cards, and GitHub Action analytics setup.
         </p>
       </div>
 
@@ -109,23 +133,45 @@ export function ComplianceChecklist() {
         </h2>
         <ol className="list-decimal list-inside space-y-2 text-sm text-[#E2E8F0]">
           <li>
-            Ensure your special profile repository{' '}
+            Commit <span className="font-mono text-[#93C5FD]">README.md</span>,{' '}
+            the <span className="font-mono text-[#93C5FD]">assets/</span>{' '}
+            directory,{' '}
+            <span className="font-mono text-[#93C5FD]">
+              scripts/update-winter-stats.mjs
+            </span>
+            , and{' '}
+            <span className="font-mono text-[#93C5FD]">
+              .github/workflows/update-winter-stats.yml
+            </span>{' '}
+            to{' '}
             <span className="font-mono text-[#FBBF24]">
               HarshitBaghel420/HarshitBaghel420
+            </span>
+            .
+          </li>
+          <li>
+            In GitHub repository Settings → Actions → General, verify Workflow
+            permissions allow{' '}
+            <span className="font-mono text-[#93C5FD]">
+              Read and write permissions
             </span>{' '}
-            exists on GitHub.
+            so the action can commit updated stats SVGs.
           </li>
           <li>
-            Place <span className="font-mono text-[#93C5FD]">README.md</span> at
-            the repository root and place{' '}
-            <span className="font-mono text-[#93C5FD]">winter-hero.svg</span>{' '}
+            Trigger{' '}
+            <span className="font-mono text-[#FBBF24]">
+              Update Winter Stats &amp; Activity Graph
+            </span>{' '}
+            once from the Actions tab (or wait for the 12-hour schedule) to
+            sync live contribution numbers into{' '}
+            <span className="font-mono text-[#93C5FD]">
+              assets/winter-stats.svg
+            </span>{' '}
             and{' '}
-            <span className="font-mono text-[#93C5FD]">winter-divider.svg</span>{' '}
-            inside <span className="font-mono text-[#93C5FD]">assets/</span>.
-          </li>
-          <li>
-            Commit and push to <span className="font-mono text-[#93C5FD]">main</span>{' '}
-            so GitHub renders the animated SVGs and stats cards on your profile page.
+            <span className="font-mono text-[#93C5FD]">
+              assets/winter-activity-graph.svg
+            </span>
+            .
           </li>
         </ol>
       </div>

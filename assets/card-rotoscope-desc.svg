@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 270" width="430" height="270" role="img" aria-label="Rotoscope">
+  <rect x="1" y="1" width="428" height="268" rx="18" ry="18" fill="#13233F" stroke="#3B6998" stroke-width="1.5" />
+
+  <!-- Subtle corner snow pixel detail -->
+  <rect x="394" y="20" width="4" height="4" fill="#BAE6FD" opacity="0.55" />
+  <rect x="402" y="28" width="3" height="3" fill="#93C5FD" opacity="0.4" />
+
+  <text x="28" y="38" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.2" fill="#93C5FD">
+    02 · COMPUTER VISION
+  </text>
+
+  <text x="28" y="68" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="20" font-weight="700" fill="#FBBF24">
+    Rotoscope
+  </text>
+
+  <!-- Accent rule -->
+  <rect x="28" y="80" width="54" height="3" rx="1.5" fill="#FBBF24" />
+  <rect x="88" y="80" width="14" height="3" rx="1.5" fill="#2D6A4F" />
+
+  <text x="28" y="108" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="14" fill="#E2E8F0">Stylized silhouette and rotoscope filter</text>
+  <text x="28" y="132" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="14" fill="#E2E8F0">that transforms portraits and video frames</text>
+  <text x="28" y="156" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="14" fill="#E2E8F0">into bold two-tone graphic keyframes with</text>
+  <text x="28" y="180" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="14" fill="#E2E8F0">clean contrast thresholding and edge flow.</text>
+
+  <line x1="28" y1="220" x2="402" y2="220" stroke="#3B6998" stroke-opacity="0.38" stroke-width="1" />
+
+  <text x="28" y="244" font-family="'JetBrains Mono', monospace" font-size="11.5" fill="#BAE6FD">
+    Python · OpenCV
+  </text>
+  
+  <text x="402" y="244" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="600" fill="#FBBF24">
+    Rotoscope -&gt;
+  </text>
+</svg>

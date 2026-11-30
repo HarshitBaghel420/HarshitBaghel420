@@ -6,7 +6,7 @@
 
 <div align="center">
   <a href="https://github.com/HarshitBaghel420">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=FBBF24&center=true&vCenter=true&width=640&lines=Always+write+your+ideas;Building+AI+%26+Full-Stack+Software;NL2SQL+%7C+NLP+%7C+TypeScript+%7C+Next.js" alt="Always write your ideas" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=FBBF24&center=true&vCenter=true&width=640&lines=Always+write+your+ideas;Building+AI+%26+Full-Stack+Software;TabPulse+%7C+Rotoscope+%7C+NL2SQL+%7C+Next.js" alt="Always write your ideas" />
   </a>
 </div>
 
@@ -27,24 +27,17 @@
 
 <br />
 
-### Cabin Log — About
+### Cabin Log — Intro
 
 ```yaml
 name: Harshit Baghel
 handle: "@HarshitBaghel420"
 motto: "Always write your ideas"
 focus:
-  - Applied NLP & Machine Learning
-  - NL2SQL & Data Engineering
-  - Full-Stack Web Apps (TypeScript / Next.js)
-currently_building:
-  - Intelligent Data Dictionary Agent
-  - daily-notebook
+  - Browser Tools & Systems (TabPulse / Brouser_Buddy)
+  - Computer Vision & Creative Pipelines (Rotoscope)
+  - Applied NLP, NL2SQL & Full-Stack Web Apps
 ```
-
-<div align="center">
-  <img src="./assets/winter-divider.svg" alt="Winter cabin divider" width="100%" />
-</div>
 
 ### Tech Stack
 
@@ -54,63 +47,73 @@ currently_building:
 | **AI / ML & Databases** | <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,postgres,sqlite&theme=dark" alt="PyTorch, TensorFlow, PostgreSQL, SQLite" /> |
 | **Tools & OS** | <img src="https://skillicons.dev/icons?i=git,linux,vscode&theme=dark" alt="Git, Linux, VS Code" /> |
 
-<div align="center">
-  <img src="./assets/winter-divider.svg" alt="Winter cabin divider" width="100%" />
-</div>
+---
 
 ### Featured Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/itsHarshDabas/Mental-Health-Detection-Model">Mental-Health-Detection-Model</a></h4>
-      <p>AI-powered NLP model to detect early indicators of anxiety and depression from text.</p>
-      <p><sub><strong>Stack:</strong> Jupyter Notebook · ★ 5</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/itsHarshDabas/Intelligent-Data-Dictionary-Agent">Intelligent-Data-Dictionary-Agent</a></h4>
-      <p>Full-stack NL2SQL app to connect enterprise databases, generate data docs, and query in plain English.</p>
-      <p><sub><strong>Stack:</strong> Python · ★ 2</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/HarshitBaghel420/daily-notebook">daily-notebook</a></h4>
-      <p>Daily life tracker app designed to capture habits, notes, and everyday reflections.</p>
-      <p><sub><strong>Stack:</strong> TypeScript</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://portfolio-lovat-xi-2ueo7qkxry.vercel.app/">Personal Portfolio</a></h4>
-      <p>Personal web portfolio showcasing projects, engineering notes, and interactive builds.</p>
-      <p><sub><strong>Stack:</strong> Next.js / Vercel</sub></p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/HarshitBaghel420/Brouser_Buddy">
+    <img src="./assets/card-tabpulse-desc.svg" alt="TabPulse (Brouser_Buddy) — description" width="48%" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/HarshitBaghel420/Brouser_Buddy">
+    <img src="./assets/card-tabpulse-img.svg" alt="TabPulse (Brouser_Buddy) — preview" width="48%" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/HarshitBaghel420/Rotoscope">
+    <img src="./assets/card-rotoscope-img.svg" alt="Rotoscope — preview" width="48%" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/HarshitBaghel420/Rotoscope">
+    <img src="./assets/card-rotoscope-desc.svg" alt="Rotoscope — description" width="48%" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/itsHarshDabas/Intelligent-Data-Dictionary-Agent">
+    <img src="./assets/card-nl2sql-desc.svg" alt="Intelligent-Data-Dictionary-Agent — description" width="48%" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/itsHarshDabas/Intelligent-Data-Dictionary-Agent">
+    <img src="./assets/card-nl2sql-img.svg" alt="Intelligent-Data-Dictionary-Agent — preview" width="48%" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/itsHarshDabas/Mental-Health-Detection-Model">
+    <img src="./assets/card-mental-health.svg" alt="Mental-Health-Detection-Model" width="32%" />
+  </a>
+  <a href="https://github.com/HarshitBaghel420/daily-notebook">
+    <img src="./assets/card-daily-notebook.svg" alt="daily-notebook" width="32%" />
+  </a>
+  <a href="https://portfolio-lovat-xi-2ueo7qkxry.vercel.app/">
+    <img src="./assets/card-portfolio.svg" alt="Personal Portfolio" width="32%" />
+  </a>
+</p>
+
+---
+
+### GitHub Winter Analytics
+
+<p align="center">
+  <img src="./assets/winter-stats.svg" alt="Harshit Baghel Winter Summary & Top Languages" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./assets/winter-activity-graph.svg" alt="Harshit Baghel 30-Day Contribution Activity Graph" width="100%" />
+</p>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=HarshitBaghel420&background=13233F&border=3B6998&border_radius=18&stroke=3B6998&ring=FBBF24&fire=F59E0B&currStreakLabel=FBBF24&sideLabels=E2E8F0&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=93C5FD" alt="Harshit Baghel GitHub Streak" />
+</div>
+
+<br />
 
 <div align="center">
   <img src="./assets/winter-divider.svg" alt="Winter cabin divider" width="100%" />
 </div>
-
-### GitHub Winter Analytics
-
-<div align="center">
-  <img height="168" src="https://github-readme-stats.vercel.app/api?username=HarshitBaghel420&show_icons=true&bg_color=13233F&border_color=3B6998&title_color=FBBF24&text_color=E2E8F0&icon_color=93C5FD&hide_border=false" alt="Harshit Baghel GitHub Stats" />
-  <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HarshitBaghel420&layout=compact&bg_color=13233F&border_color=3B6998&title_color=FBBF24&text_color=E2E8F0&hide_border=false" alt="Harshit Baghel Top Languages" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=HarshitBaghel420&background=13233F&border=3B6998&stroke=3B6998&ring=FBBF24&fire=F59E0B&currStreakLabel=FBBF24&sideLabels=E2E8F0&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=93C5FD&bg_color=13233F&border_color=3B6998&title_color=FBBF24&text_color=E2E8F0" alt="Harshit Baghel GitHub Streak" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=HarshitBaghel420&bg_color=13233F&border_color=3B6998&color=E2E8F0&line=FBBF24&point=BAE6FD&area=true&area_color=2D6A4F&title_color=FBBF24&text_color=E2E8F0&hide_border=false" alt="Harshit Baghel Activity Graph" width="100%" />
-</div>
-
-<br />
 
 <div align="center">
   <sub><em>"Always write your ideas"</em> — HARSHIT BAGHEL (<a href="https://github.com/HarshitBaghel420">@HarshitBaghel420</a>)</sub>

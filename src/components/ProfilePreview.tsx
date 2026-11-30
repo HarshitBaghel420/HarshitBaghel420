@@ -1,20 +1,30 @@
 import { useEffect, useState } from 'react';
-import { ExternalLink, Star } from 'lucide-react';
+import { ExternalLink } from 'lucide-react';
 import heroSvgUrl from '../../assets/winter-hero.svg';
 import dividerSvgUrl from '../../assets/winter-divider.svg';
+import cardTabpulseDescUrl from '../../assets/card-tabpulse-desc.svg';
+import cardTabpulseImgUrl from '../../assets/card-tabpulse-img.svg';
+import cardRotoscopeImgUrl from '../../assets/card-rotoscope-img.svg';
+import cardRotoscopeDescUrl from '../../assets/card-rotoscope-desc.svg';
+import cardNl2sqlDescUrl from '../../assets/card-nl2sql-desc.svg';
+import cardNl2sqlImgUrl from '../../assets/card-nl2sql-img.svg';
+import cardMentalHealthUrl from '../../assets/card-mental-health.svg';
+import cardDailyNotebookUrl from '../../assets/card-daily-notebook.svg';
+import cardPortfolioUrl from '../../assets/card-portfolio.svg';
 import {
   ABOUT_YAML,
-  FEATURED_PROJECTS,
+  COMPACT_PROJECTS,
   PROFILE_INFO,
   SOCIAL_LINKS,
   TECH_STACK,
+  ZIGZAG_PROJECTS,
 } from '../data/profileKit';
 import { WinterStatsCards } from './WinterStatsCards';
 
 const TYPING_LINES = [
   'Always write your ideas',
   'Building AI & Full-Stack Software',
-  'NL2SQL | NLP | TypeScript | Next.js',
+  'TabPulse | Rotoscope | NL2SQL | Next.js',
 ];
 
 const TECH_ABBR: Record<string, { code: string; accent: string }> = {
@@ -31,6 +41,21 @@ const TECH_ABBR: Record<string, { code: string; accent: string }> = {
   git: { code: 'Gt', accent: '#F59E0B' },
   linux: { code: 'Lx', accent: '#E2E8F0' },
   vscode: { code: 'VS', accent: '#93C5FD' },
+};
+
+const ZIGZAG_ASSETS: Record<string, { desc: string; img: string }> = {
+  tabpulse: { desc: cardTabpulseDescUrl, img: cardTabpulseImgUrl },
+  rotoscope: { desc: cardRotoscopeDescUrl, img: cardRotoscopeImgUrl },
+  'intelligent-data-dictionary-agent': {
+    desc: cardNl2sqlDescUrl,
+    img: cardNl2sqlImgUrl,
+  },
+};
+
+const COMPACT_ASSETS: Record<string, string> = {
+  'mental-health-detection-model': cardMentalHealthUrl,
+  'daily-notebook': cardDailyNotebookUrl,
+  'personal-portfolio': cardPortfolioUrl,
 };
 
 export function ProfilePreview() {
@@ -98,16 +123,16 @@ export function ProfilePreview() {
           </p>
         </div>
         <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-[#93C5FD] font-mono">
-          <span className="whitespace-nowrap">3 Deliverables</span>
+          <span className="whitespace-nowrap">Curvy SVG Cards</span>
           <span aria-hidden="true">·</span>
-          <span className="whitespace-nowrap">4 Featured Projects</span>
+          <span className="whitespace-nowrap">3 Zigzag Rows + 3 Compact</span>
           <span aria-hidden="true">·</span>
-          <span className="whitespace-nowrap">13 Stack Tools</span>
+          <span className="whitespace-nowrap">1 End Divider</span>
         </div>
       </div>
 
       {/* GitHub Markdown Canvas */}
-      <div className="rounded-xl border border-[#3B6998]/60 bg-[#0D1117] p-5 sm:p-8 shadow-xl">
+      <div className="rounded-2xl border border-[#3B6998]/60 bg-[#0D1117] p-5 sm:p-8 shadow-xl">
         <div className="mb-4 flex flex-wrap items-center justify-between gap-2 border-b border-[#3B6998]/25 pb-3 text-xs text-[#93C5FD]">
           <span className="font-mono whitespace-nowrap">
             HarshitBaghel420 / README.md
@@ -118,7 +143,7 @@ export function ProfilePreview() {
         </div>
 
         <div className="space-y-8">
-          {/* 1. Hero SVG Banner */}
+          {/* 1. Top Hero SVG Banner */}
           <div className="overflow-hidden rounded-xl">
             <img
               src={heroSvgUrl}
@@ -152,7 +177,7 @@ export function ProfilePreview() {
                   target="_blank"
                   rel="noopener noreferrer"
                   style={{ backgroundColor: link.badgeColor }}
-                  className={`inline-flex items-center gap-2 rounded px-3.5 py-2 font-mono text-xs font-semibold tracking-wider uppercase border border-[#3B6998]/45 transition-transform hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FBBF24] ${
+                  className={`inline-flex items-center gap-2 rounded-md px-3.5 py-2 font-mono text-xs font-semibold tracking-wider uppercase border border-[#3B6998]/45 transition-transform hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FBBF24] ${
                     isAmber ? 'text-[#13233F]' : 'text-[#F8FAFC]'
                   }`}
                 >
@@ -163,31 +188,22 @@ export function ProfilePreview() {
             })}
           </div>
 
-          {/* 4. Cabin Log — About YAML */}
+          {/* 4. Cabin Log — Intro YAML */}
           <div className="space-y-3">
             <h2 className="font-display text-lg font-semibold text-[#F8FAFC] border-b border-[#3B6998]/30 pb-2">
-              Cabin Log — About
+              Cabin Log — Intro
             </h2>
-            <pre className="overflow-x-auto rounded-lg border border-[#3B6998]/45 bg-[#13233F] p-4 font-mono text-xs leading-relaxed text-[#E2E8F0] sm:text-sm">
+            <pre className="overflow-x-auto rounded-xl border border-[#3B6998]/45 bg-[#13233F] p-4 font-mono text-xs leading-relaxed text-[#E2E8F0] sm:text-sm">
               <code>{ABOUT_YAML}</code>
             </pre>
           </div>
 
-          {/* 5. Winter Divider SVG */}
-          <div className="overflow-hidden rounded-lg">
-            <img
-              src={dividerSvgUrl}
-              alt="Minimalist winter cabin pixel divider"
-              className="block w-full h-auto"
-            />
-          </div>
-
-          {/* 6. Tech Stack Table */}
+          {/* 5. Tech Stack Table */}
           <div className="space-y-3">
             <h2 className="font-display text-lg font-semibold text-[#F8FAFC] border-b border-[#3B6998]/30 pb-2">
               Tech Stack
             </h2>
-            <div className="overflow-x-auto rounded-lg border border-[#3B6998]/45 bg-[#13233F]/50">
+            <div className="overflow-x-auto rounded-xl border border-[#3B6998]/45 bg-[#13233F]/50">
               <table className="w-full border-collapse text-left text-sm">
                 <thead>
                   <tr className="border-b border-[#3B6998]/40 bg-[#13233F]">
@@ -215,7 +231,7 @@ export function ProfilePreview() {
                             return (
                               <div
                                 key={tech.id}
-                                className="inline-flex items-center gap-2 rounded-md border border-[#3B6998]/50 bg-[#13233F] px-2.5 py-1.5"
+                                className="inline-flex items-center gap-2 rounded-lg border border-[#3B6998]/50 bg-[#13233F] px-2.5 py-1.5"
                               >
                                 <span
                                   className="inline-flex h-5 w-5 items-center justify-center rounded-xs bg-[#0B172A] font-mono text-[10px] font-bold"
@@ -238,80 +254,123 @@ export function ProfilePreview() {
             </div>
           </div>
 
-          {/* 7. Winter Divider SVG */}
-          <div className="overflow-hidden rounded-lg">
-            <img
-              src={dividerSvgUrl}
-              alt="Minimalist winter cabin pixel divider"
-              className="block w-full h-auto"
-            />
-          </div>
+          <hr className="border-[#3B6998]/30" />
 
-          {/* 8. Featured Projects 2x2 Grid */}
-          <div className="space-y-3">
+          {/* 6. Featured Projects: 3 Alternating Zigzag Rows + Compact 3-Card Row */}
+          <div className="space-y-5">
             <h2 className="font-display text-lg font-semibold text-[#F8FAFC] border-b border-[#3B6998]/30 pb-2">
               Featured Projects
             </h2>
-            <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
-              {FEATURED_PROJECTS.map((project) => (
-                <article
-                  key={project.id}
-                  className="flex flex-col justify-between rounded-lg border border-[#3B6998]/55 bg-[#13233F] p-5 transition-colors hover:border-[#FBBF24]/70"
-                >
-                  <div>
-                    <div className="flex items-start justify-between gap-3">
-                      <h3 className="font-display text-base font-semibold text-[#93C5FD]">
-                        <a
-                          href={project.url}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="inline-flex items-center gap-1.5 hover:text-[#FBBF24] transition-colors"
-                        >
-                          <span>{project.name}</span>
-                          <ExternalLink
-                            className="h-3.5 w-3.5 shrink-0 opacity-75"
-                            aria-hidden="true"
-                          />
-                        </a>
-                      </h3>
-                      {typeof project.stars === 'number' && (
-                        <span className="inline-flex items-center gap-1 font-mono text-xs font-semibold text-[#FBBF24] tabular-nums shrink-0">
-                          <Star className="h-3.5 w-3.5 fill-[#FBBF24]" aria-hidden="true" />
-                          <span>{project.stars}</span>
-                        </span>
-                      )}
-                    </div>
-                    <p className="mt-2 text-sm leading-relaxed text-[#E2E8F0]">
-                      {project.description}
-                    </p>
-                  </div>
 
-                  <div className="mt-4 flex items-center gap-2 border-t border-[#3B6998]/30 pt-3 font-mono text-xs text-[#BAE6FD]">
-                    <span>{project.category}</span>
-                    <span aria-hidden="true">·</span>
-                    <span>{project.stack}</span>
+            <div className="space-y-4">
+              {ZIGZAG_PROJECTS.map((proj) => {
+                const pair = ZIGZAG_ASSETS[proj.id];
+                const descEl = (
+                  <a
+                    key={`${proj.id}-desc`}
+                    href={proj.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`${proj.name} project details`}
+                    className="block transition-transform hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FBBF24] rounded-[18px]"
+                  >
+                    <img
+                      src={pair.desc}
+                      alt={`${proj.name} — description`}
+                      className="block w-full h-auto"
+                    />
+                  </a>
+                );
+                const imgEl = (
+                  <a
+                    key={`${proj.id}-img`}
+                    href={proj.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`${proj.name} visual preview`}
+                    className="block transition-transform hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FBBF24] rounded-[18px]"
+                  >
+                    <img
+                      src={pair.img}
+                      alt={`${proj.name} — preview`}
+                      className="block w-full h-auto"
+                    />
+                  </a>
+                );
+
+                return (
+                  <div
+                    key={proj.id}
+                    className="grid grid-cols-1 gap-4 md:grid-cols-2"
+                  >
+                    {proj.imageFirst ? (
+                      <>
+                        {imgEl}
+                        {descEl}
+                      </>
+                    ) : (
+                      <>
+                        {descEl}
+                        {imgEl}
+                      </>
+                    )}
                   </div>
-                </article>
+                );
+              })}
+            </div>
+
+            {/* Compact 3-Card Row */}
+            <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
+              {COMPACT_PROJECTS.map((proj) => (
+                <a
+                  key={proj.id}
+                  href={proj.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={proj.name}
+                  className="block transition-transform hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FBBF24] rounded-[18px]"
+                >
+                  <img
+                    src={COMPACT_ASSETS[proj.id]}
+                    alt={proj.name}
+                    className="block w-full h-auto"
+                  />
+                </a>
               ))}
             </div>
           </div>
 
-          {/* 9. Winter Divider SVG */}
-          <div className="overflow-hidden rounded-lg">
-            <img
-              src={dividerSvgUrl}
-              alt="Minimalist winter cabin pixel divider"
-              className="block w-full h-auto"
-            />
-          </div>
+          <hr className="border-[#3B6998]/30" />
 
-          {/* 10. GitHub Winter Analytics */}
+          {/* 7. GitHub Winter Analytics */}
           <div className="space-y-3">
             <h2 className="font-display text-lg font-semibold text-[#F8FAFC] border-b border-[#3B6998]/30 pb-2">
               GitHub Winter Analytics
             </h2>
             <WinterStatsCards />
           </div>
+
+          {/* 8. Single Animated Divider ONLY at the end */}
+          <div className="pt-2 overflow-hidden rounded-lg">
+            <img
+              src={dividerSvgUrl}
+              alt="Minimalist winter cabin pixel divider"
+              className="block w-full h-auto"
+            />
+          </div>
+
+          <p className="text-center font-mono text-xs text-[#93C5FD]">
+            <em>&ldquo;{PROFILE_INFO.motto}&rdquo;</em> — {PROFILE_INFO.name} (
+            <a
+              href={PROFILE_INFO.githubUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-[#FBBF24] hover:underline"
+            >
+              {PROFILE_INFO.githubHandle}
+            </a>
+            )
+          </p>
         </div>
       </div>
     </section>

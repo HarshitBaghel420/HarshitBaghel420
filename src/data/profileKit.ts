@@ -7,14 +7,28 @@ export interface SocialLink {
   badgeUrl: string;
 }
 
-export interface FeaturedProject {
+export interface ZigzagProject {
   id: string;
   name: string;
   url: string;
   description: string;
   stack: string;
   stars?: number;
-  category: 'AI / NLP' | 'Data / NL2SQL' | 'Productivity' | 'Web Portfolio';
+  category: string;
+  imageFirst: boolean;
+  descCardPath: string;
+  imgCardPath: string;
+}
+
+export interface CompactProject {
+  id: string;
+  name: string;
+  url: string;
+  description: string;
+  stack: string;
+  stars?: number;
+  category: string;
+  cardPath: string;
 }
 
 export interface TechCategory {
@@ -48,7 +62,6 @@ export const PROFILE_INFO = {
   leetcodeUrl: 'https://leetcode.com/Footsurebead',
   leetcodeHandle: 'Footsurebead',
   roleSummary: 'AI & Full-Stack Software Builder',
-  focusAreas: ['NLP & Applied AI', 'NL2SQL Systems', 'TypeScript & Next.js'],
 } as const;
 
 export const SOCIAL_LINKS: SocialLink[] = [
@@ -127,7 +140,47 @@ export const TECH_STACK: TechCategory[] = [
   },
 ];
 
-export const FEATURED_PROJECTS: FeaturedProject[] = [
+export const ZIGZAG_PROJECTS: ZigzagProject[] = [
+  {
+    id: 'tabpulse',
+    name: 'TabPulse (Brouser_Buddy)',
+    url: 'https://github.com/HarshitBaghel420/Brouser_Buddy',
+    description:
+      'Tab health at a glance for Brave & Chrome. Groups tabs by domain, detects duplicates, and freezes idle tabs locally to reclaim gigabytes of RAM with zero network calls.',
+    stack: 'JavaScript · Chrome APIs',
+    category: 'Browser Extension',
+    imageFirst: false,
+    descCardPath: './assets/card-tabpulse-desc.svg',
+    imgCardPath: './assets/card-tabpulse-img.svg',
+  },
+  {
+    id: 'rotoscope',
+    name: 'Rotoscope',
+    url: 'https://github.com/HarshitBaghel420/Rotoscope',
+    description:
+      'Stylized silhouette and rotoscope filter that transforms portraits and video frames into bold two-tone graphic keyframes with clean contrast thresholding and edge flow.',
+    stack: 'Python · OpenCV',
+    category: 'Computer Vision',
+    imageFirst: true,
+    descCardPath: './assets/card-rotoscope-desc.svg',
+    imgCardPath: './assets/card-rotoscope-img.svg',
+  },
+  {
+    id: 'intelligent-data-dictionary-agent',
+    name: 'Intelligent-Data-Dictionary-Agent',
+    url: 'https://github.com/itsHarshDabas/Intelligent-Data-Dictionary-Agent',
+    description:
+      'Full-stack NL2SQL app to connect enterprise databases, generate data docs, and query schemas in plain English.',
+    stack: 'Python',
+    stars: 2,
+    category: 'Enterprise NL2SQL',
+    imageFirst: false,
+    descCardPath: './assets/card-nl2sql-desc.svg',
+    imgCardPath: './assets/card-nl2sql-img.svg',
+  },
+];
+
+export const COMPACT_PROJECTS: CompactProject[] = [
   {
     id: 'mental-health-detection-model',
     name: 'Mental-Health-Detection-Model',
@@ -137,25 +190,17 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     stack: 'Jupyter Notebook',
     stars: 5,
     category: 'AI / NLP',
-  },
-  {
-    id: 'intelligent-data-dictionary-agent',
-    name: 'Intelligent-Data-Dictionary-Agent',
-    url: 'https://github.com/itsHarshDabas/Intelligent-Data-Dictionary-Agent',
-    description:
-      'Full-stack NL2SQL app to connect enterprise databases, generate data docs, and query in plain English.',
-    stack: 'Python',
-    stars: 2,
-    category: 'Data / NL2SQL',
+    cardPath: './assets/card-mental-health.svg',
   },
   {
     id: 'daily-notebook',
     name: 'daily-notebook',
     url: 'https://github.com/HarshitBaghel420/daily-notebook',
     description:
-      'Daily life tracker app designed to capture habits, notes, and everyday reflections.',
+      'Daily life tracker app designed to capture habits, ideas, and structured reflections.',
     stack: 'TypeScript',
     category: 'Productivity',
+    cardPath: './assets/card-daily-notebook.svg',
   },
   {
     id: 'personal-portfolio',
@@ -165,33 +210,23 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
       'Personal web portfolio showcasing projects, engineering notes, and interactive builds.',
     stack: 'Next.js / Vercel',
     category: 'Web Portfolio',
+    cardPath: './assets/card-portfolio.svg',
   },
 ];
 
 export const TYPING_BIO_URL =
-  'https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=FBBF24&center=true&vCenter=true&width=640&lines=Always+write+your+ideas;Building+AI+%26+Full-Stack+Software;NL2SQL+%7C+NLP+%7C+TypeScript+%7C+Next.js';
+  'https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=FBBF24&center=true&vCenter=true&width=640&lines=Always+write+your+ideas;Building+AI+%26+Full-Stack+Software;TabPulse+%7C+Rotoscope+%7C+NL2SQL+%7C+Next.js';
 
-export const STATS_URLS = {
-  githubStats:
-    'https://github-readme-stats.vercel.app/api?username=HarshitBaghel420&show_icons=true&bg_color=13233F&border_color=3B6998&title_color=FBBF24&text_color=E2E8F0&icon_color=93C5FD&hide_border=false',
-  topLangs:
-    'https://github-readme-stats.vercel.app/api/top-langs/?username=HarshitBaghel420&layout=compact&bg_color=13233F&border_color=3B6998&title_color=FBBF24&text_color=E2E8F0&hide_border=false',
-  streakStats:
-    'https://streak-stats.demolab.com/?user=HarshitBaghel420&background=13233F&border=3B6998&stroke=3B6998&ring=FBBF24&fire=F59E0B&currStreakLabel=FBBF24&sideLabels=E2E8F0&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=93C5FD&bg_color=13233F&border_color=3B6998&title_color=FBBF24&text_color=E2E8F0',
-  activityGraph:
-    'https://github-readme-activity-graph.vercel.app/graph?username=HarshitBaghel420&bg_color=13233F&border_color=3B6998&color=E2E8F0&line=FBBF24&point=BAE6FD&area=true&area_color=2D6A4F&title_color=FBBF24&text_color=E2E8F0&hide_border=false',
-} as const;
+export const STREAK_CARD_URL =
+  'https://streak-stats.demolab.com/?user=HarshitBaghel420&background=13233F&border=3B6998&border_radius=18&stroke=3B6998&ring=FBBF24&fire=F59E0B&currStreakLabel=FBBF24&sideLabels=E2E8F0&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=93C5FD';
 
 export const ABOUT_YAML = `name: Harshit Baghel
 handle: "@HarshitBaghel420"
 motto: "Always write your ideas"
 focus:
-  - Applied NLP & Machine Learning
-  - NL2SQL & Data Engineering
-  - Full-Stack Web Apps (TypeScript / Next.js)
-currently_building:
-  - Intelligent Data Dictionary Agent
-  - daily-notebook`;
+  - Browser Tools & Systems (TabPulse / Brouser_Buddy)
+  - Computer Vision & Creative Pipelines (Rotoscope)
+  - Applied NLP, NL2SQL & Full-Stack Web Apps`;
 
 export function generateReadmeMarkdown(): string {
   const badges = SOCIAL_LINKS.map(
@@ -200,10 +235,26 @@ export function generateReadmeMarkdown(): string {
   </a>`
   ).join('\n');
 
-  const p1 = FEATURED_PROJECTS[0];
-  const p2 = FEATURED_PROJECTS[1];
-  const p3 = FEATURED_PROJECTS[2];
-  const p4 = FEATURED_PROJECTS[3];
+  const zigzagRows = ZIGZAG_PROJECTS.map((proj) => {
+    const descAnchor = `  <a href="${proj.url}">
+    <img src="${proj.descCardPath}" alt="${proj.name} — description" width="48%" />
+  </a>`;
+    const imgAnchor = `  <a href="${proj.url}">
+    <img src="${proj.imgCardPath}" alt="${proj.name} — preview" width="48%" />
+  </a>`;
+
+    const pair = proj.imageFirst
+      ? `${imgAnchor}\n  &nbsp;\n${descAnchor}`
+      : `${descAnchor}\n  &nbsp;\n${imgAnchor}`;
+
+    return `<p align="center">\n${pair}\n</p>`;
+  }).join('\n\n');
+
+  const compactRow = COMPACT_PROJECTS.map(
+    (proj) => `  <a href="${proj.url}">
+    <img src="${proj.cardPath}" alt="${proj.name}" width="32%" />
+  </a>`
+  ).join('\n');
 
   return `<div align="center">
   <img src="./assets/winter-hero.svg" alt="${PROFILE_INFO.name} — ${PROFILE_INFO.motto}" width="100%" />
@@ -223,15 +274,11 @@ ${badges}
 
 <br />
 
-### Cabin Log — About
+### Cabin Log — Intro
 
 \`\`\`yaml
 ${ABOUT_YAML}
 \`\`\`
-
-<div align="center">
-  <img src="./assets/winter-divider.svg" alt="Winter cabin divider" width="100%" />
-</div>
 
 ### Tech Stack
 
@@ -241,63 +288,37 @@ ${ABOUT_YAML}
 | **AI / ML & Databases** | <img src="${TECH_STACK[1].skillIconsUrl}" alt="PyTorch, TensorFlow, PostgreSQL, SQLite" /> |
 | **Tools & OS** | <img src="${TECH_STACK[2].skillIconsUrl}" alt="Git, Linux, VS Code" /> |
 
-<div align="center">
-  <img src="./assets/winter-divider.svg" alt="Winter cabin divider" width="100%" />
-</div>
+---
 
 ### Featured Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="${p1.url}">${p1.name}</a></h4>
-      <p>${p1.description}</p>
-      <p><sub><strong>Stack:</strong> ${p1.stack} · ★ ${p1.stars}</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="${p2.url}">${p2.name}</a></h4>
-      <p>${p2.description}</p>
-      <p><sub><strong>Stack:</strong> ${p2.stack} · ★ ${p2.stars}</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="${p3.url}">${p3.name}</a></h4>
-      <p>${p3.description}</p>
-      <p><sub><strong>Stack:</strong> ${p3.stack}</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="${p4.url}">${p4.name}</a></h4>
-      <p>${p4.description}</p>
-      <p><sub><strong>Stack:</strong> ${p4.stack}</sub></p>
-    </td>
-  </tr>
-</table>
+${zigzagRows}
+
+<p align="center">
+${compactRow}
+</p>
+
+---
+
+### GitHub Winter Analytics
+
+<p align="center">
+  <img src="./assets/winter-stats.svg" alt="Harshit Baghel Winter Summary & Top Languages" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./assets/winter-activity-graph.svg" alt="Harshit Baghel 30-Day Contribution Activity Graph" width="100%" />
+</p>
+
+<div align="center">
+  <img src="${STREAK_CARD_URL}" alt="Harshit Baghel GitHub Streak" />
+</div>
+
+<br />
 
 <div align="center">
   <img src="./assets/winter-divider.svg" alt="Winter cabin divider" width="100%" />
 </div>
-
-### GitHub Winter Analytics
-
-<div align="center">
-  <img height="168" src="${STATS_URLS.githubStats}" alt="Harshit Baghel GitHub Stats" />
-  <img height="168" src="${STATS_URLS.topLangs}" alt="Harshit Baghel Top Languages" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="${STATS_URLS.streakStats}" alt="Harshit Baghel GitHub Streak" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="${STATS_URLS.activityGraph}" alt="Harshit Baghel Activity Graph" width="100%" />
-</div>
-
-<br />
 
 <div align="center">
   <sub><em>"${PROFILE_INFO.motto}"</em> — ${PROFILE_INFO.name} (<a href="${PROFILE_INFO.githubUrl}">${PROFILE_INFO.githubHandle}</a>)</sub>
@@ -314,8 +335,14 @@ export function auditKitCompliance(files: {
   readme: string;
   heroSvg: string;
   dividerSvg: string;
+  cardSvgs: Record<string, string>;
 }): AuditResult {
-  const combined = `${files.readme}\n${files.heroSvg}\n${files.dividerSvg}`;
+  const allSvgText = [
+    files.heroSvg,
+    files.dividerSvg,
+    ...Object.values(files.cardSvgs),
+  ].join('\n');
+  const combined = `${files.readme}\n${allSvgText}`;
   const lowerCombined = combined.toLowerCase();
 
   const requiredStrings = [
@@ -325,23 +352,35 @@ export function auditKitCompliance(files: {
     'https://portfolio-lovat-xi-2ueo7qkxry.vercel.app/',
     'https://www.linkedin.com/in/harshit-baghel-5039a0381/',
     'https://leetcode.com/Footsurebead',
+    'https://github.com/HarshitBaghel420/Brouser_Buddy',
+    'https://github.com/HarshitBaghel420/Rotoscope',
     'Mental-Health-Detection-Model',
     'Intelligent-Data-Dictionary-Agent',
     'daily-notebook',
     'Personal Portfolio',
     './assets/winter-hero.svg',
     './assets/winter-divider.svg',
+    './assets/winter-stats.svg',
+    './assets/winter-activity-graph.svg',
     'readme-typing-svg.demolab.com',
     'skillicons.dev',
-    'bg_color=13233F',
-    'border_color=3B6998',
-    'title_color=FBBF24',
-    'text_color=E2E8F0',
   ];
 
   const missingRequired = requiredStrings.filter(
     (token) => !combined.includes(token)
   );
+
+  const dividerMatches =
+    files.readme.match(/\.\/assets\/winter-divider\.svg/g) || [];
+  const onlyOneDividerAtEnd =
+    dividerMatches.length === 1 &&
+    files.readme.lastIndexOf('./assets/winter-divider.svg') >
+      files.readme.lastIndexOf('winter-activity-graph.svg');
+
+  const cardEntries = Object.entries(files.cardSvgs);
+  const allCardsCurved =
+    cardEntries.length >= 11 &&
+    cardEntries.every(([, svg]) => svg.includes('rx="18"'));
 
   const hasForbiddenAssignments =
     lowerCombined.includes('nand2tetris') || lowerCombined.includes('web_dev3');
@@ -385,12 +424,24 @@ export function auditKitCompliance(files: {
   const checks = [
     {
       id: 'personal-and-links',
-      label: 'All personal details, links, projects & winter-navy stats included',
+      label:
+        'All personal details, TabPulse/Brouser_Buddy, Rotoscope & projects included',
       ok: missingRequired.length === 0,
       detail:
         missingRequired.length > 0
           ? `Missing: ${missingRequired.join(', ')}`
           : undefined,
+    },
+    {
+      id: 'single-end-divider',
+      label: 'Animated winter-divider.svg appears only once at the very end',
+      ok: onlyOneDividerAtEnd,
+    },
+    {
+      id: 'curvy-svg-cards',
+      label:
+        'All project & analytics SVG cards use curved rx="18" frames (no square HTML tables)',
+      ok: allCardsCurved && !files.readme.includes('<table>'),
     },
     {
       id: 'tech-stack',
@@ -417,14 +468,9 @@ export function auditKitCompliance(files: {
       ok: !hasNeonCyan,
     },
     {
-      id: 'hero-svg-spec',
-      label: 'winter-hero.svg is 900x280 with CSS @keyframes',
-      ok: heroHasSizeAndKeyframes,
-    },
-    {
-      id: 'divider-svg-spec',
-      label: 'winter-divider.svg is 900x90 on #1D3557 with CSS @keyframes',
-      ok: dividerHasSizeAndKeyframes,
+      id: 'hero-and-divider-svg',
+      label: 'Hero (900×280) and end divider (900×90) SVGs have CSS @keyframes',
+      ok: heroHasSizeAndKeyframes && dividerHasSizeAndKeyframes,
     },
   ];
 

@@ -4,9 +4,10 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {
   auditKitCompliance,
-  FEATURED_PROJECTS,
+  COMPACT_PROJECTS,
   generateReadmeMarkdown,
   TECH_STACK,
+  ZIGZAG_PROJECTS,
 } from './profileKit';
 
 const rootDir = path.resolve(import.meta.dirname, '../..');
@@ -20,19 +21,41 @@ const dividerSvgOnDisk = fs.readFileSync(
   'utf8'
 );
 
+const cardFiles = [
+  'card-tabpulse-desc.svg',
+  'card-tabpulse-img.svg',
+  'card-rotoscope-img.svg',
+  'card-rotoscope-desc.svg',
+  'card-nl2sql-desc.svg',
+  'card-nl2sql-img.svg',
+  'card-mental-health.svg',
+  'card-daily-notebook.svg',
+  'card-portfolio.svg',
+  'winter-stats.svg',
+  'winter-activity-graph.svg',
+];
+
+const cardSvgs: Record<string, string> = {};
+for (const file of cardFiles) {
+  cardSvgs[file] = fs.readFileSync(path.join(rootDir, 'assets', file), 'utf8');
+}
+
 test('generateReadmeMarkdown matches README.md on disk exactly', () => {
   assert.equal(readmeOnDisk.trim(), generateReadmeMarkdown().trim());
 });
 
-test('featured projects contain exactly 4 non-assignment projects', () => {
-  assert.equal(FEATURED_PROJECTS.length, 4);
-  const names = FEATURED_PROJECTS.map((p) => p.name);
-  assert.deepEqual(names, [
-    'Mental-Health-Detection-Model',
-    'Intelligent-Data-Dictionary-Agent',
-    'daily-notebook',
-    'Personal Portfolio',
-  ]);
+test('zigzag projects follow alternating left/right sketch with TabPulse and Rotoscope', () => {
+  assert.equal(ZIGZAG_PROJECTS.length, 3);
+  assert.equal(ZIGZAG_PROJECTS[0].name, 'TabPulse (Brouser_Buddy)');
+  assert.equal(ZIGZAG_PROJECTS[0].imageFirst, false);
+  assert.equal(ZIGZAG_PROJECTS[1].name, 'Rotoscope');
+  assert.equal(ZIGZAG_PROJECTS[1].imageFirst, true);
+  assert.equal(
+    ZIGZAG_PROJECTS[2].name,
+    'Intelligent-Data-Dictionary-Agent'
+  );
+  assert.equal(ZIGZAG_PROJECTS[2].imageFirst, false);
+  assert.equal(COMPACT_PROJECTS.length, 3);
 });
 
 test('tech stack covers all 13 requested tools', () => {
@@ -45,6 +68,7 @@ test('deliverables on disk pass every winter-cabin compliance check', () => {
     readme: readmeOnDisk,
     heroSvg: heroSvgOnDisk,
     dividerSvg: dividerSvgOnDisk,
+    cardSvgs,
   });
   assert.equal(
     result.passed,
