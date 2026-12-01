@@ -21,7 +21,7 @@
 
   <g transform="translate(30, 86)" font-family="'Segoe UI', Ubuntu, sans-serif">
     <text x="0" y="0" font-size="13" fill="#93C5FD">Commits (1y)</text>
-    <text x="176" y="0" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" fill="#F8FAFC">73</text>
+    <text x="176" y="0" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" fill="#F8FAFC">77</text>
 
     <text x="206" y="0" font-size="13" fill="#93C5FD">Public Repos</text>
     <text x="380" y="0" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" fill="#F8FAFC">17</text>
@@ -53,31 +53,31 @@
 
   <rect x="472" y="86" width="368" height="12" rx="6" fill="#0B172A" />
   <g clip-path="url(#lang-bar-clip)">
-    <rect x="472.0" y="86" width="232.2" height="12" fill="#FBBF24" />
-    <rect x="704.2" y="86" width="53.0" height="12" fill="#93C5FD" />
-    <rect x="757.2" y="86" width="38.3" height="12" fill="#F59E0B" />
-    <rect x="795.5" y="86" width="28.0" height="12" fill="#2D6A4F" />
+    <rect x="472.0" y="86" width="236.6" height="12" fill="#FBBF24" />
+    <rect x="708.6" y="86" width="50.8" height="12" fill="#93C5FD" />
+    <rect x="759.4" y="86" width="37.9" height="12" fill="#F59E0B" />
+    <rect x="797.3" y="86" width="26.9" height="12" fill="#2D6A4F" />
   </g>
 
   
     <g transform="translate(472, 122)">
       <rect x="0" y="-9" width="10" height="10" rx="3" fill="#FBBF24" />
       <text x="18" y="0" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="13" fill="#E2E8F0">JavaScript</text>
-      <text x="174" y="0" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600" fill="#BAE6FD">63.1%</text>
+      <text x="174" y="0" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600" fill="#BAE6FD">64.3%</text>
     </g>
     <g transform="translate(662, 122)">
       <rect x="0" y="-9" width="10" height="10" rx="3" fill="#93C5FD" />
       <text x="18" y="0" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="13" fill="#E2E8F0">CSS</text>
-      <text x="174" y="0" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600" fill="#BAE6FD">14.4%</text>
+      <text x="174" y="0" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600" fill="#BAE6FD">13.8%</text>
     </g>
     <g transform="translate(472, 150)">
       <rect x="0" y="-9" width="10" height="10" rx="3" fill="#F59E0B" />
       <text x="18" y="0" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="13" fill="#E2E8F0">TypeScript</text>
-      <text x="174" y="0" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600" fill="#BAE6FD">10.4%</text>
+      <text x="174" y="0" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600" fill="#BAE6FD">10.3%</text>
     </g>
     <g transform="translate(662, 150)">
       <rect x="0" y="-9" width="10" height="10" rx="3" fill="#2D6A4F" />
       <text x="18" y="0" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="13" fill="#E2E8F0">HTML</text>
-      <text x="174" y="0" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600" fill="#BAE6FD">7.6%</text>
+      <text x="174" y="0" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600" fill="#BAE6FD">7.3%</text>
     </g>
 </svg>
