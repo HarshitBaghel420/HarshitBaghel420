@@ -1,23 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 284 168" width="284" height="168" role="img" aria-label="Personal Portfolio">
-  <rect x="1" y="1" width="282" height="166" rx="18" ry="18" fill="#13233F" stroke="#3B6998" stroke-width="1.5" />
+  <rect x="1" y="1" width="282" height="166" rx="18" ry="18" fill="#22192B" stroke="#7F6678" stroke-width="1.5" />
 
-  <text x="22" y="32" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="600" fill="#93C5FD">
+  <text x="22" y="32" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="600" fill="#DAA48D">
     WEB PORTFOLIO
   </text>
   
 
-  <text x="22" y="56" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="15.5" font-weight="700" fill="#FBBF24">
+  <text x="22" y="56" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="15.5" font-weight="700" fill="#E9A773">
     Personal Portfolio
   </text>
 
-  <text x="22" y="84" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="12.5" fill="#E2E8F0">Interactive engineering showcase</text>
-  <text x="22" y="104" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="12.5" fill="#E2E8F0">deployed live on Vercel.</text>
+  <text x="22" y="84" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="12.5" fill="#EDE4EA">Interactive engineering showcase</text>
+  <text x="22" y="104" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="12.5" fill="#EDE4EA">deployed live on Vercel.</text>
 
-  <line x1="22" y1="130" x2="262" y2="130" stroke="#3B6998" stroke-opacity="0.35" />
-  <text x="22" y="150" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#BAE6FD">
+  <line x1="22" y1="130" x2="262" y2="130" stroke="#7F6678" stroke-opacity="0.4" />
+  <text x="22" y="150" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#F3C8B2">
     Next.js / Vercel
   </text>
-  <text x="262" y="150" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="600" fill="#FBBF24">
+  <text x="262" y="150" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="600" fill="#E9A773">
     Visit Site -&gt;
   </text>
 </svg>

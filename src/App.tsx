@@ -21,7 +21,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-[#0B172A] text-[#F8FAFC] flex flex-col">
+    <div className="min-h-screen bg-[#16101E] text-[#F7ECE5] flex flex-col">
       <TopBar
         activeTab={activeTab}
         onSelectTab={setActiveTab}
@@ -36,8 +36,8 @@ export default function App() {
         {activeTab === 'checklist' && <ComplianceChecklist />}
       </main>
 
-      <footer className="border-t border-[#3B6998]/30 py-6 px-4 sm:px-6">
-        <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-4 text-xs text-[#93C5FD]">
+      <footer className="border-t border-[#7F6678]/35 py-6 px-4 sm:px-6">
+        <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-4 text-xs text-[#DAA48D]">
           <span>
             {PROFILE_INFO.name} · &ldquo;{PROFILE_INFO.motto}&rdquo;
           </span>
@@ -46,7 +46,7 @@ export default function App() {
               href={PROFILE_INFO.githubUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-[#FBBF24] transition-colors"
+              className="hover:text-[#E9A773] transition-colors"
             >
               GitHub
             </a>
@@ -54,7 +54,7 @@ export default function App() {
               href={PROFILE_INFO.portfolioUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-[#FBBF24] transition-colors"
+              className="hover:text-[#E9A773] transition-colors"
             >
               Portfolio
             </a>
@@ -62,7 +62,7 @@ export default function App() {
               href={PROFILE_INFO.linkedinUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-[#FBBF24] transition-colors"
+              className="hover:text-[#E9A773] transition-colors"
             >
               LinkedIn
             </a>
@@ -70,7 +70,7 @@ export default function App() {
               href={PROFILE_INFO.leetcodeUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-[#FBBF24] transition-colors"
+              className="hover:text-[#E9A773] transition-colors"
             >
               LeetCode
             </a>

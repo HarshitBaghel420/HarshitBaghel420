@@ -1,27 +1,27 @@
 <div align="center">
-  <img src="./assets/winter-hero.svg" alt="HARSHIT BAGHEL — Always write your ideas" width="100%" />
+  <img src="./assets/winter-hero.gif" alt="HARSHIT BAGHEL — Always write your ideas" width="100%" />
 </div>
 
 <br />
 
 <div align="center">
   <a href="https://github.com/HarshitBaghel420">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=FBBF24&center=true&vCenter=true&width=640&lines=Always+write+your+ideas;Building+AI+%26+Full-Stack+Software;TabPulse+%7C+Rotoscope+%7C+NL2SQL+%7C+Next.js" alt="Always write your ideas" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=E9A773&center=true&vCenter=true&width=640&lines=Always+write+your+ideas;C%2B%2B+%7C+MERN+Stack+%7C+SQL+%7C+AI+Systems;TabPulse+%7C+Rotoscope+%7C+NL2SQL+%7C+Next.js" alt="Always write your ideas" />
   </a>
 </div>
 
 <div align="center">
   <a href="https://portfolio-lovat-xi-2ueo7qkxry.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-F59E0B?style=for-the-badge&logo=vercel&logoColor=13233F" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-E9A773?style=for-the-badge&logo=vercel&logoColor=16101E" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/harshit-baghel-5039a0381/">
-    <img src="https://img.shields.io/badge/LinkedIn-1E3A5F?style=for-the-badge&logo=linkedin&logoColor=F8FAFC" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-2E223A?style=for-the-badge&logo=linkedin&logoColor=F7ECE5" alt="LinkedIn" />
   </a>
   <a href="https://leetcode.com/Footsurebead">
-    <img src="https://img.shields.io/badge/LeetCode-2D6A4F?style=for-the-badge&logo=leetcode&logoColor=FBBF24" alt="LeetCode" />
+    <img src="https://img.shields.io/badge/LeetCode-9E472A?style=for-the-badge&logo=leetcode&logoColor=F7ECE5" alt="LeetCode" />
   </a>
   <a href="https://github.com/HarshitBaghel420">
-    <img src="https://img.shields.io/badge/GitHub-13233F?style=for-the-badge&logo=github&logoColor=F8FAFC" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-22192B?style=for-the-badge&logo=github&logoColor=F7ECE5" alt="GitHub" />
   </a>
 </div>
 
@@ -33,19 +33,21 @@
 name: Harshit Baghel
 handle: "@HarshitBaghel420"
 motto: "Always write your ideas"
+stack: C++ · MERN · SQL · Python · TypeScript
 focus:
   - Browser Tools & Systems (TabPulse / Brouser_Buddy)
   - Computer Vision & Creative Pipelines (Rotoscope)
-  - Applied NLP, NL2SQL & Full-Stack Web Apps
+  - Full-Stack MERN, NL2SQL & Applied AI Apps
 ```
 
 ### Tech Stack
 
 | Domain | Technologies |
 | :--- | :--- |
-| **Languages & Web** | <img src="https://skillicons.dev/icons?i=py,ts,js,react,nextjs,nodejs&theme=dark" alt="Python, TypeScript, JavaScript, React, Next.js, Node.js" /> |
-| **AI / ML & Databases** | <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,postgres,sqlite&theme=dark" alt="PyTorch, TensorFlow, PostgreSQL, SQLite" /> |
-| **Tools & OS** | <img src="https://skillicons.dev/icons?i=git,linux,vscode&theme=dark" alt="Git, Linux, VS Code" /> |
+| **Languages** | <img src="https://skillicons.dev/icons?i=cpp,py,ts,js,html,css&theme=dark" alt="C++, Python, TypeScript, JavaScript, HTML5, CSS3" /> |
+| **MERN & Web Frameworks** | <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,nextjs,tailwind&theme=dark" alt="MongoDB, Express.js, React, Node.js, Next.js, Tailwind CSS" /> |
+| **SQL, Databases & AI / ML** | <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,pytorch,tensorflow&theme=dark" alt="PostgreSQL, MySQL, SQLite, PyTorch, TensorFlow" /> |
+| **Tools & Dev Environment** | <img src="https://skillicons.dev/icons?i=git,github,docker,postman,linux,vscode&theme=dark" alt="Git, GitHub, Docker, Postman, Linux, VS Code" /> |
 
 ---
 
@@ -114,7 +116,7 @@ focus:
 </p>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=HarshitBaghel420&background=13233F&border=3B6998&border_radius=18&stroke=3B6998&ring=FBBF24&fire=F59E0B&currStreakLabel=FBBF24&sideLabels=E2E8F0&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=93C5FD" alt="Harshit Baghel GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=HarshitBaghel420&background=22192B&border=7F6678&border_radius=18&stroke=7F6678&ring=E9A773&fire=DB754C&currStreakLabel=E9A773&sideLabels=EDE4EA&currStreakNum=F7ECE5&sideNums=F7ECE5&dates=DAA48D" alt="Harshit Baghel GitHub Streak" />
 </div>
 
 <br />

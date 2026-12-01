@@ -9,8 +9,8 @@
 @layer base {
   html {
     font-family: var(--font-sans);
-    background-color: #0b172a;
-    color: #f8fafc;
+    background-color: #16101e;
+    color: #f7ece5;
   }
 
   h1, h2, h3, h4 {

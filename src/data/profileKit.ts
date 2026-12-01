@@ -40,17 +40,17 @@ export interface TechCategory {
 }
 
 export const WINTER_PALETTE = {
-  midnightNavy: '#13233F',
-  deepNavy: '#1E3A5F',
-  dividerNavy: '#1D3557',
-  frostBorder: '#3B6998',
-  frostBlue: '#93C5FD',
-  iceBlue: '#BAE6FD',
-  pineGreen: '#2D6A4F',
-  warmAmber: '#FBBF24',
-  hearthOrange: '#F59E0B',
-  snowWhite: '#F8FAFC',
-  slateText: '#E2E8F0',
+  duskPlum: '#22192B',
+  ridgePlum: '#2E223A',
+  deepNight: '#16101E',
+  mauveBorder: '#7F6678',
+  peachMist: '#DAA48D',
+  frostPeach: '#F3C8B2',
+  terracotta: '#DB754C',
+  sunsetAmber: '#E9A773',
+  sienna: '#9E472A',
+  snowCream: '#F7ECE5',
+  slateText: '#EDE4EA',
 } as const;
 
 export const PROFILE_INFO = {
@@ -63,7 +63,7 @@ export const PROFILE_INFO = {
   linkedinUrl: 'https://www.linkedin.com/in/harshit-baghel-5039a0381/',
   leetcodeUrl: 'https://leetcode.com/Footsurebead',
   leetcodeHandle: 'Footsurebead',
-  roleSummary: 'AI & Full-Stack Software Builder',
+  roleSummary: 'C++ · MERN · SQL · AI & Systems Builder',
 } as const;
 
 export const SOCIAL_LINKS: SocialLink[] = [
@@ -72,73 +72,90 @@ export const SOCIAL_LINKS: SocialLink[] = [
     label: 'Portfolio',
     handle: 'portfolio-lovat-xi',
     url: PROFILE_INFO.portfolioUrl,
-    badgeColor: '#F59E0B',
+    badgeColor: '#E9A773',
     badgeUrl:
-      'https://img.shields.io/badge/Portfolio-F59E0B?style=for-the-badge&logo=vercel&logoColor=13233F',
+      'https://img.shields.io/badge/Portfolio-E9A773?style=for-the-badge&logo=vercel&logoColor=16101E',
   },
   {
     id: 'linkedin',
     label: 'LinkedIn',
     handle: 'harshit-baghel',
     url: PROFILE_INFO.linkedinUrl,
-    badgeColor: '#1E3A5F',
+    badgeColor: '#2E223A',
     badgeUrl:
-      'https://img.shields.io/badge/LinkedIn-1E3A5F?style=for-the-badge&logo=linkedin&logoColor=F8FAFC',
+      'https://img.shields.io/badge/LinkedIn-2E223A?style=for-the-badge&logo=linkedin&logoColor=F7ECE5',
   },
   {
     id: 'leetcode',
     label: 'LeetCode',
     handle: 'Footsurebead',
     url: PROFILE_INFO.leetcodeUrl,
-    badgeColor: '#2D6A4F',
+    badgeColor: '#9E472A',
     badgeUrl:
-      'https://img.shields.io/badge/LeetCode-2D6A4F?style=for-the-badge&logo=leetcode&logoColor=FBBF24',
+      'https://img.shields.io/badge/LeetCode-9E472A?style=for-the-badge&logo=leetcode&logoColor=F7ECE5',
   },
   {
     id: 'github',
     label: 'GitHub',
     handle: '@HarshitBaghel420',
     url: PROFILE_INFO.githubUrl,
-    badgeColor: '#13233F',
+    badgeColor: '#22192B',
     badgeUrl:
-      'https://img.shields.io/badge/GitHub-13233F?style=for-the-badge&logo=github&logoColor=F8FAFC',
+      'https://img.shields.io/badge/GitHub-22192B?style=for-the-badge&logo=github&logoColor=F7ECE5',
   },
 ];
 
 export const TECH_STACK: TechCategory[] = [
   {
-    category: 'Languages & Web',
+    category: 'Languages',
     items: [
+      { id: 'cpp', label: 'C++' },
       { id: 'py', label: 'Python' },
       { id: 'ts', label: 'TypeScript' },
       { id: 'js', label: 'JavaScript' },
-      { id: 'react', label: 'React' },
-      { id: 'nextjs', label: 'Next.js' },
-      { id: 'nodejs', label: 'Node.js' },
+      { id: 'html', label: 'HTML5' },
+      { id: 'css', label: 'CSS3' },
     ],
     skillIconsUrl:
-      'https://skillicons.dev/icons?i=py,ts,js,react,nextjs,nodejs&theme=dark',
+      'https://skillicons.dev/icons?i=cpp,py,ts,js,html,css&theme=dark',
   },
   {
-    category: 'AI / ML & Databases',
+    category: 'MERN & Web Frameworks',
     items: [
+      { id: 'mongodb', label: 'MongoDB' },
+      { id: 'express', label: 'Express.js' },
+      { id: 'react', label: 'React' },
+      { id: 'nodejs', label: 'Node.js' },
+      { id: 'nextjs', label: 'Next.js' },
+      { id: 'tailwind', label: 'Tailwind CSS' },
+    ],
+    skillIconsUrl:
+      'https://skillicons.dev/icons?i=mongodb,express,react,nodejs,nextjs,tailwind&theme=dark',
+  },
+  {
+    category: 'SQL, Databases & AI / ML',
+    items: [
+      { id: 'postgres', label: 'PostgreSQL' },
+      { id: 'mysql', label: 'MySQL (SQL)' },
+      { id: 'sqlite', label: 'SQLite' },
       { id: 'pytorch', label: 'PyTorch' },
       { id: 'tensorflow', label: 'TensorFlow' },
-      { id: 'postgres', label: 'PostgreSQL' },
-      { id: 'sqlite', label: 'SQLite' },
     ],
     skillIconsUrl:
-      'https://skillicons.dev/icons?i=pytorch,tensorflow,postgres,sqlite&theme=dark',
+      'https://skillicons.dev/icons?i=postgres,mysql,sqlite,pytorch,tensorflow&theme=dark',
   },
   {
-    category: 'Tools & Environment',
+    category: 'Tools & Dev Environment',
     items: [
       { id: 'git', label: 'Git' },
+      { id: 'github', label: 'GitHub' },
+      { id: 'docker', label: 'Docker' },
+      { id: 'postman', label: 'Postman' },
       { id: 'linux', label: 'Linux' },
       { id: 'vscode', label: 'VS Code' },
     ],
     skillIconsUrl:
-      'https://skillicons.dev/icons?i=git,linux,vscode&theme=dark',
+      'https://skillicons.dev/icons?i=git,github,docker,postman,linux,vscode&theme=dark',
   },
 ];
 
@@ -223,18 +240,19 @@ export const COMPACT_PROJECTS: CompactProject[] = [
 ];
 
 export const TYPING_BIO_URL =
-  'https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=FBBF24&center=true&vCenter=true&width=640&lines=Always+write+your+ideas;Building+AI+%26+Full-Stack+Software;TabPulse+%7C+Rotoscope+%7C+NL2SQL+%7C+Next.js';
+  'https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=E9A773&center=true&vCenter=true&width=640&lines=Always+write+your+ideas;C%2B%2B+%7C+MERN+Stack+%7C+SQL+%7C+AI+Systems;TabPulse+%7C+Rotoscope+%7C+NL2SQL+%7C+Next.js';
 
 export const STREAK_CARD_URL =
-  'https://streak-stats.demolab.com/?user=HarshitBaghel420&background=13233F&border=3B6998&border_radius=18&stroke=3B6998&ring=FBBF24&fire=F59E0B&currStreakLabel=FBBF24&sideLabels=E2E8F0&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=93C5FD';
+  'https://streak-stats.demolab.com/?user=HarshitBaghel420&background=22192B&border=7F6678&border_radius=18&stroke=7F6678&ring=E9A773&fire=DB754C&currStreakLabel=E9A773&sideLabels=EDE4EA&currStreakNum=F7ECE5&sideNums=F7ECE5&dates=DAA48D';
 
 export const ABOUT_YAML = `name: Harshit Baghel
 handle: "@HarshitBaghel420"
 motto: "Always write your ideas"
+stack: C++ · MERN · SQL · Python · TypeScript
 focus:
   - Browser Tools & Systems (TabPulse / Brouser_Buddy)
   - Computer Vision & Creative Pipelines (Rotoscope)
-  - Applied NLP, NL2SQL & Full-Stack Web Apps`;
+  - Full-Stack MERN, NL2SQL & Applied AI Apps`;
 
 export function generateReadmeMarkdown(): string {
   const badges = SOCIAL_LINKS.map(
@@ -269,7 +287,7 @@ export function generateReadmeMarkdown(): string {
   ).join(' · ');
 
   return `<div align="center">
-  <img src="./assets/winter-hero.svg" alt="${PROFILE_INFO.name} — ${PROFILE_INFO.motto}" width="100%" />
+  <img src="./assets/winter-hero.gif" alt="${PROFILE_INFO.name} — ${PROFILE_INFO.motto}" width="100%" />
 </div>
 
 <br />
@@ -296,9 +314,10 @@ ${ABOUT_YAML}
 
 | Domain | Technologies |
 | :--- | :--- |
-| **Languages & Web** | <img src="${TECH_STACK[0].skillIconsUrl}" alt="Python, TypeScript, JavaScript, React, Next.js, Node.js" /> |
-| **AI / ML & Databases** | <img src="${TECH_STACK[1].skillIconsUrl}" alt="PyTorch, TensorFlow, PostgreSQL, SQLite" /> |
-| **Tools & OS** | <img src="${TECH_STACK[2].skillIconsUrl}" alt="Git, Linux, VS Code" /> |
+| **Languages** | <img src="${TECH_STACK[0].skillIconsUrl}" alt="C++, Python, TypeScript, JavaScript, HTML5, CSS3" /> |
+| **MERN & Web Frameworks** | <img src="${TECH_STACK[1].skillIconsUrl}" alt="MongoDB, Express.js, React, Node.js, Next.js, Tailwind CSS" /> |
+| **SQL, Databases & AI / ML** | <img src="${TECH_STACK[2].skillIconsUrl}" alt="PostgreSQL, MySQL, SQLite, PyTorch, TensorFlow" /> |
+| **Tools & Dev Environment** | <img src="${TECH_STACK[3].skillIconsUrl}" alt="Git, GitHub, Docker, Postman, Linux, VS Code" /> |
 
 ---
 
@@ -347,12 +366,11 @@ export interface AuditResult {
 
 export function auditKitCompliance(files: {
   readme: string;
-  heroSvg: string;
+  hasHeroGif: boolean;
   dividerSvg: string;
   cardSvgs: Record<string, string>;
 }): AuditResult {
   const allSvgText = [
-    files.heroSvg,
     files.dividerSvg,
     ...Object.values(files.cardSvgs),
   ].join('\n');
@@ -372,7 +390,7 @@ export function auditKitCompliance(files: {
     'Intelligent-Data-Dictionary-Agent',
     'daily-notebook',
     'Personal Portfolio',
-    './assets/winter-hero.svg',
+    './assets/winter-hero.gif',
     './assets/winter-divider.svg',
     './assets/winter-stats.svg',
     './assets/winter-activity-graph.svg',
@@ -407,27 +425,33 @@ export function auditKitCompliance(files: {
     lowerCombined.includes('00ffff') ||
     lowerCombined.includes('color=00ffff');
 
-  const heroHasSizeAndKeyframes =
-    files.heroSvg.includes('viewBox="0 0 900 280"') &&
-    files.heroSvg.includes('@keyframes');
-
   const dividerHasSizeAndKeyframes =
     files.dividerSvg.includes('viewBox="0 0 900 90"') &&
-    files.dividerSvg.includes('#1D3557') &&
+    files.dividerSvg.includes('#22192B') &&
     files.dividerSvg.includes('@keyframes');
 
   const requiredTechIds = [
+    'cpp',
     'py',
     'ts',
     'js',
+    'html',
+    'css',
+    'mongodb',
+    'express',
     'react',
-    'nextjs',
     'nodejs',
+    'nextjs',
+    'tailwind',
+    'postgres',
+    'mysql',
+    'sqlite',
     'pytorch',
     'tensorflow',
-    'postgres',
-    'sqlite',
     'git',
+    'github',
+    'docker',
+    'postman',
     'linux',
     'vscode',
   ];
@@ -459,7 +483,8 @@ export function auditKitCompliance(files: {
     },
     {
       id: 'tech-stack',
-      label: 'All 13 requested technologies included via skillicons.dev',
+      label:
+        'Expanded tech stack (23 tools: C++, SQL, MERN, AI/ML & DevOps) included via skillicons.dev',
       ok: missingTech.length === 0,
       detail:
         missingTech.length > 0
@@ -482,9 +507,10 @@ export function auditKitCompliance(files: {
       ok: !hasNeonCyan,
     },
     {
-      id: 'hero-and-divider-svg',
-      label: 'Hero (900×280) and end divider (900×90) SVGs have CSS @keyframes',
-      ok: heroHasSizeAndKeyframes && dividerHasSizeAndKeyframes,
+      id: 'hero-and-divider-media',
+      label:
+        'Animated winter-hero.gif (900×340) and closing winter-divider.svg (900×90) ready',
+      ok: files.hasHeroGif && dividerHasSizeAndKeyframes,
     },
   ];
 

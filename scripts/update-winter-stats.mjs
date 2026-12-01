@@ -12,10 +12,10 @@ const FALLBACK_DATA = {
   pullRequests: 14,
   issues: 9,
   topLanguages: [
-    { name: 'Python', pct: 42.4, color: '#FBBF24' },
-    { name: 'TypeScript', pct: 28.6, color: '#93C5FD' },
-    { name: 'JavaScript', pct: 16.5, color: '#F59E0B' },
-    { name: 'Jupyter', pct: 12.5, color: '#2D6A4F' },
+    { name: 'Python', pct: 42.4, color: '#E9A773' },
+    { name: 'TypeScript', pct: 28.6, color: '#DAA48D' },
+    { name: 'JavaScript', pct: 16.5, color: '#DB754C' },
+    { name: 'Jupyter', pct: 12.5, color: '#947984' },
   ],
   dailySeries: [
     { date: 'Day 1', count: 2 },
@@ -116,7 +116,7 @@ async function fetchLiveGitHubData(username, token) {
     }
   }
 
-  const winterPalette = ['#FBBF24', '#93C5FD', '#F59E0B', '#2D6A4F'];
+  const duskPalette = ['#E9A773', '#DAA48D', '#DB754C', '#947984'];
   const totalBytes = [...langTotals.values()].reduce((a, b) => a + b, 0) || 1;
   const topLanguages = [...langTotals.entries()]
     .sort((a, b) => b[1] - a[1])
@@ -124,7 +124,7 @@ async function fetchLiveGitHubData(username, token) {
     .map(([name, bytes], i) => ({
       name: name === 'Jupyter Notebook' ? 'Jupyter' : name,
       pct: Number(((bytes / totalBytes) * 100).toFixed(1)),
-      color: winterPalette[i % winterPalette.length],
+      color: duskPalette[i % duskPalette.length],
     }));
 
   const allDays = (
@@ -178,8 +178,8 @@ export function renderWinterStatsSvg(data, username) {
       return `
     <g transform="translate(${x}, ${y})">
       <rect x="0" y="-9" width="10" height="10" rx="3" fill="${l.color}" />
-      <text x="18" y="0" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="13" fill="#E2E8F0">${escapeXml(l.name)}</text>
-      <text x="174" y="0" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600" fill="#BAE6FD">${l.pct}%</text>
+      <text x="18" y="0" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="13" fill="#EDE4EA">${escapeXml(l.name)}</text>
+      <text x="174" y="0" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600" fill="#F3C8B2">${l.pct}%</text>
     </g>`;
     })
     .join('');
@@ -191,53 +191,53 @@ export function renderWinterStatsSvg(data, username) {
     </clipPath>
   </defs>
 
-  <!-- Curved Midnight Winter Navy Card -->
-  <rect x="1" y="1" width="878" height="194" rx="18" ry="18" fill="#13233F" stroke="#3B6998" stroke-width="1.5" />
+  <!-- Curved Winter Dusk Plum Card -->
+  <rect x="1" y="1" width="878" height="194" rx="18" ry="18" fill="#22192B" stroke="#7F6678" stroke-width="1.5" />
 
-  <!-- Subtle vertical frost divider -->
-  <line x1="440" y1="24" x2="440" y2="172" stroke="#3B6998" stroke-opacity="0.45" stroke-width="1" />
+  <!-- Subtle vertical mauve divider -->
+  <line x1="440" y1="24" x2="440" y2="172" stroke="#7F6678" stroke-opacity="0.45" stroke-width="1" />
 
   <!-- Left Panel: Account Stats -->
-  <text x="30" y="38" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="17" font-weight="700" fill="#FBBF24">
+  <text x="30" y="38" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="17" font-weight="700" fill="#E9A773">
     @${escapeXml(username)} — Winter Summary
   </text>
-  <text x="30" y="58" font-family="'JetBrains Mono', monospace" font-size="11" fill="#93C5FD">
+  <text x="30" y="58" font-family="'JetBrains Mono', monospace" font-size="11" fill="#DAA48D">
     Auto-synced via GitHub Action · Zero external timeouts
   </text>
 
   <g transform="translate(30, 86)" font-family="'Segoe UI', Ubuntu, sans-serif">
-    <text x="0" y="0" font-size="13" fill="#93C5FD">Commits (1y)</text>
-    <text x="176" y="0" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" fill="#F8FAFC">${data.totalCommitsLastYear}</text>
+    <text x="0" y="0" font-size="13" fill="#DAA48D">Commits (1y)</text>
+    <text x="176" y="0" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" fill="#F7ECE5">${data.totalCommitsLastYear}</text>
 
-    <text x="206" y="0" font-size="13" fill="#93C5FD">Public Repos</text>
-    <text x="380" y="0" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" fill="#F8FAFC">${data.totalRepos}</text>
+    <text x="206" y="0" font-size="13" fill="#DAA48D">Public Repos</text>
+    <text x="380" y="0" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" fill="#F7ECE5">${data.totalRepos}</text>
 
-    <line x1="0" y1="14" x2="380" y2="14" stroke="#3B6998" stroke-opacity="0.3" />
+    <line x1="0" y1="14" x2="380" y2="14" stroke="#7F6678" stroke-opacity="0.32" />
 
-    <text x="0" y="38" font-size="13" fill="#93C5FD">Stars Earned</text>
-    <text x="176" y="38" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" fill="#FBBF24">${data.totalStars}</text>
+    <text x="0" y="38" font-size="13" fill="#DAA48D">Stars Earned</text>
+    <text x="176" y="38" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" fill="#E9A773">${data.totalStars}</text>
 
-    <text x="206" y="38" font-size="13" fill="#93C5FD">PRs Merged</text>
-    <text x="380" y="38" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" fill="#F8FAFC">${data.pullRequests}</text>
+    <text x="206" y="38" font-size="13" fill="#DAA48D">PRs Merged</text>
+    <text x="380" y="38" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" fill="#F7ECE5">${data.pullRequests}</text>
 
-    <line x1="0" y1="52" x2="380" y2="52" stroke="#3B6998" stroke-opacity="0.3" />
+    <line x1="0" y1="52" x2="380" y2="52" stroke="#7F6678" stroke-opacity="0.32" />
 
-    <text x="0" y="76" font-size="13" fill="#93C5FD">Issues Logged</text>
-    <text x="176" y="76" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" fill="#F8FAFC">${data.issues}</text>
+    <text x="0" y="76" font-size="13" fill="#DAA48D">Issues Logged</text>
+    <text x="176" y="76" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" fill="#F7ECE5">${data.issues}</text>
 
-    <text x="206" y="76" font-size="13" fill="#93C5FD">Theme</text>
-    <text x="380" y="76" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600" fill="#BAE6FD">Winter Cabin</text>
+    <text x="206" y="76" font-size="13" fill="#DAA48D">Theme</text>
+    <text x="380" y="76" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600" fill="#F3C8B2">Winter Dusk</text>
   </g>
 
   <!-- Right Panel: Top Languages -->
-  <text x="472" y="38" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="17" font-weight="700" fill="#FBBF24">
+  <text x="472" y="38" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="17" font-weight="700" fill="#E9A773">
     Top Languages
   </text>
-  <text x="472" y="58" font-family="'JetBrains Mono', monospace" font-size="11" fill="#93C5FD">
+  <text x="472" y="58" font-family="'JetBrains Mono', monospace" font-size="11" fill="#DAA48D">
     Language distribution across owned repos
   </text>
 
-  <rect x="472" y="86" width="368" height="12" rx="6" fill="#0B172A" />
+  <rect x="472" y="86" width="368" height="12" rx="6" fill="#16101E" />
   <g clip-path="url(#lang-bar-clip)">
     ${barSegments}
   </g>
@@ -280,48 +280,48 @@ export function renderActivityGraphSvg(data, username) {
       const y = padT + ratio * (h - padT - padB);
       const label = Math.round((1 - ratio) * maxCount);
       return `
-    <line x1="${padL}" y1="${y.toFixed(1)}" x2="${w - padR}" y2="${y.toFixed(1)}" stroke="#3B6998" stroke-opacity="0.32" stroke-dasharray="4 4" />
-    <text x="${padL - 10}" y="${(y + 4).toFixed(1)}" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10" fill="#93C5FD">${label}</text>`;
+    <line x1="${padL}" y1="${y.toFixed(1)}" x2="${w - padR}" y2="${y.toFixed(1)}" stroke="#7F6678" stroke-opacity="0.34" stroke-dasharray="4 4" />
+    <text x="${padL - 10}" y="${(y + 4).toFixed(1)}" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10" fill="#DAA48D">${label}</text>`;
     })
     .join('');
 
   const dots = coords
     .map(
       (pt) =>
-        `<circle cx="${pt.x.toFixed(1)}" cy="${pt.y.toFixed(1)}" r="3.5" fill="#BAE6FD" stroke="#13233F" stroke-width="1.5" />`
+        `<circle cx="${pt.x.toFixed(1)}" cy="${pt.y.toFixed(1)}" r="3.5" fill="#F3C8B2" stroke="#22192B" stroke-width="1.5" />`
     )
     .join('\n    ');
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" role="img" aria-label="${escapeXml(username)} 30-Day Contribution Activity Graph">
   <defs>
     <linearGradient id="winter-area" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#2D6A4F" stop-opacity="0.72" />
-      <stop offset="100%" stop-color="#13233F" stop-opacity="0.06" />
+      <stop offset="0%" stop-color="#DB754C" stop-opacity="0.58" />
+      <stop offset="100%" stop-color="#22192B" stop-opacity="0.06" />
     </linearGradient>
   </defs>
 
-  <!-- Curved Midnight Winter Navy Container -->
-  <rect x="1" y="1" width="${w - 2}" height="${h - 2}" rx="18" ry="18" fill="#13233F" stroke="#3B6998" stroke-width="1.5" />
+  <!-- Curved Winter Dusk Plum Container -->
+  <rect x="1" y="1" width="${w - 2}" height="${h - 2}" rx="18" ry="18" fill="#22192B" stroke="#7F6678" stroke-width="1.5" />
 
-  <text x="30" y="34" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="17" font-weight="700" fill="#FBBF24">
+  <text x="30" y="34" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="17" font-weight="700" fill="#E9A773">
     @${escapeXml(username)} — 30-Day Contribution Activity
   </text>
-  <text x="${w - 30}" y="34" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600" fill="#BAE6FD">
+  <text x="${w - 30}" y="34" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600" fill="#F3C8B2">
     ${total30} contributions (30d)
   </text>
 
   ${gridLines}
 
   <path d="${areaPath}" fill="url(#winter-area)" />
-  <path d="${linePath}" fill="none" stroke="#FBBF24" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="${linePath}" fill="none" stroke="#E9A773" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
 
   <g>
     ${dots}
   </g>
 
-  <text x="${padL}" y="${h - 12}" font-family="'JetBrains Mono', monospace" font-size="10" fill="#93C5FD">30 days ago</text>
-  <text x="${(w / 2).toFixed(0)}" y="${h - 12}" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" fill="#93C5FD">Daily Commit &amp; Contribution Pulse</text>
-  <text x="${w - padR}" y="${h - 12}" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10" fill="#FBBF24">Today</text>
+  <text x="${padL}" y="${h - 12}" font-family="'JetBrains Mono', monospace" font-size="10" fill="#DAA48D">30 days ago</text>
+  <text x="${(w / 2).toFixed(0)}" y="${h - 12}" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" fill="#DAA48D">Daily Commit &amp; Contribution Pulse</text>
+  <text x="${w - padR}" y="${h - 12}" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10" fill="#E9A773">Today</text>
 </svg>
 `;
 }

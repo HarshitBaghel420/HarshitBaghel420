@@ -39,3 +39,12 @@ export function downloadTextFile(
   document.body.removeChild(link);
   URL.revokeObjectURL(url);
 }
+
+export function downloadAssetUrl(filename: string, assetUrl: string): void {
+  const link = document.createElement('a');
+  link.href = assetUrl;
+  link.download = filename;
+  document.body.appendChild(link);
+  link.click();
+  document.body.removeChild(link);
+}

@@ -3,7 +3,6 @@ import { Check, Copy, Download, FileCode2 } from 'lucide-react';
 import readmeRaw from '../../README.md?raw';
 import workflowRaw from '../../.github/workflows/update-winter-stats.yml?raw';
 import statsScriptRaw from '../../scripts/update-winter-stats.mjs?raw';
-import heroSvgRaw from '../../assets/winter-hero.svg?raw';
 import dividerSvgRaw from '../../assets/winter-divider.svg?raw';
 import statsSvgRaw from '../../assets/winter-stats.svg?raw';
 import activitySvgRaw from '../../assets/winter-activity-graph.svg?raw';
@@ -13,7 +12,6 @@ type FileKey =
   | 'readme'
   | 'workflow'
   | 'script'
-  | 'hero'
   | 'stats'
   | 'activity'
   | 'divider';
@@ -39,12 +37,6 @@ const FILES: Record<
     downloadName: 'update-winter-stats.mjs',
     mime: 'text/javascript;charset=utf-8',
     content: statsScriptRaw,
-  },
-  hero: {
-    path: 'assets/winter-hero.svg',
-    downloadName: 'winter-hero.svg',
-    mime: 'image/svg+xml',
-    content: heroSvgRaw,
   },
   stats: {
     path: 'assets/winter-stats.svg',
@@ -86,14 +78,14 @@ export function MarkdownViewer() {
       aria-label="Deliverable Source Files"
       className="mx-auto max-w-5xl space-y-6"
     >
-      <div className="flex flex-wrap items-end justify-between gap-4 border-b border-[#3B6998]/30 pb-5">
+      <div className="flex flex-wrap items-end justify-between gap-4 border-b border-[#7F6678]/35 pb-5">
         <div>
-          <h1 className="font-display text-2xl font-bold tracking-tight text-[#F8FAFC] sm:text-3xl">
+          <h1 className="font-display text-2xl font-bold tracking-tight text-[#F7ECE5] sm:text-3xl">
             Deliverable Source Files
           </h1>
-          <p className="mt-1 text-sm text-[#CBD5E1]">
+          <p className="mt-1 text-sm text-[#EDE4EA]">
             Ready to commit directly to the{' '}
-            <span className="font-mono text-[#FBBF24]">
+            <span className="font-mono text-[#E9A773]">
               HarshitBaghel420/HarshitBaghel420
             </span>{' '}
             profile repository.
@@ -104,11 +96,11 @@ export function MarkdownViewer() {
           <button
             type="button"
             onClick={handleCopy}
-            className="inline-flex items-center gap-1.5 rounded-lg border border-[#3B6998] bg-[#13233F] px-3.5 py-2 text-xs font-medium text-[#F8FAFC] hover:border-[#FBBF24] transition-colors cursor-pointer whitespace-nowrap"
+            className="inline-flex items-center gap-1.5 rounded-lg border border-[#7F6678] bg-[#22192B] px-3.5 py-2 text-xs font-medium text-[#F7ECE5] hover:border-[#E9A773] transition-colors cursor-pointer whitespace-nowrap"
           >
             {copied ? (
               <>
-                <Check className="h-3.5 w-3.5 text-[#FBBF24]" aria-hidden="true" />
+                <Check className="h-3.5 w-3.5 text-[#E9A773]" aria-hidden="true" />
                 <span>Copied File</span>
               </>
             ) : (
@@ -123,7 +115,7 @@ export function MarkdownViewer() {
             onClick={() =>
               downloadTextFile(active.downloadName, active.content, active.mime)
             }
-            className="inline-flex items-center gap-1.5 rounded-lg bg-[#2D6A4F] px-3.5 py-2 text-xs font-semibold text-[#F8FAFC] hover:bg-[#377F5F] transition-colors cursor-pointer whitespace-nowrap"
+            className="inline-flex items-center gap-1.5 rounded-lg bg-[#9E472A] px-3.5 py-2 text-xs font-semibold text-[#F7ECE5] hover:bg-[#DB754C] transition-colors cursor-pointer whitespace-nowrap"
           >
             <Download className="h-3.5 w-3.5" aria-hidden="true" />
             <span>Download {active.downloadName}</span>
@@ -131,9 +123,9 @@ export function MarkdownViewer() {
         </div>
       </div>
 
-      <div className="overflow-hidden rounded-xl border border-[#3B6998]/55 bg-[#0D1117]">
+      <div className="overflow-hidden rounded-xl border border-[#7F6678]/55 bg-[#0D1117]">
         {/* File selector bar */}
-        <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#3B6998]/40 bg-[#13233F] px-4 py-2.5">
+        <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#7F6678]/40 bg-[#22192B] px-4 py-2.5">
           <div
             role="tablist"
             aria-label="Deliverable files"
@@ -153,8 +145,8 @@ export function MarkdownViewer() {
                   }}
                   className={`inline-flex items-center gap-1.5 rounded-md px-3 py-1.5 font-mono text-xs transition-colors cursor-pointer whitespace-nowrap ${
                     isSelected
-                      ? 'bg-[#0B172A] text-[#FBBF24] border border-[#3B6998]'
-                      : 'text-[#CBD5E1] hover:text-[#F8FAFC]'
+                      ? 'bg-[#16101E] text-[#E9A773] border border-[#7F6678]'
+                      : 'text-[#EDE4EA] hover:text-[#F7ECE5]'
                   }`}
                 >
                   <FileCode2 className="h-3.5 w-3.5" aria-hidden="true" />
@@ -163,12 +155,12 @@ export function MarkdownViewer() {
               );
             })}
           </div>
-          <span className="font-mono text-xs text-[#93C5FD] tabular-nums">
+          <span className="font-mono text-xs text-[#DAA48D] tabular-nums">
             {lineCount} lines
           </span>
         </div>
 
-        <pre className="max-h-[620px] overflow-auto p-5 font-mono text-xs leading-relaxed text-[#E2E8F0]">
+        <pre className="max-h-[620px] overflow-auto p-5 font-mono text-xs leading-relaxed text-[#EDE4EA]">
           <code>{active.content}</code>
         </pre>
       </div>

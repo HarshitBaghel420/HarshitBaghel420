@@ -12,10 +12,7 @@ import {
 
 const rootDir = path.resolve(import.meta.dirname, '../..');
 const readmeOnDisk = fs.readFileSync(path.join(rootDir, 'README.md'), 'utf8');
-const heroSvgOnDisk = fs.readFileSync(
-  path.join(rootDir, 'assets/winter-hero.svg'),
-  'utf8'
-);
+const heroGifStat = fs.statSync(path.join(rootDir, 'assets/winter-hero.gif'));
 const dividerSvgOnDisk = fs.readFileSync(
   path.join(rootDir, 'assets/winter-divider.svg'),
   'utf8'
@@ -58,15 +55,15 @@ test('zigzag projects follow alternating left/right sketch with TabPulse and Rot
   assert.equal(COMPACT_PROJECTS.length, 3);
 });
 
-test('tech stack covers all 13 requested tools', () => {
+test('tech stack covers all 23 tools including C++, SQL, and MERN', () => {
   const totalTools = TECH_STACK.reduce((sum, cat) => sum + cat.items.length, 0);
-  assert.equal(totalTools, 13);
+  assert.equal(totalTools, 23);
 });
 
 test('deliverables on disk pass every winter-cabin compliance check', () => {
   const result = auditKitCompliance({
     readme: readmeOnDisk,
-    heroSvg: heroSvgOnDisk,
+    hasHeroGif: heroGifStat.size > 10000,
     dividerSvg: dividerSvgOnDisk,
     cardSvgs,
   });

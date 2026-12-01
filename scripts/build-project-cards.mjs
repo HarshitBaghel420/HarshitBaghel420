@@ -19,34 +19,34 @@ function buildDescriptionCard({
   lines,
   footerLeft,
   footerRight,
-  accentColor = '#FBBF24',
+  accentColor = '#E9A773',
   titleSize = 20,
   starCount = null,
 }) {
   const textLines = lines
     .map(
       (line, i) =>
-        `<text x="28" y="${108 + i * 24}" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="14" fill="#E2E8F0">${escapeXml(line)}</text>`
+        `<text x="28" y="${108 + i * 24}" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="14" fill="#EDE4EA">${escapeXml(line)}</text>`
     )
     .join('\n  ');
 
   const starBadge =
     typeof starCount === 'number'
       ? `<g transform="translate(88, 234)">
-      <polygon points="6,0 7.8,3.8 12,4.4 9,7.3 9.7,11.5 6,9.5 2.3,11.5 3,7.3 0,4.4 4.2,3.8" fill="#FBBF24" />
-      <text x="16" y="10" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="600" fill="#FBBF24">${starCount}</text>
+      <polygon points="6,0 7.8,3.8 12,4.4 9,7.3 9.7,11.5 6,9.5 2.3,11.5 3,7.3 0,4.4 4.2,3.8" fill="#E9A773" />
+      <text x="16" y="10" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="600" fill="#E9A773">${starCount}</text>
     </g>`
       : '';
 
   const rightFontSize = footerRight.length > 25 ? 10 : 11;
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 270" width="430" height="270" role="img" aria-label="${escapeXml(title)}">
-  <rect x="1" y="1" width="428" height="268" rx="18" ry="18" fill="#13233F" stroke="#3B6998" stroke-width="1.5" />
+  <rect x="1" y="1" width="428" height="268" rx="18" ry="18" fill="#22192B" stroke="#7F6678" stroke-width="1.5" />
 
   <!-- Subtle corner snow pixel detail -->
-  <rect x="394" y="20" width="4" height="4" fill="#BAE6FD" opacity="0.55" />
-  <rect x="402" y="28" width="3" height="3" fill="#93C5FD" opacity="0.4" />
+  <rect x="394" y="20" width="4" height="4" fill="#F3C8B2" opacity="0.55" />
+  <rect x="402" y="28" width="3" height="3" fill="#DAA48D" opacity="0.4" />
 
-  <text x="28" y="38" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.2" fill="#93C5FD">
+  <text x="28" y="38" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.2" fill="#DAA48D">
     ${escapeXml(eyebrow)}
   </text>
 
@@ -56,13 +56,13 @@ function buildDescriptionCard({
 
   <!-- Accent rule -->
   <rect x="28" y="80" width="54" height="3" rx="1.5" fill="${accentColor}" />
-  <rect x="88" y="80" width="14" height="3" rx="1.5" fill="#2D6A4F" />
+  <rect x="88" y="80" width="14" height="3" rx="1.5" fill="#DB754C" />
 
   ${textLines}
 
-  <line x1="28" y1="220" x2="402" y2="220" stroke="#3B6998" stroke-opacity="0.38" stroke-width="1" />
+  <line x1="28" y1="220" x2="402" y2="220" stroke="#7F6678" stroke-opacity="0.42" stroke-width="1" />
 
-  <text x="28" y="244" font-family="'JetBrains Mono', monospace" font-size="11" fill="#BAE6FD">
+  <text x="28" y="244" font-family="'JetBrains Mono', monospace" font-size="11" fill="#F3C8B2">
     ${escapeXml(footerLeft)}
   </text>
   ${starBadge}
@@ -85,37 +85,37 @@ function buildCompactCard({
   const body = lines
     .map(
       (line, i) =>
-        `<text x="22" y="${84 + i * 20}" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="12.5" fill="#E2E8F0">${escapeXml(line)}</text>`
+        `<text x="22" y="${84 + i * 20}" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="12.5" fill="#EDE4EA">${escapeXml(line)}</text>`
     )
     .join('\n  ');
 
   const starEl =
     typeof starCount === 'number'
       ? `<g transform="translate(238, 22)">
-      <polygon points="5.5,0 7.1,3.4 11,4 8.2,6.7 8.9,10.5 5.5,8.7 2.1,10.5 2.8,6.7 0,4 3.9,3.4" fill="#FBBF24" />
-      <text x="15" y="9.5" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700" fill="#FBBF24">${starCount}</text>
+      <polygon points="5.5,0 7.1,3.4 11,4 8.2,6.7 8.9,10.5 5.5,8.7 2.1,10.5 2.8,6.7 0,4 3.9,3.4" fill="#E9A773" />
+      <text x="15" y="9.5" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700" fill="#E9A773">${starCount}</text>
     </g>`
       : '';
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 284 168" width="284" height="168" role="img" aria-label="${escapeXml(title)}">
-  <rect x="1" y="1" width="282" height="166" rx="18" ry="18" fill="#13233F" stroke="#3B6998" stroke-width="1.5" />
+  <rect x="1" y="1" width="282" height="166" rx="18" ry="18" fill="#22192B" stroke="#7F6678" stroke-width="1.5" />
 
-  <text x="22" y="32" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="600" fill="#93C5FD">
+  <text x="22" y="32" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="600" fill="#DAA48D">
     ${escapeXml(eyebrow)}
   </text>
   ${starEl}
 
-  <text x="22" y="56" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="${titleSize}" font-weight="700" fill="#FBBF24">
+  <text x="22" y="56" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="${titleSize}" font-weight="700" fill="#E9A773">
     ${escapeXml(title)}
   </text>
 
   ${body}
 
-  <line x1="22" y1="130" x2="262" y2="130" stroke="#3B6998" stroke-opacity="0.35" />
-  <text x="22" y="150" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#BAE6FD">
+  <line x1="22" y1="130" x2="262" y2="130" stroke="#7F6678" stroke-opacity="0.4" />
+  <text x="22" y="150" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#F3C8B2">
     ${escapeXml(footerLeft)}
   </text>
-  <text x="262" y="150" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="600" fill="#FBBF24">
+  <text x="262" y="150" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="600" fill="#E9A773">
     ${escapeXml(footerRight)}
   </text>
 </svg>
@@ -130,33 +130,33 @@ function buildTabPulseImgCard(tabpulseB64) {
     </clipPath>
   </defs>
 
-  <rect x="1" y="1" width="428" height="268" rx="18" ry="18" fill="#13233F" stroke="#3B6998" stroke-width="1.5" />
+  <rect x="1" y="1" width="428" height="268" rx="18" ry="18" fill="#22192B" stroke="#7F6678" stroke-width="1.5" />
 
   <!-- Left Side Highlight Panel -->
-  <text x="24" y="38" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="600" letter-spacing="1.1" fill="#93C5FD">
+  <text x="24" y="38" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="600" letter-spacing="1.1" fill="#DAA48D">
     LIVE EXTENSION UI
   </text>
-  <text x="24" y="64" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="19" font-weight="700" fill="#F8FAFC">
+  <text x="24" y="64" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="19" font-weight="700" fill="#F7ECE5">
     TabPulse Popup
   </text>
-  <rect x="24" y="76" width="46" height="3" rx="1.5" fill="#FBBF24" />
+  <rect x="24" y="76" width="46" height="3" rx="1.5" fill="#E9A773" />
 
   <g transform="translate(24, 100)">
-    <rect x="0" y="0" width="194" height="44" rx="10" fill="#0B172A" stroke="#3B6998" stroke-opacity="0.45" />
-    <text x="14" y="19" font-family="'JetBrains Mono', monospace" font-size="10" fill="#93C5FD">TAB HEALTH</text>
-    <text x="14" y="35" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="700" fill="#FBBF24">74 Open · 72 Frozen</text>
+    <rect x="0" y="0" width="194" height="44" rx="10" fill="#16101E" stroke="#7F6678" stroke-opacity="0.55" />
+    <text x="14" y="19" font-family="'JetBrains Mono', monospace" font-size="10" fill="#DAA48D">TAB HEALTH</text>
+    <text x="14" y="35" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="700" fill="#E9A773">74 Open · 72 Frozen</text>
 
-    <rect x="0" y="54" width="194" height="44" rx="10" fill="#0B172A" stroke="#3B6998" stroke-opacity="0.45" />
-    <text x="14" y="73" font-family="'JetBrains Mono', monospace" font-size="10" fill="#93C5FD">MEMORY RECLAIMED</text>
-    <text x="14" y="89" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="700" fill="#BAE6FD">~8.5 GB in 715 ms</text>
+    <rect x="0" y="54" width="194" height="44" rx="10" fill="#16101E" stroke="#7F6678" stroke-opacity="0.55" />
+    <text x="14" y="73" font-family="'JetBrains Mono', monospace" font-size="10" fill="#DAA48D">MEMORY RECLAIMED</text>
+    <text x="14" y="89" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="700" fill="#F3C8B2">~8.5 GB in 715 ms</text>
 
-    <rect x="0" y="108" width="194" height="44" rx="10" fill="#0B172A" stroke="#2D6A4F" stroke-opacity="0.8" />
-    <text x="14" y="127" font-family="'JetBrains Mono', monospace" font-size="10" fill="#93C5FD">PRIVACY</text>
-    <text x="14" y="143" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="700" fill="#F8FAFC">Local only · 0 calls</text>
+    <rect x="0" y="108" width="194" height="44" rx="10" fill="#16101E" stroke="#DB754C" stroke-opacity="0.8" />
+    <text x="14" y="127" font-family="'JetBrains Mono', monospace" font-size="10" fill="#DAA48D">PRIVACY</text>
+    <text x="14" y="143" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="700" fill="#F7ECE5">Local only · 0 calls</text>
   </g>
 
   <!-- Right Side Framed Extension Screenshot -->
-  <rect x="237" y="13" width="176" height="244" rx="13" ry="13" fill="#0B172A" stroke="#3B6998" stroke-width="1.2" />
+  <rect x="237" y="13" width="176" height="244" rx="13" ry="13" fill="#16101E" stroke="#7F6678" stroke-width="1.2" />
   <image
     href="data:image/jpeg;base64,${tabpulseB64}"
     x="238"
@@ -178,9 +178,9 @@ function buildRotoscopeImgCard(rotoscopeB64) {
     </clipPath>
   </defs>
 
-  <rect x="1" y="1" width="428" height="268" rx="18" ry="18" fill="#13233F" stroke="#3B6998" stroke-width="1.5" />
+  <rect x="1" y="1" width="428" height="268" rx="18" ry="18" fill="#22192B" stroke="#7F6678" stroke-width="1.5" />
 
-  <rect x="13" y="13" width="404" height="216" rx="14" ry="14" fill="#0B172A" stroke="#2D6A4F" stroke-width="1.5" />
+  <rect x="13" y="13" width="404" height="216" rx="14" ry="14" fill="#16101E" stroke="#DB754C" stroke-width="1.4" />
   <image
     href="data:image/png;base64,${rotoscopeB64}"
     x="14"
@@ -191,10 +191,10 @@ function buildRotoscopeImgCard(rotoscopeB64) {
     clip-path="url(#roto-clip)"
   />
 
-  <text x="20" y="250" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="600" fill="#93C5FD">
+  <text x="20" y="250" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="600" fill="#DAA48D">
     OUTPUT FRAME · TWO-TONE SILHOUETTE
   </text>
-  <text x="410" y="250" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700" fill="#FBBF24">
+  <text x="410" y="250" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700" fill="#E9A773">
     Rotoscope
   </text>
 </svg>
@@ -203,35 +203,35 @@ function buildRotoscopeImgCard(rotoscopeB64) {
 
 function buildNl2SqlImgCard() {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 270" width="430" height="270" role="img" aria-label="Intelligent Data Dictionary Agent NL2SQL Architecture">
-  <rect x="1" y="1" width="428" height="268" rx="18" ry="18" fill="#13233F" stroke="#3B6998" stroke-width="1.5" />
+  <rect x="1" y="1" width="428" height="268" rx="18" ry="18" fill="#22192B" stroke="#7F6678" stroke-width="1.5" />
 
-  <text x="24" y="36" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="600" letter-spacing="1.1" fill="#93C5FD">
+  <text x="24" y="36" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="600" letter-spacing="1.1" fill="#DAA48D">
     NL2SQL &amp; SCHEMA PIPELINE
   </text>
-  <text x="24" y="60" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="18" font-weight="700" fill="#F8FAFC">
+  <text x="24" y="60" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="18" font-weight="700" fill="#F7ECE5">
     Natural Language to Enterprise SQL
   </text>
 
   <!-- Step 1 -->
-  <rect x="24" y="84" width="382" height="44" rx="11" fill="#0B172A" stroke="#3B6998" stroke-opacity="0.55" />
-  <text x="40" y="103" font-family="'JetBrains Mono', monospace" font-size="10" fill="#93C5FD">01 · INPUT QUERY</text>
-  <text x="40" y="119" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="12.5" fill="#F8FAFC">&quot;Show monthly revenue by region for Q4&quot;</text>
+  <rect x="24" y="84" width="382" height="44" rx="11" fill="#16101E" stroke="#7F6678" stroke-opacity="0.55" />
+  <text x="40" y="103" font-family="'JetBrains Mono', monospace" font-size="10" fill="#DAA48D">01 · INPUT QUERY</text>
+  <text x="40" y="119" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="12.5" fill="#F7ECE5">&quot;Show monthly revenue by region for Q4&quot;</text>
 
   <!-- Connector -->
-  <line x1="215" y1="128" x2="215" y2="144" stroke="#FBBF24" stroke-width="2" />
+  <line x1="215" y1="128" x2="215" y2="144" stroke="#E9A773" stroke-width="2" />
 
   <!-- Step 2 -->
-  <rect x="24" y="144" width="382" height="44" rx="11" fill="#0B172A" stroke="#2D6A4F" stroke-width="1.4" />
-  <text x="40" y="163" font-family="'JetBrains Mono', monospace" font-size="10" fill="#FBBF24">02 · DATA DICTIONARY AGENT</text>
-  <text x="40" y="179" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="12.5" fill="#E2E8F0">Schema Crawler · Column Docs · Context Grounding</text>
+  <rect x="24" y="144" width="382" height="44" rx="11" fill="#16101E" stroke="#DB754C" stroke-width="1.4" />
+  <text x="40" y="163" font-family="'JetBrains Mono', monospace" font-size="10" fill="#E9A773">02 · DATA DICTIONARY AGENT</text>
+  <text x="40" y="179" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="12.5" fill="#EDE4EA">Schema Crawler · Column Docs · Context Grounding</text>
 
   <!-- Connector -->
-  <line x1="215" y1="188" x2="215" y2="204" stroke="#FBBF24" stroke-width="2" />
+  <line x1="215" y1="188" x2="215" y2="204" stroke="#E9A773" stroke-width="2" />
 
   <!-- Step 3 -->
-  <rect x="24" y="204" width="382" height="44" rx="11" fill="#0B172A" stroke="#3B6998" stroke-opacity="0.55" />
-  <text x="40" y="223" font-family="'JetBrains Mono', monospace" font-size="10" fill="#BAE6FD">03 · VERIFIED SQL OUTPUT</text>
-  <text x="40" y="239" font-family="'JetBrains Mono', monospace" font-size="11.5" fill="#FBBF24">SELECT region, SUM(total) FROM sales GROUP BY 1;</text>
+  <rect x="24" y="204" width="382" height="44" rx="11" fill="#16101E" stroke="#7F6678" stroke-opacity="0.55" />
+  <text x="40" y="223" font-family="'JetBrains Mono', monospace" font-size="10" fill="#F3C8B2">03 · VERIFIED SQL OUTPUT</text>
+  <text x="40" y="239" font-family="'JetBrains Mono', monospace" font-size="11.5" fill="#E9A773">SELECT region, SUM(total) FROM sales GROUP BY 1;</text>
 </svg>
 `;
 }

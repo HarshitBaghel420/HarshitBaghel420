@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Check, Copy, Download } from 'lucide-react';
-import heroSvgUrl from '../../assets/winter-hero.svg';
+import heroGifUrl from '../../assets/winter-hero.gif';
 import dividerSvgUrl from '../../assets/winter-divider.svg';
 import statsSvgUrl from '../../assets/winter-stats.svg';
 import activitySvgUrl from '../../assets/winter-activity-graph.svg';
@@ -10,7 +10,6 @@ import cardRotoscopeImgUrl from '../../assets/card-rotoscope-img.svg';
 import cardRotoscopeDescUrl from '../../assets/card-rotoscope-desc.svg';
 import cardNl2sqlDescUrl from '../../assets/card-nl2sql-desc.svg';
 import cardNl2sqlImgUrl from '../../assets/card-nl2sql-img.svg';
-import heroSvgRaw from '../../assets/winter-hero.svg?raw';
 import dividerSvgRaw from '../../assets/winter-divider.svg?raw';
 import statsSvgRaw from '../../assets/winter-stats.svg?raw';
 import activitySvgRaw from '../../assets/winter-activity-graph.svg?raw';
@@ -20,24 +19,28 @@ import cardRotoscopeImgRaw from '../../assets/card-rotoscope-img.svg?raw';
 import cardRotoscopeDescRaw from '../../assets/card-rotoscope-desc.svg?raw';
 import cardNl2sqlDescRaw from '../../assets/card-nl2sql-desc.svg?raw';
 import cardNl2sqlImgRaw from '../../assets/card-nl2sql-img.svg?raw';
-import { copyTextToClipboard, downloadTextFile } from '../utils/fileActions';
+import {
+  copyTextToClipboard,
+  downloadAssetUrl,
+  downloadTextFile,
+} from '../utils/fileActions';
 
 type BackdropMode = 'github-dark' | 'winter-navy' | 'paper-light';
 
 const BACKDROP_STYLES: Record<BackdropMode, { label: string; bg: string }> = {
   'github-dark': { label: 'GitHub Dark', bg: '#0D1117' },
-  'winter-navy': { label: 'Winter Navy', bg: '#13233F' },
-  'paper-light': { label: 'GitHub Light', bg: '#F8FAFC' },
+  'winter-navy': { label: 'Winter Dusk', bg: '#22192B' },
+  'paper-light': { label: 'GitHub Light', bg: '#F7ECE5' },
 };
 
 const INSPECTOR_ITEMS = [
   {
     id: 'hero',
-    title: 'assets/winter-hero.svg',
-    meta: '900 × 280 viewBox · Top Hero Banner · Animated Snow, Chimney Smoke, Cabin & Frozen Lake',
-    url: heroSvgUrl,
-    raw: heroSvgRaw,
-    filename: 'winter-hero.svg',
+    title: 'assets/winter-hero.gif',
+    meta: '900 × 340 px · Top Animated Pixel-Art Winter Dusk Hero with HARSHIT BAGHEL',
+    url: heroGifUrl,
+    raw: null as string | null,
+    filename: 'winter-hero.gif',
     maxWidthClass: 'max-w-[900px]',
   },
   {
@@ -115,7 +118,7 @@ const INSPECTOR_ITEMS = [
   {
     id: 'divider',
     title: 'assets/winter-divider.svg',
-    meta: '900 × 90 viewBox · #1D3557 Deep Navy · Closing Divider (Placed Only at End)',
+    meta: '900 × 90 viewBox · #22192B Dusk Plum · Closing Divider (Placed Only at End)',
     url: dividerSvgUrl,
     raw: dividerSvgRaw,
     filename: 'winter-divider.svg',
@@ -140,13 +143,13 @@ export function AssetInspector() {
       aria-label="Pixel-Art SVG Asset Inspector"
       className="mx-auto max-w-5xl space-y-8"
     >
-      <div className="flex flex-wrap items-end justify-between gap-4 border-b border-[#3B6998]/30 pb-5">
+      <div className="flex flex-wrap items-end justify-between gap-4 border-b border-[#7F6678]/35 pb-5">
         <div>
-          <h1 className="font-display text-2xl font-bold tracking-tight text-[#F8FAFC] sm:text-3xl">
+          <h1 className="font-display text-2xl font-bold tracking-tight text-[#F7ECE5] sm:text-3xl">
             Curvy SVG Cards &amp; Pixel-Art Assets
           </h1>
-          <p className="mt-1 text-sm text-[#CBD5E1]">
-            Self-contained <span className="font-mono text-[#FBBF24]">rx=&quot;18&quot;</span> vector cards and animated banners that render reliably on GitHub.
+          <p className="mt-1 text-sm text-[#EDE4EA]">
+            Self-contained <span className="font-mono text-[#E9A773]">rx=&quot;18&quot;</span> vector cards and animated dusk banner that render reliably on GitHub.
           </p>
         </div>
 
@@ -154,7 +157,7 @@ export function AssetInspector() {
         <div
           role="group"
           aria-label="Preview backdrop contrast"
-          className="inline-flex items-center gap-1 rounded-lg border border-[#3B6998]/50 bg-[#13233F] p-1"
+          className="inline-flex items-center gap-1 rounded-lg border border-[#7F6678]/50 bg-[#22192B] p-1"
         >
           {(Object.keys(BACKDROP_STYLES) as BackdropMode[]).map((mode) => {
             const active = backdrop === mode;
@@ -165,8 +168,8 @@ export function AssetInspector() {
                 onClick={() => setBackdrop(mode)}
                 className={`rounded-md px-3 py-1.5 text-xs font-medium whitespace-nowrap transition-colors cursor-pointer ${
                   active
-                    ? 'bg-[#FBBF24] text-[#0B172A] font-semibold'
-                    : 'text-[#CBD5E1] hover:text-[#F8FAFC]'
+                    ? 'bg-[#E9A773] text-[#16101E] font-semibold'
+                    : 'text-[#EDE4EA] hover:text-[#F7ECE5]'
                 }`}
               >
                 {BACKDROP_STYLES[mode].label}
@@ -180,42 +183,46 @@ export function AssetInspector() {
         {INSPECTOR_ITEMS.map((item) => (
           <article
             key={item.id}
-            className="rounded-xl border border-[#3B6998]/55 bg-[#13233F] p-5 sm:p-6 space-y-4"
+            className="rounded-xl border border-[#7F6678]/55 bg-[#22192B] p-5 sm:p-6 space-y-4"
           >
             <div className="flex flex-wrap items-center justify-between gap-4">
               <div>
-                <h2 className="font-display text-lg font-semibold text-[#F8FAFC]">
+                <h2 className="font-display text-lg font-semibold text-[#F7ECE5]">
                   {item.title}
                 </h2>
-                <p className="mt-0.5 font-mono text-xs text-[#93C5FD]">
+                <p className="mt-0.5 font-mono text-xs text-[#DAA48D]">
                   {item.meta}
                 </p>
               </div>
 
               <div className="flex items-center gap-2">
-                <button
-                  type="button"
-                  onClick={() => handleCopy(item.id, item.raw)}
-                  className="inline-flex items-center gap-1.5 rounded-lg border border-[#3B6998] bg-[#0B172A] px-3 py-1.5 text-xs font-medium text-[#F8FAFC] hover:border-[#FBBF24] transition-colors cursor-pointer whitespace-nowrap"
-                >
-                  {copiedId === item.id ? (
-                    <>
-                      <Check className="h-3.5 w-3.5 text-[#FBBF24]" aria-hidden="true" />
-                      <span>Copied SVG</span>
-                    </>
-                  ) : (
-                    <>
-                      <Copy className="h-3.5 w-3.5" aria-hidden="true" />
-                      <span>Copy SVG</span>
-                    </>
-                  )}
-                </button>
+                {item.raw !== null && (
+                  <button
+                    type="button"
+                    onClick={() => handleCopy(item.id, item.raw!)}
+                    className="inline-flex items-center gap-1.5 rounded-lg border border-[#7F6678] bg-[#16101E] px-3 py-1.5 text-xs font-medium text-[#F7ECE5] hover:border-[#E9A773] transition-colors cursor-pointer whitespace-nowrap"
+                  >
+                    {copiedId === item.id ? (
+                      <>
+                        <Check className="h-3.5 w-3.5 text-[#E9A773]" aria-hidden="true" />
+                        <span>Copied SVG</span>
+                      </>
+                    ) : (
+                      <>
+                        <Copy className="h-3.5 w-3.5" aria-hidden="true" />
+                        <span>Copy SVG</span>
+                      </>
+                    )}
+                  </button>
+                )}
                 <button
                   type="button"
                   onClick={() =>
-                    downloadTextFile(item.filename, item.raw, 'image/svg+xml')
+                    item.raw !== null
+                      ? downloadTextFile(item.filename, item.raw, 'image/svg+xml')
+                      : downloadAssetUrl(item.filename, item.url)
                   }
-                  className="inline-flex items-center gap-1.5 rounded-lg bg-[#2D6A4F] px-3 py-1.5 text-xs font-semibold text-[#F8FAFC] hover:bg-[#377F5F] transition-colors cursor-pointer whitespace-nowrap"
+                  className="inline-flex items-center gap-1.5 rounded-lg bg-[#9E472A] px-3 py-1.5 text-xs font-semibold text-[#F7ECE5] hover:bg-[#DB754C] transition-colors cursor-pointer whitespace-nowrap"
                 >
                   <Download className="h-3.5 w-3.5" aria-hidden="true" />
                   <span>Download</span>
@@ -224,7 +231,7 @@ export function AssetInspector() {
             </div>
 
             <div
-              className="rounded-lg border border-[#3B6998]/40 p-4 sm:p-6 transition-colors"
+              className="rounded-lg border border-[#7F6678]/40 p-4 sm:p-6 transition-colors"
               style={{ backgroundColor: BACKDROP_STYLES[backdrop].bg }}
             >
               <img

@@ -5,79 +5,79 @@
     </clipPath>
   </defs>
 
-  <!-- Curved Midnight Winter Navy Card -->
-  <rect x="1" y="1" width="878" height="194" rx="18" ry="18" fill="#13233F" stroke="#3B6998" stroke-width="1.5" />
+  <!-- Curved Winter Dusk Plum Card -->
+  <rect x="1" y="1" width="878" height="194" rx="18" ry="18" fill="#22192B" stroke="#7F6678" stroke-width="1.5" />
 
-  <!-- Subtle vertical frost divider -->
-  <line x1="440" y1="24" x2="440" y2="172" stroke="#3B6998" stroke-opacity="0.45" stroke-width="1" />
+  <!-- Subtle vertical mauve divider -->
+  <line x1="440" y1="24" x2="440" y2="172" stroke="#7F6678" stroke-opacity="0.45" stroke-width="1" />
 
   <!-- Left Panel: Account Stats -->
-  <text x="30" y="38" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="17" font-weight="700" fill="#FBBF24">
+  <text x="30" y="38" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="17" font-weight="700" fill="#E9A773">
     @HarshitBaghel420 — Winter Summary
   </text>
-  <text x="30" y="58" font-family="'JetBrains Mono', monospace" font-size="11" fill="#93C5FD">
+  <text x="30" y="58" font-family="'JetBrains Mono', monospace" font-size="11" fill="#DAA48D">
     Auto-synced via GitHub Action · Zero external timeouts
   </text>
 
   <g transform="translate(30, 86)" font-family="'Segoe UI', Ubuntu, sans-serif">
-    <text x="0" y="0" font-size="13" fill="#93C5FD">Commits (1y)</text>
-    <text x="176" y="0" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" fill="#F8FAFC">77</text>
+    <text x="0" y="0" font-size="13" fill="#DAA48D">Commits (1y)</text>
+    <text x="176" y="0" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" fill="#F7ECE5">73</text>
 
-    <text x="206" y="0" font-size="13" fill="#93C5FD">Public Repos</text>
-    <text x="380" y="0" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" fill="#F8FAFC">17</text>
+    <text x="206" y="0" font-size="13" fill="#DAA48D">Public Repos</text>
+    <text x="380" y="0" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" fill="#F7ECE5">17</text>
 
-    <line x1="0" y1="14" x2="380" y2="14" stroke="#3B6998" stroke-opacity="0.3" />
+    <line x1="0" y1="14" x2="380" y2="14" stroke="#7F6678" stroke-opacity="0.32" />
 
-    <text x="0" y="38" font-size="13" fill="#93C5FD">Stars Earned</text>
-    <text x="176" y="38" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" fill="#FBBF24">0</text>
+    <text x="0" y="38" font-size="13" fill="#DAA48D">Stars Earned</text>
+    <text x="176" y="38" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" fill="#E9A773">0</text>
 
-    <text x="206" y="38" font-size="13" fill="#93C5FD">PRs Merged</text>
-    <text x="380" y="38" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" fill="#F8FAFC">1</text>
+    <text x="206" y="38" font-size="13" fill="#DAA48D">PRs Merged</text>
+    <text x="380" y="38" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" fill="#F7ECE5">1</text>
 
-    <line x1="0" y1="52" x2="380" y2="52" stroke="#3B6998" stroke-opacity="0.3" />
+    <line x1="0" y1="52" x2="380" y2="52" stroke="#7F6678" stroke-opacity="0.32" />
 
-    <text x="0" y="76" font-size="13" fill="#93C5FD">Issues Logged</text>
-    <text x="176" y="76" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" fill="#F8FAFC">0</text>
+    <text x="0" y="76" font-size="13" fill="#DAA48D">Issues Logged</text>
+    <text x="176" y="76" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" fill="#F7ECE5">0</text>
 
-    <text x="206" y="76" font-size="13" fill="#93C5FD">Theme</text>
-    <text x="380" y="76" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600" fill="#BAE6FD">Winter Cabin</text>
+    <text x="206" y="76" font-size="13" fill="#DAA48D">Theme</text>
+    <text x="380" y="76" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600" fill="#F3C8B2">Winter Dusk</text>
   </g>
 
   <!-- Right Panel: Top Languages -->
-  <text x="472" y="38" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="17" font-weight="700" fill="#FBBF24">
+  <text x="472" y="38" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="17" font-weight="700" fill="#E9A773">
     Top Languages
   </text>
-  <text x="472" y="58" font-family="'JetBrains Mono', monospace" font-size="11" fill="#93C5FD">
+  <text x="472" y="58" font-family="'JetBrains Mono', monospace" font-size="11" fill="#DAA48D">
     Language distribution across owned repos
   </text>
 
-  <rect x="472" y="86" width="368" height="12" rx="6" fill="#0B172A" />
+  <rect x="472" y="86" width="368" height="12" rx="6" fill="#16101E" />
   <g clip-path="url(#lang-bar-clip)">
-    <rect x="472.0" y="86" width="236.6" height="12" fill="#FBBF24" />
-    <rect x="708.6" y="86" width="50.8" height="12" fill="#93C5FD" />
-    <rect x="759.4" y="86" width="37.9" height="12" fill="#F59E0B" />
-    <rect x="797.3" y="86" width="26.9" height="12" fill="#2D6A4F" />
+    <rect x="472.0" y="86" width="232.2" height="12" fill="#E9A773" />
+    <rect x="704.2" y="86" width="53.0" height="12" fill="#DAA48D" />
+    <rect x="757.2" y="86" width="38.3" height="12" fill="#DB754C" />
+    <rect x="795.5" y="86" width="28.0" height="12" fill="#947984" />
   </g>
 
   
     <g transform="translate(472, 122)">
-      <rect x="0" y="-9" width="10" height="10" rx="3" fill="#FBBF24" />
-      <text x="18" y="0" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="13" fill="#E2E8F0">JavaScript</text>
-      <text x="174" y="0" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600" fill="#BAE6FD">64.3%</text>
+      <rect x="0" y="-9" width="10" height="10" rx="3" fill="#E9A773" />
+      <text x="18" y="0" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="13" fill="#EDE4EA">JavaScript</text>
+      <text x="174" y="0" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600" fill="#F3C8B2">63.1%</text>
     </g>
     <g transform="translate(662, 122)">
-      <rect x="0" y="-9" width="10" height="10" rx="3" fill="#93C5FD" />
-      <text x="18" y="0" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="13" fill="#E2E8F0">CSS</text>
-      <text x="174" y="0" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600" fill="#BAE6FD">13.8%</text>
+      <rect x="0" y="-9" width="10" height="10" rx="3" fill="#DAA48D" />
+      <text x="18" y="0" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="13" fill="#EDE4EA">CSS</text>
+      <text x="174" y="0" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600" fill="#F3C8B2">14.4%</text>
     </g>
     <g transform="translate(472, 150)">
-      <rect x="0" y="-9" width="10" height="10" rx="3" fill="#F59E0B" />
-      <text x="18" y="0" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="13" fill="#E2E8F0">TypeScript</text>
-      <text x="174" y="0" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600" fill="#BAE6FD">10.3%</text>
+      <rect x="0" y="-9" width="10" height="10" rx="3" fill="#DB754C" />
+      <text x="18" y="0" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="13" fill="#EDE4EA">TypeScript</text>
+      <text x="174" y="0" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600" fill="#F3C8B2">10.4%</text>
     </g>
     <g transform="translate(662, 150)">
-      <rect x="0" y="-9" width="10" height="10" rx="3" fill="#2D6A4F" />
-      <text x="18" y="0" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="13" fill="#E2E8F0">HTML</text>
-      <text x="174" y="0" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600" fill="#BAE6FD">7.3%</text>
+      <rect x="0" y="-9" width="10" height="10" rx="3" fill="#947984" />
+      <text x="18" y="0" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="13" fill="#EDE4EA">HTML</text>
+      <text x="174" y="0" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600" fill="#F3C8B2">7.6%</text>
     </g>
 </svg>
