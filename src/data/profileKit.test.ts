@@ -75,4 +75,16 @@ test('deliverables on disk pass every winter-cabin compliance check', () => {
     true,
     `Failed checks: ${JSON.stringify(result.checks.filter((c) => !c.ok))}`
   );
+  assert.equal(
+    cardSvgs['card-mental-health.svg'].includes('Mental-Health-Detection-Model'),
+    true
+  );
+  assert.equal(
+    readmeOnDisk.includes('github.com/HarshitBaghel420/Brouser_Buddy</a>'),
+    true
+  );
+  assert.equal(
+    readmeOnDisk.includes('github.com/HarshitBaghel420/Rotoscope</a>'),
+    true
+  );
 });

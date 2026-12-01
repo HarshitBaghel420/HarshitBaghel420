@@ -32,12 +32,13 @@ function buildDescriptionCard({
 
   const starBadge =
     typeof starCount === 'number'
-      ? `<g transform="translate(116, 234)">
+      ? `<g transform="translate(88, 234)">
       <polygon points="6,0 7.8,3.8 12,4.4 9,7.3 9.7,11.5 6,9.5 2.3,11.5 3,7.3 0,4.4 4.2,3.8" fill="#FBBF24" />
       <text x="16" y="10" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="600" fill="#FBBF24">${starCount}</text>
     </g>`
       : '';
 
+  const rightFontSize = footerRight.length > 25 ? 10 : 11;
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 270" width="430" height="270" role="img" aria-label="${escapeXml(title)}">
   <rect x="1" y="1" width="428" height="268" rx="18" ry="18" fill="#13233F" stroke="#3B6998" stroke-width="1.5" />
 
@@ -61,18 +62,26 @@ function buildDescriptionCard({
 
   <line x1="28" y1="220" x2="402" y2="220" stroke="#3B6998" stroke-opacity="0.38" stroke-width="1" />
 
-  <text x="28" y="244" font-family="'JetBrains Mono', monospace" font-size="11.5" fill="#BAE6FD">
+  <text x="28" y="244" font-family="'JetBrains Mono', monospace" font-size="11" fill="#BAE6FD">
     ${escapeXml(footerLeft)}
   </text>
   ${starBadge}
-  <text x="402" y="244" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="600" fill="${accentColor}">
+  <text x="402" y="244" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="${rightFontSize}" font-weight="600" fill="${accentColor}">
     ${escapeXml(footerRight)}
   </text>
 </svg>
 `;
 }
 
-function buildCompactCard({ eyebrow, title, lines, footer, starCount = null }) {
+function buildCompactCard({
+  eyebrow,
+  title,
+  titleSize = 15.5,
+  lines,
+  footerLeft,
+  footerRight = 'Repo ->',
+  starCount = null,
+}) {
   const body = lines
     .map(
       (line, i) =>
@@ -96,15 +105,18 @@ function buildCompactCard({ eyebrow, title, lines, footer, starCount = null }) {
   </text>
   ${starEl}
 
-  <text x="22" y="56" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="15.5" font-weight="700" fill="#FBBF24">
+  <text x="22" y="56" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="${titleSize}" font-weight="700" fill="#FBBF24">
     ${escapeXml(title)}
   </text>
 
   ${body}
 
   <line x1="22" y1="130" x2="262" y2="130" stroke="#3B6998" stroke-opacity="0.35" />
-  <text x="22" y="150" font-family="'JetBrains Mono', monospace" font-size="11" fill="#BAE6FD">
-    ${escapeXml(footer)}
+  <text x="22" y="150" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#BAE6FD">
+    ${escapeXml(footerLeft)}
+  </text>
+  <text x="262" y="150" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="600" fill="#FBBF24">
+    ${escapeXml(footerRight)}
   </text>
 </svg>
 `;
@@ -242,8 +254,8 @@ function main() {
         'and freezes idle tabs locally to reclaim',
         'gigabytes of RAM with zero network calls.',
       ],
-      footerLeft: 'JavaScript · Chrome APIs',
-      footerRight: 'Brouser_Buddy ->',
+      footerLeft: 'JavaScript · Chrome',
+      footerRight: 'HarshitBaghel420/Brouser_Buddy ->',
     }),
     'card-tabpulse-img.svg': buildTabPulseImgCard(tabpulseB64),
     'card-rotoscope-img.svg': buildRotoscopeImgCard(rotoscopeB64),
@@ -257,7 +269,7 @@ function main() {
         'clean contrast thresholding and edge flow.',
       ],
       footerLeft: 'Python · OpenCV',
-      footerRight: 'Rotoscope ->',
+      footerRight: 'HarshitBaghel420/Rotoscope ->',
     }),
     'card-nl2sql-desc.svg': buildDescriptionCard({
       eyebrow: '03 · ENTERPRISE NL2SQL',
@@ -271,17 +283,19 @@ function main() {
       ],
       footerLeft: 'Python ·',
       starCount: 2,
-      footerRight: 'Explore Repo ->',
+      footerRight: 'itsHarshDabas/Repo ->',
     }),
     'card-nl2sql-img.svg': buildNl2SqlImgCard(),
     'card-mental-health.svg': buildCompactCard({
       eyebrow: 'AI / NLP',
-      title: 'Mental-Health-Detection',
+      title: 'Mental-Health-Detection-Model',
+      titleSize: 13.5,
       lines: [
         'NLP classifier detecting early',
         'signals of anxiety & depression.',
       ],
-      footer: 'Jupyter Notebook',
+      footerLeft: 'Jupyter Notebook',
+      footerRight: 'itsHarshDabas ->',
       starCount: 5,
     }),
     'card-daily-notebook.svg': buildCompactCard({
@@ -291,7 +305,8 @@ function main() {
         'Daily life tracker for habits,',
         'ideas, and structured reflections.',
       ],
-      footer: 'TypeScript',
+      footerLeft: 'TypeScript',
+      footerRight: 'Open Repo ->',
     }),
     'card-portfolio.svg': buildCompactCard({
       eyebrow: 'WEB PORTFOLIO',
@@ -300,7 +315,8 @@ function main() {
         'Interactive engineering showcase',
         'deployed live on Vercel.',
       ],
-      footer: 'Next.js / Vercel',
+      footerLeft: 'Next.js / Vercel',
+      footerRight: 'Visit Site ->',
     }),
   };
 

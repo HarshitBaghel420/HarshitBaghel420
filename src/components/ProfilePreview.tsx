@@ -262,7 +262,7 @@ export function ProfilePreview() {
               Featured Projects
             </h2>
 
-            <div className="space-y-4">
+            <div className="space-y-6">
               {ZIGZAG_PROJECTS.map((proj) => {
                 const pair = ZIGZAG_ASSETS[proj.id];
                 const descEl = (
@@ -299,43 +299,65 @@ export function ProfilePreview() {
                 );
 
                 return (
-                  <div
-                    key={proj.id}
-                    className="grid grid-cols-1 gap-4 md:grid-cols-2"
-                  >
-                    {proj.imageFirst ? (
-                      <>
-                        {imgEl}
-                        {descEl}
-                      </>
-                    ) : (
-                      <>
-                        {descEl}
-                        {imgEl}
-                      </>
-                    )}
+                  <div key={proj.id} className="space-y-2">
+                    <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
+                      {proj.imageFirst ? (
+                        <>
+                          {imgEl}
+                          {descEl}
+                        </>
+                      ) : (
+                        <>
+                          {descEl}
+                          {imgEl}
+                        </>
+                      )}
+                    </div>
+                    <div className="text-center">
+                      <a
+                        href={proj.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 font-mono text-xs text-[#93C5FD] hover:text-[#FBBF24] transition-colors"
+                      >
+                        <span>{proj.repoLabel}</span>
+                        <ExternalLink className="h-3 w-3" aria-hidden="true" />
+                      </a>
+                    </div>
                   </div>
                 );
               })}
             </div>
 
             {/* Compact 3-Card Row */}
-            <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
               {COMPACT_PROJECTS.map((proj) => (
-                <a
-                  key={proj.id}
-                  href={proj.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label={proj.name}
-                  className="block transition-transform hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FBBF24] rounded-[18px]"
-                >
-                  <img
-                    src={COMPACT_ASSETS[proj.id]}
-                    alt={proj.name}
-                    className="block w-full h-auto"
-                  />
-                </a>
+                <div key={proj.id} className="space-y-1.5">
+                  <a
+                    href={proj.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={proj.name}
+                    className="block transition-transform hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FBBF24] rounded-[18px]"
+                  >
+                    <img
+                      src={COMPACT_ASSETS[proj.id]}
+                      alt={proj.name}
+                      className="block w-full h-auto"
+                    />
+                  </a>
+                  <div className="text-center">
+                    <a
+                      href={proj.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 font-mono text-[10px] text-[#93C5FD] hover:text-[#FBBF24] transition-colors max-w-full"
+                    >
+                      <span className="break-all">{proj.repoLabel}</span>
+                      <ExternalLink className="h-2.5 w-2.5 shrink-0" aria-hidden="true" />
+                    </a>
+                  </div>
+                </div>
               ))}
             </div>
           </div>

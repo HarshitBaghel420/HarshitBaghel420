@@ -59,6 +59,8 @@ focus:
   <a href="https://github.com/HarshitBaghel420/Brouser_Buddy">
     <img src="./assets/card-tabpulse-img.svg" alt="TabPulse (Brouser_Buddy) — preview" width="48%" />
   </a>
+  <br />
+  <sub>Repository: <a href="https://github.com/HarshitBaghel420/Brouser_Buddy">github.com/HarshitBaghel420/Brouser_Buddy</a></sub>
 </p>
 
 <p align="center">
@@ -69,6 +71,8 @@ focus:
   <a href="https://github.com/HarshitBaghel420/Rotoscope">
     <img src="./assets/card-rotoscope-desc.svg" alt="Rotoscope — description" width="48%" />
   </a>
+  <br />
+  <sub>Repository: <a href="https://github.com/HarshitBaghel420/Rotoscope">github.com/HarshitBaghel420/Rotoscope</a></sub>
 </p>
 
 <p align="center">
@@ -79,6 +83,8 @@ focus:
   <a href="https://github.com/itsHarshDabas/Intelligent-Data-Dictionary-Agent">
     <img src="./assets/card-nl2sql-img.svg" alt="Intelligent-Data-Dictionary-Agent — preview" width="48%" />
   </a>
+  <br />
+  <sub>Repository: <a href="https://github.com/itsHarshDabas/Intelligent-Data-Dictionary-Agent">github.com/itsHarshDabas/Intelligent-Data-Dictionary-Agent</a></sub>
 </p>
 
 <p align="center">
@@ -91,6 +97,8 @@ focus:
   <a href="https://portfolio-lovat-xi-2ueo7qkxry.vercel.app/">
     <img src="./assets/card-portfolio.svg" alt="Personal Portfolio" width="32%" />
   </a>
+  <br />
+  <sub>Links: <a href="https://github.com/itsHarshDabas/Mental-Health-Detection-Model">itsHarshDabas/Mental-Health-Detection-Model</a> · <a href="https://github.com/HarshitBaghel420/daily-notebook">HarshitBaghel420/daily-notebook</a> · <a href="https://portfolio-lovat-xi-2ueo7qkxry.vercel.app/">portfolio-lovat-xi-2ueo7qkxry.vercel.app</a></sub>
 </p>
 
 ---

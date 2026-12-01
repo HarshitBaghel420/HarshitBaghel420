@@ -11,6 +11,7 @@ export interface ZigzagProject {
   id: string;
   name: string;
   url: string;
+  repoLabel: string;
   description: string;
   stack: string;
   stars?: number;
@@ -24,6 +25,7 @@ export interface CompactProject {
   id: string;
   name: string;
   url: string;
+  repoLabel: string;
   description: string;
   stack: string;
   stars?: number;
@@ -145,6 +147,7 @@ export const ZIGZAG_PROJECTS: ZigzagProject[] = [
     id: 'tabpulse',
     name: 'TabPulse (Brouser_Buddy)',
     url: 'https://github.com/HarshitBaghel420/Brouser_Buddy',
+    repoLabel: 'github.com/HarshitBaghel420/Brouser_Buddy',
     description:
       'Tab health at a glance for Brave & Chrome. Groups tabs by domain, detects duplicates, and freezes idle tabs locally to reclaim gigabytes of RAM with zero network calls.',
     stack: 'JavaScript · Chrome APIs',
@@ -157,6 +160,7 @@ export const ZIGZAG_PROJECTS: ZigzagProject[] = [
     id: 'rotoscope',
     name: 'Rotoscope',
     url: 'https://github.com/HarshitBaghel420/Rotoscope',
+    repoLabel: 'github.com/HarshitBaghel420/Rotoscope',
     description:
       'Stylized silhouette and rotoscope filter that transforms portraits and video frames into bold two-tone graphic keyframes with clean contrast thresholding and edge flow.',
     stack: 'Python · OpenCV',
@@ -169,6 +173,7 @@ export const ZIGZAG_PROJECTS: ZigzagProject[] = [
     id: 'intelligent-data-dictionary-agent',
     name: 'Intelligent-Data-Dictionary-Agent',
     url: 'https://github.com/itsHarshDabas/Intelligent-Data-Dictionary-Agent',
+    repoLabel: 'github.com/itsHarshDabas/Intelligent-Data-Dictionary-Agent',
     description:
       'Full-stack NL2SQL app to connect enterprise databases, generate data docs, and query schemas in plain English.',
     stack: 'Python',
@@ -185,6 +190,7 @@ export const COMPACT_PROJECTS: CompactProject[] = [
     id: 'mental-health-detection-model',
     name: 'Mental-Health-Detection-Model',
     url: 'https://github.com/itsHarshDabas/Mental-Health-Detection-Model',
+    repoLabel: 'itsHarshDabas/Mental-Health-Detection-Model',
     description:
       'AI-powered NLP model to detect early indicators of anxiety and depression from text.',
     stack: 'Jupyter Notebook',
@@ -196,6 +202,7 @@ export const COMPACT_PROJECTS: CompactProject[] = [
     id: 'daily-notebook',
     name: 'daily-notebook',
     url: 'https://github.com/HarshitBaghel420/daily-notebook',
+    repoLabel: 'HarshitBaghel420/daily-notebook',
     description:
       'Daily life tracker app designed to capture habits, ideas, and structured reflections.',
     stack: 'TypeScript',
@@ -206,6 +213,7 @@ export const COMPACT_PROJECTS: CompactProject[] = [
     id: 'personal-portfolio',
     name: 'Personal Portfolio',
     url: 'https://portfolio-lovat-xi-2ueo7qkxry.vercel.app/',
+    repoLabel: 'portfolio-lovat-xi-2ueo7qkxry.vercel.app',
     description:
       'Personal web portfolio showcasing projects, engineering notes, and interactive builds.',
     stack: 'Next.js / Vercel',
@@ -247,7 +255,7 @@ export function generateReadmeMarkdown(): string {
       ? `${imgAnchor}\n  &nbsp;\n${descAnchor}`
       : `${descAnchor}\n  &nbsp;\n${imgAnchor}`;
 
-    return `<p align="center">\n${pair}\n</p>`;
+    return `<p align="center">\n${pair}\n  <br />\n  <sub>Repository: <a href="${proj.url}">${proj.repoLabel}</a></sub>\n</p>`;
   }).join('\n\n');
 
   const compactRow = COMPACT_PROJECTS.map(
@@ -255,6 +263,10 @@ export function generateReadmeMarkdown(): string {
     <img src="${proj.cardPath}" alt="${proj.name}" width="32%" />
   </a>`
   ).join('\n');
+
+  const compactLinks = COMPACT_PROJECTS.map(
+    (proj) => `<a href="${proj.url}">${proj.repoLabel}</a>`
+  ).join(' · ');
 
   return `<div align="center">
   <img src="./assets/winter-hero.svg" alt="${PROFILE_INFO.name} — ${PROFILE_INFO.motto}" width="100%" />
@@ -296,6 +308,8 @@ ${zigzagRows}
 
 <p align="center">
 ${compactRow}
+  <br />
+  <sub>Links: ${compactLinks}</sub>
 </p>
 
 ---

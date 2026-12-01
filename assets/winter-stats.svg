@@ -48,7 +48,7 @@
     Top Languages
   </text>
   <text x="472" y="58" font-family="'JetBrains Mono', monospace" font-size="11" fill="#93C5FD">
-    Owned repositories language distribution
+    Language distribution across owned repos
   </text>
 
   <rect x="472" y="86" width="368" height="12" rx="6" fill="#0B172A" />
