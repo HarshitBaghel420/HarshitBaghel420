@@ -54,15 +54,15 @@ focus:
 ### Featured Projects
 
 <p align="center">
-  <a href="https://github.com/HarshitBaghel420/Brouser_Buddy">
-    <img src="./assets/card-tabpulse-desc.svg" alt="TabPulse (Brouser_Buddy) — description" width="48%" />
+  <a href="https://github.com/HarshitBaghel420/Browser_Buddy">
+    <img src="./assets/card-tabpulse-desc.svg" alt="TabPulse (Browser_Buddy) — description" width="48%" />
   </a>
   &nbsp;
-  <a href="https://github.com/HarshitBaghel420/Brouser_Buddy">
-    <img src="./assets/card-tabpulse-img.svg" alt="TabPulse (Brouser_Buddy) — preview" width="48%" />
+  <a href="https://github.com/HarshitBaghel420/Browser_Buddy">
+    <img src="./assets/card-tabpulse-img.svg" alt="TabPulse (Browser_Buddy) — preview" width="48%" />
   </a>
   <br />
-  <sub>Repository: <a href="https://github.com/HarshitBaghel420/Brouser_Buddy">github.com/HarshitBaghel420/Brouser_Buddy</a></sub>
+  <sub>Repository: <a href="https://github.com/HarshitBaghel420/Brouser_Buddy">github.com/HarshitBaghel420/Browser_Buddy</a></sub>
 </p>
 
 <p align="center">
