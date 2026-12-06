@@ -12,7 +12,7 @@ import cardMentalHealthUrl from '../../assets/card-mental-health.svg';
 import cardDailyNotebookUrl from '../../assets/card-daily-notebook.svg';
 import cardPortfolioUrl from '../../assets/card-portfolio.svg';
 import {
-  ABOUT_YAML,
+  CABIN_LOG,
   COMPACT_PROJECTS,
   PROFILE_INFO,
   SOCIAL_LINKS,
@@ -22,7 +22,7 @@ import {
 import { WinterStatsCards } from './WinterStatsCards';
 
 const TYPING_LINES = [
-  'Always write your ideas',
+  PROFILE_INFO.motto,
   'C++ | MERN Stack | SQL | AI Systems',
   'TabPulse | Rotoscope | NL2SQL | Next.js',
 ];
@@ -132,13 +132,6 @@ export function ProfilePreview() {
             </a>
           </p>
         </div>
-        <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-[#DAA48D] font-mono">
-          <span className="whitespace-nowrap">Curvy SVG Cards</span>
-          <span aria-hidden="true">·</span>
-          <span className="whitespace-nowrap">3 Zigzag Rows + 3 Compact</span>
-          <span aria-hidden="true">·</span>
-          <span className="whitespace-nowrap">1 End Divider</span>
-        </div>
       </div>
 
       {/* GitHub Markdown Canvas */}
@@ -157,16 +150,20 @@ export function ProfilePreview() {
           <div className="overflow-hidden rounded-[18px]">
             <img
               src={heroGifUrl}
-              alt={`${PROFILE_INFO.name} — ${PROFILE_INFO.motto}`}
+              alt=""
               className="block w-full h-auto"
             />
           </div>
 
           {/* 2. Typing Bio SVG Preview */}
           <div className="flex flex-col items-center justify-center py-1 text-center">
+            <h2 className="mb-2 font-display text-2xl font-bold text-[#F7ECE5] sm:text-3xl">
+              {PROFILE_INFO.displayName}
+            </h2>
+            <span className="sr-only">{PROFILE_INFO.motto}</span>
             <p
               className="min-h-[1.75rem] font-mono text-base font-semibold tracking-wide text-[#E9A773] sm:text-lg"
-              aria-live="off"
+              aria-hidden="true"
             >
               {visibleText}
               <span
@@ -198,21 +195,87 @@ export function ProfilePreview() {
             })}
           </div>
 
-          {/* 4. Cabin Log — Intro YAML */}
           <div className="space-y-3">
-            <h2 className="font-display text-lg font-semibold text-[#F7ECE5] border-b border-[#7F6678]/35 pb-2">
-              Cabin Log — Intro
-            </h2>
-            <pre className="overflow-x-auto rounded-xl border border-[#7F6678]/45 bg-[#22192B] p-4 font-mono text-xs leading-relaxed text-[#EDE4EA] sm:text-sm">
-              <code>{ABOUT_YAML}</code>
-            </pre>
+            <h3 className="font-display text-lg font-semibold text-[#F7ECE5] border-b border-[#7F6678]/35 pb-2">
+              Cabin Log
+            </h3>
+            <p className="max-w-prose text-sm leading-relaxed text-[#EDE4EA]">{CABIN_LOG}</p>
           </div>
 
-          {/* 5. Tech Stack Table */}
+          <div className="space-y-5">
+            <h3 className="font-display text-lg font-semibold text-[#F7ECE5] border-b border-[#7F6678]/35 pb-2">
+              Featured Projects
+            </h3>
+
+            <div className="space-y-6">
+              {ZIGZAG_PROJECTS.map((proj) => {
+                const pair = ZIGZAG_ASSETS[proj.id];
+                const descEl = (
+                  <img src={pair.desc} alt="" className="block w-full h-auto" />
+                );
+                const imgEl = (
+                  <img src={pair.img} alt={proj.previewAlt} className="block w-full h-auto" />
+                );
+
+                return (
+                  <div key={proj.id} className="space-y-3">
+                    <h4 className="font-display text-base font-semibold text-[#F7ECE5]">
+                      {proj.url ? (
+                        <a
+                          href={proj.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-[#E9A773] underline decoration-[#7F6678] underline-offset-4 hover:decoration-current"
+                        >
+                          {proj.name}
+                        </a>
+                      ) : proj.name}
+                    </h4>
+                    <p className="max-w-prose text-sm leading-relaxed text-[#EDE4EA]">
+                      {proj.description} <strong className="text-[#F3C8B2]">{proj.stack}</strong>
+                    </p>
+                    <div className="grid grid-cols-2 gap-2 sm:gap-4">
+                      {proj.imageFirst ? <>{imgEl}{descEl}</> : <>{descEl}{imgEl}</>}
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+
+            <div className="space-y-3">
+              <h4 className="font-display text-base font-semibold text-[#F7ECE5]">More Projects</h4>
+              <ul className="list-disc space-y-1 pl-5 text-sm leading-relaxed text-[#EDE4EA]">
+                {COMPACT_PROJECTS.map((project) => (
+                  <li key={project.id}>
+                    <a
+                      href={project.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="font-semibold text-[#E9A773] underline decoration-[#7F6678] underline-offset-4 hover:decoration-current"
+                    >
+                      {project.name}
+                    </a>
+                    {' — '}{project.description}
+                  </li>
+                ))}
+              </ul>
+              <div className="grid grid-cols-3 gap-2 sm:gap-4">
+                {COMPACT_PROJECTS.map((project) => (
+                  <img
+                    key={project.id}
+                    src={COMPACT_ASSETS[project.id]}
+                    alt=""
+                    className="block w-full h-auto"
+                  />
+                ))}
+              </div>
+            </div>
+          </div>
+
           <div className="space-y-3">
-            <h2 className="font-display text-lg font-semibold text-[#F7ECE5] border-b border-[#7F6678]/35 pb-2">
+            <h3 className="font-display text-lg font-semibold text-[#F7ECE5] border-b border-[#7F6678]/35 pb-2">
               Tech Stack
-            </h2>
+            </h3>
             <div className="overflow-x-auto rounded-xl border border-[#7F6678]/45 bg-[#22192B]/55">
               <table className="w-full border-collapse text-left text-sm">
                 <thead>
@@ -266,119 +329,11 @@ export function ProfilePreview() {
 
           <hr className="border-[#7F6678]/30" />
 
-          {/* 6. Featured Projects: 3 Alternating Zigzag Rows + Compact 3-Card Row */}
-          <div className="space-y-5">
-            <h2 className="font-display text-lg font-semibold text-[#F7ECE5] border-b border-[#7F6678]/35 pb-2">
-              Featured Projects
-            </h2>
-
-            <div className="space-y-6">
-              {ZIGZAG_PROJECTS.map((proj) => {
-                const pair = ZIGZAG_ASSETS[proj.id];
-                const descEl = (
-                  <a
-                    key={`${proj.id}-desc`}
-                    href={proj.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={`${proj.name} project details`}
-                    className="block transition-transform hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E9A773] rounded-[18px]"
-                  >
-                    <img
-                      src={pair.desc}
-                      alt={`${proj.name} — description`}
-                      className="block w-full h-auto"
-                    />
-                  </a>
-                );
-                const imgEl = (
-                  <a
-                    key={`${proj.id}-img`}
-                    href={proj.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={`${proj.name} visual preview`}
-                    className="block transition-transform hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E9A773] rounded-[18px]"
-                  >
-                    <img
-                      src={pair.img}
-                      alt={`${proj.name} — preview`}
-                      className="block w-full h-auto"
-                    />
-                  </a>
-                );
-
-                return (
-                  <div key={proj.id} className="space-y-2">
-                    <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
-                      {proj.imageFirst ? (
-                        <>
-                          {imgEl}
-                          {descEl}
-                        </>
-                      ) : (
-                        <>
-                          {descEl}
-                          {imgEl}
-                        </>
-                      )}
-                    </div>
-                    <div className="text-center">
-                      <a
-                        href={proj.url}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1.5 font-mono text-xs text-[#DAA48D] hover:text-[#E9A773] transition-colors"
-                      >
-                        <span>{proj.repoLabel}</span>
-                        <ExternalLink className="h-3 w-3" aria-hidden="true" />
-                      </a>
-                    </div>
-                  </div>
-                );
-              })}
-            </div>
-
-            {/* Compact 3-Card Row */}
-            <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
-              {COMPACT_PROJECTS.map((proj) => (
-                <div key={proj.id} className="space-y-1.5">
-                  <a
-                    href={proj.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={proj.name}
-                    className="block transition-transform hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E9A773] rounded-[18px]"
-                  >
-                    <img
-                      src={COMPACT_ASSETS[proj.id]}
-                      alt={proj.name}
-                      className="block w-full h-auto"
-                    />
-                  </a>
-                  <div className="text-center">
-                    <a
-                      href={proj.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 font-mono text-[10px] text-[#DAA48D] hover:text-[#E9A773] transition-colors max-w-full"
-                    >
-                      <span className="break-all">{proj.repoLabel}</span>
-                      <ExternalLink className="h-2.5 w-2.5 shrink-0" aria-hidden="true" />
-                    </a>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-
-          <hr className="border-[#7F6678]/30" />
-
           {/* 7. GitHub Winter Analytics */}
           <div className="space-y-3">
-            <h2 className="font-display text-lg font-semibold text-[#F7ECE5] border-b border-[#7F6678]/35 pb-2">
+            <h3 className="font-display text-lg font-semibold text-[#F7ECE5] border-b border-[#7F6678]/35 pb-2">
               GitHub Winter Analytics
-            </h2>
+            </h3>
             <WinterStatsCards />
           </div>
 
@@ -386,7 +341,7 @@ export function ProfilePreview() {
           <div className="pt-2 overflow-hidden rounded-lg">
             <img
               src={dividerSvgUrl}
-              alt="Minimalist winter cabin pixel divider"
+              alt=""
               className="block w-full h-auto"
             />
           </div>

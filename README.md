@@ -1,14 +1,12 @@
 <div align="center">
-  <img src="./assets/winter-hero.gif" alt="HARSHIT BAGHEL — Always write your ideas" width="100%" />
+  <img src="./assets/winter-hero.gif" alt="" width="100%" />
 </div>
 
-<br />
+<h1 align="center">Harshit Baghel</h1>
 
-<div align="center">
-  <a href="https://github.com/HarshitBaghel420">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=E9A773&center=true&vCenter=true&width=640&lines=Always+write+your+ideas;C%2B%2B+%7C+MERN+Stack+%7C+SQL+%7C+AI+Systems;TabPulse+%7C+Rotoscope+%7C+NL2SQL+%7C+Next.js" alt="Always write your ideas" />
-  </a>
-</div>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=E9A773&center=true&vCenter=true&width=640&lines=Always+write+your+ideas;C%2B%2B+%7C+MERN+Stack+%7C+SQL+%7C+AI+Systems;TabPulse+%7C+Rotoscope+%7C+NL2SQL+%7C+Next.js" alt="Always write your ideas" />
+</p>
 
 <div align="center">
   <a href="https://portfolio-lovat-xi-2ueo7qkxry.vercel.app/">
@@ -25,87 +23,61 @@
   </a>
 </div>
 
-<br />
+## Cabin Log
 
-### Cabin Log — Intro
+I build tools that make everyday work easier, from managing a crowded browser to exploring a database in plain English. I also experiment with computer vision and build full-stack apps with MERN.
 
-```yaml
-name: Harshit Baghel
-handle: "@HarshitBaghel420"
-motto: "Always write your ideas"
-stack: C++ · MERN · SQL · Python · TypeScript
-focus:
-  - Browser Tools & Systems (TabPulse / Brouser_Buddy)
-  - Computer Vision & Creative Pipelines (Rotoscope)
-  - Full-Stack MERN, NL2SQL & Applied AI Apps
-```
+## Featured Projects
 
-### Tech Stack
+### [TabPulse](https://github.com/HarshitBaghel420/Browser_buddy)
+
+A Chromium extension that groups tabs by domain, finds duplicates, and freezes idle tabs without sending browsing data over the network. **JavaScript · Chrome APIs**
+
+<p align="center">
+  <img src="./assets/card-tabpulse-desc.svg" alt="" width="48%" />
+  <img src="./assets/card-tabpulse-img.svg" alt="TabPulse popup showing tab counts, estimated memory savings, and controls for idle tabs." width="48%" />
+</p>
+
+### Rotoscope
+
+An OpenCV filter that turns portraits and video frames into high-contrast, two-tone silhouettes. **Python · OpenCV**
+
+<p align="center">
+  <img src="./assets/card-rotoscope-img.svg" alt="A portrait rendered in two contrasting tones by Rotoscope." width="48%" />
+  <img src="./assets/card-rotoscope-desc.svg" alt="" width="48%" />
+</p>
+
+### [Intelligent Data Dictionary Agent](https://github.com/itsHarshDabas/Intelligent-Data-Dictionary-Agent)
+
+A workspace that documents database schemas and turns plain-English questions into SQL queries. **Python · SQL**
+
+<p align="center">
+  <img src="./assets/card-nl2sql-desc.svg" alt="" width="48%" />
+  <img src="./assets/card-nl2sql-img.svg" alt="Diagram showing how database schema context helps the agent translate a question into SQL." width="48%" />
+</p>
+
+### More Projects
+
+- [Mental Health Detection Model](https://github.com/itsHarshDabas/Mental-Health-Detection-Model) — An NLP experiment that classifies text for signs of anxiety and depression.
+- [Daily Notebook](https://github.com/HarshitBaghel420/daily-notebook) — A journal for tracking habits, saving ideas, and reflecting on the day.
+- [Personal Portfolio](https://portfolio-lovat-xi-2ueo7qkxry.vercel.app/) — Personal web portfolio showcasing projects, engineering notes, and interactive builds.
+
+<p align="center">
+  <img src="./assets/card-mental-health.svg" alt="" width="32%" />
+  <img src="./assets/card-daily-notebook.svg" alt="" width="32%" />
+  <img src="./assets/card-portfolio.svg" alt="" width="32%" />
+</p>
+
+## Tech Stack
 
 | Domain | Technologies |
 | :--- | :--- |
-| **Languages** | <img src="https://skillicons.dev/icons?i=cpp,py,ts,js,html,css&theme=dark" alt="C++, Python, TypeScript, JavaScript, HTML5, CSS3" /> |
-| **MERN & Web Frameworks** | <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,nextjs,tailwind&theme=dark" alt="MongoDB, Express.js, React, Node.js, Next.js, Tailwind CSS" /> |
-| **SQL, Databases & AI / ML** | <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,pytorch,tensorflow&theme=dark" alt="PostgreSQL, MySQL, SQLite, PyTorch, TensorFlow" /> |
-| **Tools & Dev Environment** | <img src="https://skillicons.dev/icons?i=git,github,docker,postman,linux,vscode&theme=dark" alt="Git, GitHub, Docker, Postman, Linux, VS Code" /> |
+| **Languages** | <img src="https://skillicons.dev/icons?i=cpp,py,ts,js,html,css&theme=dark" width="168" alt="" /><br />C++ · Python · TypeScript · JavaScript · HTML5 · CSS3 |
+| **MERN & Web Frameworks** | <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,nextjs,tailwind&theme=dark" width="168" alt="" /><br />MongoDB · Express.js · React · Node.js · Next.js · Tailwind CSS |
+| **SQL, Databases & AI / ML** | <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,pytorch,tensorflow&theme=dark" width="168" alt="" /><br />PostgreSQL · MySQL · SQLite · PyTorch · TensorFlow |
+| **Tools & Dev Environment** | <img src="https://skillicons.dev/icons?i=git,github,docker,postman,linux,vscode&theme=dark" width="168" alt="" /><br />Git · GitHub · Docker · Postman · Linux · VS Code |
 
----
-
-### Featured Projects
-
-<p align="center">
-  <a href="https://github.com/HarshitBaghel420/Browser_Buddy">
-    <img src="./assets/card-tabpulse-desc.svg" alt="TabPulse (Browser_Buddy) — description" width="48%" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/HarshitBaghel420/Browser_Buddy">
-    <img src="./assets/card-tabpulse-img.svg" alt="TabPulse (Browser_Buddy) — preview" width="48%" />
-  </a>
-  <br />
-  <sub>Repository: <a href="https://github.com/HarshitBaghel420/Brouser_Buddy">github.com/HarshitBaghel420/Browser_Buddy</a></sub>
-</p>
-
-<p align="center">
-  <a href="https://github.com/HarshitBaghel420/Rotoscope">
-    <img src="./assets/card-rotoscope-img.svg" alt="Rotoscope — preview" width="48%" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/HarshitBaghel420/Rotoscope">
-    <img src="./assets/card-rotoscope-desc.svg" alt="Rotoscope — description" width="48%" />
-  </a>
-  <br />
-  <sub>Repository: <a href="https://github.com/HarshitBaghel420/Rotoscope">github.com/HarshitBaghel420/Rotoscope</a></sub>
-</p>
-
-<p align="center">
-  <a href="https://github.com/itsHarshDabas/Intelligent-Data-Dictionary-Agent">
-    <img src="./assets/card-nl2sql-desc.svg" alt="Intelligent-Data-Dictionary-Agent — description" width="48%" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/itsHarshDabas/Intelligent-Data-Dictionary-Agent">
-    <img src="./assets/card-nl2sql-img.svg" alt="Intelligent-Data-Dictionary-Agent — preview" width="48%" />
-  </a>
-  <br />
-  <sub>Repository: <a href="https://github.com/itsHarshDabas/Intelligent-Data-Dictionary-Agent">github.com/itsHarshDabas/Intelligent-Data-Dictionary-Agent</a></sub>
-</p>
-
-<p align="center">
-  <a href="https://github.com/itsHarshDabas/Mental-Health-Detection-Model">
-    <img src="./assets/card-mental-health.svg" alt="Mental-Health-Detection-Model" width="32%" />
-  </a>
-  <a href="https://github.com/HarshitBaghel420/daily-notebook">
-    <img src="./assets/card-daily-notebook.svg" alt="daily-notebook" width="32%" />
-  </a>
-  <a href="https://portfolio-lovat-xi-2ueo7qkxry.vercel.app/">
-    <img src="./assets/card-portfolio.svg" alt="Personal Portfolio" width="32%" />
-  </a>
-  <br />
-  <sub>Links: <a href="https://github.com/itsHarshDabas/Mental-Health-Detection-Model">itsHarshDabas/Mental-Health-Detection-Model</a> · <a href="https://github.com/HarshitBaghel420/daily-notebook">HarshitBaghel420/daily-notebook</a> · <a href="https://portfolio-lovat-xi-2ueo7qkxry.vercel.app/">portfolio-lovat-xi-2ueo7qkxry.vercel.app</a></sub>
-</p>
-
----
-
-### GitHub Winter Analytics
+## GitHub Winter Analytics
 
 <p align="center">
   <img src="./assets/winter-stats.svg" alt="Harshit Baghel Winter Summary & Top Languages" width="100%" />
@@ -122,7 +94,7 @@ focus:
 <br />
 
 <div align="center">
-  <img src="./assets/winter-divider.svg" alt="Winter cabin divider" width="100%" />
+  <img src="./assets/winter-divider.svg" alt="" width="100%" />
 </div>
 
 <div align="center">

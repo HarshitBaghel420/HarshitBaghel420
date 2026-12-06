@@ -6,7 +6,7 @@
   <rect x="402" y="28" width="3" height="3" fill="#DAA48D" opacity="0.4" />
 
   <text x="28" y="38" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.2" fill="#DAA48D">
-    03 · ENTERPRISE NL2SQL
+    ENTERPRISE NL2SQL
   </text>
 
   <text x="28" y="68" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="17.5" font-weight="700" fill="#E9A773">
@@ -32,6 +32,6 @@
       <text x="16" y="10" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="600" fill="#E9A773">2</text>
     </g>
   <text x="402" y="244" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="600" fill="#E9A773">
-    itsHarshDabas/Repo -&gt;
+    Schema to SQL
   </text>
 </svg>

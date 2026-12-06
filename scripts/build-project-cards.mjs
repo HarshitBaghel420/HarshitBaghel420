@@ -79,7 +79,7 @@ function buildCompactCard({
   titleSize = 15.5,
   lines,
   footerLeft,
-  footerRight = 'Repo ->',
+  footerRight,
   starCount = null,
 }) {
   const body = lines
@@ -246,21 +246,20 @@ function main() {
 
   const outputs = {
     'card-tabpulse-desc.svg': buildDescriptionCard({
-      eyebrow: '01 · BROWSER EXTENSION',
-      title: 'TabPulse (Brouser_Buddy)',
+      eyebrow: 'BROWSER EXTENSION',
+      title: 'TabPulse',
       lines: [
-        'Tab health at a glance for Brave & Chrome.',
-        'Groups tabs by domain, detects duplicates,',
-        'and freezes idle tabs locally to reclaim',
-        'gigabytes of RAM with zero network calls.',
+        'Group tabs by domain and spot duplicates.',
+        'Freeze idle tabs to reduce memory use.',
+        'Everything runs locally in your browser.',
       ],
       footerLeft: 'JavaScript · Chrome',
-      footerRight: 'HarshitBaghel420/Brouser_Buddy ->',
+      footerRight: 'Browser_buddy',
     }),
     'card-tabpulse-img.svg': buildTabPulseImgCard(tabpulseB64),
     'card-rotoscope-img.svg': buildRotoscopeImgCard(rotoscopeB64),
     'card-rotoscope-desc.svg': buildDescriptionCard({
-      eyebrow: '02 · COMPUTER VISION',
+      eyebrow: 'COMPUTER VISION',
       title: 'Rotoscope',
       lines: [
         'Stylized silhouette and rotoscope filter',
@@ -269,10 +268,10 @@ function main() {
         'clean contrast thresholding and edge flow.',
       ],
       footerLeft: 'Python · OpenCV',
-      footerRight: 'HarshitBaghel420/Rotoscope ->',
+      footerRight: 'Portraits & video',
     }),
     'card-nl2sql-desc.svg': buildDescriptionCard({
-      eyebrow: '03 · ENTERPRISE NL2SQL',
+      eyebrow: 'ENTERPRISE NL2SQL',
       title: 'Intelligent-Data-Dictionary-Agent',
       titleSize: 17.5,
       lines: [
@@ -283,7 +282,7 @@ function main() {
       ],
       footerLeft: 'Python ·',
       starCount: 2,
-      footerRight: 'itsHarshDabas/Repo ->',
+      footerRight: 'Schema to SQL',
     }),
     'card-nl2sql-img.svg': buildNl2SqlImgCard(),
     'card-mental-health.svg': buildCompactCard({
@@ -295,7 +294,7 @@ function main() {
         'signals of anxiety & depression.',
       ],
       footerLeft: 'Jupyter Notebook',
-      footerRight: 'itsHarshDabas ->',
+      footerRight: 'Text classification',
       starCount: 5,
     }),
     'card-daily-notebook.svg': buildCompactCard({
@@ -306,7 +305,7 @@ function main() {
         'ideas, and structured reflections.',
       ],
       footerLeft: 'TypeScript',
-      footerRight: 'Open Repo ->',
+      footerRight: 'Habits & notes',
     }),
     'card-portfolio.svg': buildCompactCard({
       eyebrow: 'WEB PORTFOLIO',
@@ -316,7 +315,7 @@ function main() {
         'deployed live on Vercel.',
       ],
       footerLeft: 'Next.js / Vercel',
-      footerRight: 'Visit Site ->',
+      footerRight: 'Live portfolio',
     }),
   };
 

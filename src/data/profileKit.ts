@@ -10,9 +10,9 @@ export interface SocialLink {
 export interface ZigzagProject {
   id: string;
   name: string;
-  url: string;
-  repoLabel: string;
+  url?: string;
   description: string;
+  previewAlt: string;
   stack: string;
   stars?: number;
   category: string;
@@ -25,7 +25,6 @@ export interface CompactProject {
   id: string;
   name: string;
   url: string;
-  repoLabel: string;
   description: string;
   stack: string;
   stars?: number;
@@ -55,6 +54,7 @@ export const WINTER_PALETTE = {
 
 export const PROFILE_INFO = {
   name: 'HARSHIT BAGHEL',
+  displayName: 'Harshit Baghel',
   githubUsername: 'HarshitBaghel420',
   githubHandle: '@HarshitBaghel420',
   githubUrl: 'https://github.com/HarshitBaghel420',
@@ -63,7 +63,6 @@ export const PROFILE_INFO = {
   linkedinUrl: 'https://www.linkedin.com/in/harshit-baghel-5039a0381/',
   leetcodeUrl: 'https://leetcode.com/Footsurebead',
   leetcodeHandle: 'Footsurebead',
-  roleSummary: 'C++ · MERN · SQL · AI & Systems Builder',
 } as const;
 
 export const SOCIAL_LINKS: SocialLink[] = [
@@ -136,7 +135,7 @@ export const TECH_STACK: TechCategory[] = [
     category: 'SQL, Databases & AI / ML',
     items: [
       { id: 'postgres', label: 'PostgreSQL' },
-      { id: 'mysql', label: 'MySQL (SQL)' },
+      { id: 'mysql', label: 'MySQL' },
       { id: 'sqlite', label: 'SQLite' },
       { id: 'pytorch', label: 'PyTorch' },
       { id: 'tensorflow', label: 'TensorFlow' },
@@ -162,11 +161,11 @@ export const TECH_STACK: TechCategory[] = [
 export const ZIGZAG_PROJECTS: ZigzagProject[] = [
   {
     id: 'tabpulse',
-    name: 'TabPulse (Brouser_Buddy)',
-    url: 'https://github.com/HarshitBaghel420/Brouser_Buddy',
-    repoLabel: 'github.com/HarshitBaghel420/Brouser_Buddy',
+    name: 'TabPulse',
+    url: 'https://github.com/HarshitBaghel420/Browser_buddy',
     description:
-      'Tab health at a glance for Brave & Chrome. Groups tabs by domain, detects duplicates, and freezes idle tabs locally to reclaim gigabytes of RAM with zero network calls.',
+      'A Chromium extension that groups tabs by domain, finds duplicates, and freezes idle tabs without sending browsing data over the network.',
+    previewAlt: 'TabPulse popup showing tab counts, estimated memory savings, and controls for idle tabs.',
     stack: 'JavaScript · Chrome APIs',
     category: 'Browser Extension',
     imageFirst: false,
@@ -176,10 +175,9 @@ export const ZIGZAG_PROJECTS: ZigzagProject[] = [
   {
     id: 'rotoscope',
     name: 'Rotoscope',
-    url: 'https://github.com/HarshitBaghel420/Rotoscope',
-    repoLabel: 'github.com/HarshitBaghel420/Rotoscope',
     description:
-      'Stylized silhouette and rotoscope filter that transforms portraits and video frames into bold two-tone graphic keyframes with clean contrast thresholding and edge flow.',
+      'An OpenCV filter that turns portraits and video frames into high-contrast, two-tone silhouettes.',
+    previewAlt: 'A portrait rendered in two contrasting tones by Rotoscope.',
     stack: 'Python · OpenCV',
     category: 'Computer Vision',
     imageFirst: true,
@@ -188,12 +186,12 @@ export const ZIGZAG_PROJECTS: ZigzagProject[] = [
   },
   {
     id: 'intelligent-data-dictionary-agent',
-    name: 'Intelligent-Data-Dictionary-Agent',
+    name: 'Intelligent Data Dictionary Agent',
     url: 'https://github.com/itsHarshDabas/Intelligent-Data-Dictionary-Agent',
-    repoLabel: 'github.com/itsHarshDabas/Intelligent-Data-Dictionary-Agent',
     description:
-      'Full-stack NL2SQL app to connect enterprise databases, generate data docs, and query schemas in plain English.',
-    stack: 'Python',
+      'A workspace that documents database schemas and turns plain-English questions into SQL queries.',
+    previewAlt: 'Diagram showing how database schema context helps the agent translate a question into SQL.',
+    stack: 'Python · SQL',
     stars: 2,
     category: 'Enterprise NL2SQL',
     imageFirst: false,
@@ -205,11 +203,10 @@ export const ZIGZAG_PROJECTS: ZigzagProject[] = [
 export const COMPACT_PROJECTS: CompactProject[] = [
   {
     id: 'mental-health-detection-model',
-    name: 'Mental-Health-Detection-Model',
+    name: 'Mental Health Detection Model',
     url: 'https://github.com/itsHarshDabas/Mental-Health-Detection-Model',
-    repoLabel: 'itsHarshDabas/Mental-Health-Detection-Model',
     description:
-      'AI-powered NLP model to detect early indicators of anxiety and depression from text.',
+      'An NLP experiment that classifies text for signs of anxiety and depression.',
     stack: 'Jupyter Notebook',
     stars: 5,
     category: 'AI / NLP',
@@ -217,11 +214,10 @@ export const COMPACT_PROJECTS: CompactProject[] = [
   },
   {
     id: 'daily-notebook',
-    name: 'daily-notebook',
+    name: 'Daily Notebook',
     url: 'https://github.com/HarshitBaghel420/daily-notebook',
-    repoLabel: 'HarshitBaghel420/daily-notebook',
     description:
-      'Daily life tracker app designed to capture habits, ideas, and structured reflections.',
+      'A journal for tracking habits, saving ideas, and reflecting on the day.',
     stack: 'TypeScript',
     category: 'Productivity',
     cardPath: './assets/card-daily-notebook.svg',
@@ -229,8 +225,7 @@ export const COMPACT_PROJECTS: CompactProject[] = [
   {
     id: 'personal-portfolio',
     name: 'Personal Portfolio',
-    url: 'https://portfolio-lovat-xi-2ueo7qkxry.vercel.app/',
-    repoLabel: 'portfolio-lovat-xi-2ueo7qkxry.vercel.app',
+    url: PROFILE_INFO.portfolioUrl,
     description:
       'Personal web portfolio showcasing projects, engineering notes, and interactive builds.',
     stack: 'Next.js / Vercel',
@@ -245,14 +240,8 @@ export const TYPING_BIO_URL =
 export const STREAK_CARD_URL =
   'https://streak-stats.demolab.com/?user=HarshitBaghel420&background=22192B&border=7F6678&border_radius=18&stroke=7F6678&ring=E9A773&fire=DB754C&currStreakLabel=E9A773&sideLabels=EDE4EA&currStreakNum=F7ECE5&sideNums=F7ECE5&dates=DAA48D';
 
-export const ABOUT_YAML = `name: Harshit Baghel
-handle: "@HarshitBaghel420"
-motto: "Always write your ideas"
-stack: C++ · MERN · SQL · Python · TypeScript
-focus:
-  - Browser Tools & Systems (TabPulse / Brouser_Buddy)
-  - Computer Vision & Creative Pipelines (Rotoscope)
-  - Full-Stack MERN, NL2SQL & Applied AI Apps`;
+export const CABIN_LOG =
+  'I build tools that make everyday work easier, from managing a crowded browser to exploring a database in plain English. I also experiment with computer vision and build full-stack apps with MERN.';
 
 export function generateReadmeMarkdown(): string {
   const badges = SOCIAL_LINKS.map(
@@ -261,79 +250,70 @@ export function generateReadmeMarkdown(): string {
   </a>`
   ).join('\n');
 
-  const zigzagRows = ZIGZAG_PROJECTS.map((proj) => {
-    const descAnchor = `  <a href="${proj.url}">
-    <img src="${proj.descCardPath}" alt="${proj.name} — description" width="48%" />
-  </a>`;
-    const imgAnchor = `  <a href="${proj.url}">
-    <img src="${proj.imgCardPath}" alt="${proj.name} — preview" width="48%" />
-  </a>`;
+  const zigzagRows = ZIGZAG_PROJECTS.map((project) => {
+    const title = project.url ? `[${project.name}](${project.url})` : project.name;
+    const descriptionCard = `  <img src="${project.descCardPath}" alt="" width="48%" />`;
+    const previewCard = `  <img src="${project.imgCardPath}" alt="${project.previewAlt}" width="48%" />`;
+    const cards = project.imageFirst ? [previewCard, descriptionCard] : [descriptionCard, previewCard];
 
-    const pair = proj.imageFirst
-      ? `${imgAnchor}\n  &nbsp;\n${descAnchor}`
-      : `${descAnchor}\n  &nbsp;\n${imgAnchor}`;
+    return `### ${title}
 
-    return `<p align="center">\n${pair}\n  <br />\n  <sub>Repository: <a href="${proj.url}">${proj.repoLabel}</a></sub>\n</p>`;
+${project.description} **${project.stack}**
+
+<p align="center">
+${cards.join('\n')}
+</p>`;
   }).join('\n\n');
 
-  const compactRow = COMPACT_PROJECTS.map(
-    (proj) => `  <a href="${proj.url}">
-    <img src="${proj.cardPath}" alt="${proj.name}" width="32%" />
-  </a>`
+  const compactCards = COMPACT_PROJECTS.map(
+    (project) => `  <img src="${project.cardPath}" alt="" width="32%" />`
   ).join('\n');
 
   const compactLinks = COMPACT_PROJECTS.map(
-    (proj) => `<a href="${proj.url}">${proj.repoLabel}</a>`
-  ).join(' · ');
+    (project) => `- [${project.name}](${project.url}) — ${project.description}`
+  ).join('\n');
+
+  const techRows = TECH_STACK.map(({ category, skillIconsUrl, items }) =>
+    `| **${category}** | <img src="${skillIconsUrl}" width="168" alt="" /><br />${items.map(({ label }) => label).join(' · ')} |`
+  ).join('\n');
 
   return `<div align="center">
-  <img src="./assets/winter-hero.gif" alt="${PROFILE_INFO.name} — ${PROFILE_INFO.motto}" width="100%" />
+  <img src="./assets/winter-hero.gif" alt="" width="100%" />
 </div>
 
-<br />
+<h1 align="center">${PROFILE_INFO.displayName}</h1>
 
-<div align="center">
-  <a href="${PROFILE_INFO.githubUrl}">
-    <img src="${TYPING_BIO_URL}" alt="${PROFILE_INFO.motto}" />
-  </a>
-</div>
+<p align="center">
+  <img src="${TYPING_BIO_URL}" alt="${PROFILE_INFO.motto}" />
+</p>
 
 <div align="center">
 ${badges}
 </div>
 
-<br />
+## Cabin Log
 
-### Cabin Log — Intro
+${CABIN_LOG}
 
-\`\`\`yaml
-${ABOUT_YAML}
-\`\`\`
-
-### Tech Stack
-
-| Domain | Technologies |
-| :--- | :--- |
-| **Languages** | <img src="${TECH_STACK[0].skillIconsUrl}" alt="C++, Python, TypeScript, JavaScript, HTML5, CSS3" /> |
-| **MERN & Web Frameworks** | <img src="${TECH_STACK[1].skillIconsUrl}" alt="MongoDB, Express.js, React, Node.js, Next.js, Tailwind CSS" /> |
-| **SQL, Databases & AI / ML** | <img src="${TECH_STACK[2].skillIconsUrl}" alt="PostgreSQL, MySQL, SQLite, PyTorch, TensorFlow" /> |
-| **Tools & Dev Environment** | <img src="${TECH_STACK[3].skillIconsUrl}" alt="Git, GitHub, Docker, Postman, Linux, VS Code" /> |
-
----
-
-### Featured Projects
+## Featured Projects
 
 ${zigzagRows}
 
+### More Projects
+
+${compactLinks}
+
 <p align="center">
-${compactRow}
-  <br />
-  <sub>Links: ${compactLinks}</sub>
+${compactCards}
 </p>
 
----
+## Tech Stack
 
-### GitHub Winter Analytics
+| Domain | Technologies |
+| :--- | :--- |
+${techRows}
+
+## GitHub Winter Analytics
 
 <p align="center">
   <img src="./assets/winter-stats.svg" alt="Harshit Baghel Winter Summary & Top Languages" width="100%" />
@@ -350,7 +330,7 @@ ${compactRow}
 <br />
 
 <div align="center">
-  <img src="./assets/winter-divider.svg" alt="Winter cabin divider" width="100%" />
+  <img src="./assets/winter-divider.svg" alt="" width="100%" />
 </div>
 
 <div align="center">
@@ -384,8 +364,8 @@ export function auditKitCompliance(files: {
     'https://portfolio-lovat-xi-2ueo7qkxry.vercel.app/',
     'https://www.linkedin.com/in/harshit-baghel-5039a0381/',
     'https://leetcode.com/Footsurebead',
-    'https://github.com/HarshitBaghel420/Brouser_Buddy',
-    'https://github.com/HarshitBaghel420/Rotoscope',
+    'https://github.com/HarshitBaghel420/Browser_buddy',
+    './assets/card-rotoscope-img.svg',
     'Mental-Health-Detection-Model',
     'Intelligent-Data-Dictionary-Agent',
     'daily-notebook',
@@ -463,7 +443,7 @@ export function auditKitCompliance(files: {
     {
       id: 'personal-and-links',
       label:
-        'All personal details, TabPulse/Brouser_Buddy, Rotoscope & projects included',
+        'Profile links, TabPulse, Rotoscope, and other projects included',
       ok: missingRequired.length === 0,
       detail:
         missingRequired.length > 0

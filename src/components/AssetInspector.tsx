@@ -64,7 +64,7 @@ const INSPECTOR_ITEMS = [
   {
     id: 'tabpulse-desc',
     title: 'assets/card-tabpulse-desc.svg',
-    meta: '430 × 270 viewBox · rx="18" Zigzag Row 1 Left · TabPulse (Brouser_Buddy)',
+    meta: '430 × 270 viewBox · rx="18" Zigzag Row 1 Left · TabPulse',
     url: cardTabpulseDescUrl,
     raw: cardTabpulseDescRaw,
     filename: 'card-tabpulse-desc.svg',

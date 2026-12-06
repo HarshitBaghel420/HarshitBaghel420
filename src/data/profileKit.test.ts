@@ -8,7 +8,7 @@ import {
   generateReadmeMarkdown,
   TECH_STACK,
   ZIGZAG_PROJECTS,
-} from './profileKit';
+} from './profileKit.ts';
 
 const rootDir = path.resolve(import.meta.dirname, '../..');
 const readmeOnDisk = fs.readFileSync(path.join(rootDir, 'README.md'), 'utf8');
@@ -38,18 +38,31 @@ for (const file of cardFiles) {
 }
 
 test('generateReadmeMarkdown matches README.md on disk exactly', () => {
-  assert.equal(readmeOnDisk.trim(), generateReadmeMarkdown().trim());
+  assert.equal(readmeOnDisk.replaceAll('\r\n', '\n'), generateReadmeMarkdown());
+});
+
+test('the profile links to the canonical TabPulse repository', () => {
+  assert.equal(ZIGZAG_PROJECTS[0].url, 'https://github.com/HarshitBaghel420/Browser_buddy');
+  assert.match(generateReadmeMarkdown(), /\[TabPulse\]\(https:\/\/github\.com\/HarshitBaghel420\/Browser_buddy\)/);
+  assert.doesNotMatch(readmeOnDisk, /Brouser_Buddy/i);
+});
+
+test('projects without a public repository still have a title and preview', () => {
+  const markdown = generateReadmeMarkdown();
+  assert.match(markdown, /^### Rotoscope$/m);
+  assert.match(markdown, /<img src="\.\/assets\/card-rotoscope-img\.svg"/);
+  assert.doesNotMatch(markdown, /github\.com\/HarshitBaghel420\/Rotoscope/i);
 });
 
 test('zigzag projects follow alternating left/right sketch with TabPulse and Rotoscope', () => {
   assert.equal(ZIGZAG_PROJECTS.length, 3);
-  assert.equal(ZIGZAG_PROJECTS[0].name, 'TabPulse (Brouser_Buddy)');
+  assert.equal(ZIGZAG_PROJECTS[0].name, 'TabPulse');
   assert.equal(ZIGZAG_PROJECTS[0].imageFirst, false);
   assert.equal(ZIGZAG_PROJECTS[1].name, 'Rotoscope');
   assert.equal(ZIGZAG_PROJECTS[1].imageFirst, true);
   assert.equal(
     ZIGZAG_PROJECTS[2].name,
-    'Intelligent-Data-Dictionary-Agent'
+    'Intelligent Data Dictionary Agent'
   );
   assert.equal(ZIGZAG_PROJECTS[2].imageFirst, false);
   assert.equal(COMPACT_PROJECTS.length, 3);
@@ -74,14 +87,6 @@ test('deliverables on disk pass every winter-cabin compliance check', () => {
   );
   assert.equal(
     cardSvgs['card-mental-health.svg'].includes('Mental-Health-Detection-Model'),
-    true
-  );
-  assert.equal(
-    readmeOnDisk.includes('github.com/HarshitBaghel420/Brouser_Buddy</a>'),
-    true
-  );
-  assert.equal(
-    readmeOnDisk.includes('github.com/HarshitBaghel420/Rotoscope</a>'),
     true
   );
 });
