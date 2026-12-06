@@ -27,6 +27,15 @@
 
 I build tools that make everyday work easier, from managing a crowded browser to exploring a database in plain English. I also experiment with computer vision and build full-stack apps with MERN.
 
+## Tech Stack
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages** | <img src="https://skillicons.dev/icons?i=cpp,py,ts,js,html,css&theme=dark" width="168" alt="" /><br />C++ · Python · TypeScript · JavaScript · HTML5 · CSS3 |
+| **MERN & Web Frameworks** | <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,nextjs,tailwind&theme=dark" width="168" alt="" /><br />MongoDB · Express.js · React · Node.js · Next.js · Tailwind CSS |
+| **SQL, Databases & AI / ML** | <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,pytorch,tensorflow&theme=dark" width="168" alt="" /><br />PostgreSQL · MySQL · SQLite · PyTorch · TensorFlow |
+| **Tools & Dev Environment** | <img src="https://skillicons.dev/icons?i=git,github,docker,postman,linux,vscode&theme=dark" width="168" alt="" /><br />Git · GitHub · Docker · Postman · Linux · VS Code |
+
 ## Featured Projects
 
 ### [TabPulse](https://github.com/HarshitBaghel420/Browser_buddy)
@@ -68,15 +77,6 @@ A workspace that documents database schemas and turns plain-English questions in
   <img src="./assets/card-portfolio.svg" alt="" width="32%" />
 </p>
 
-## Tech Stack
-
-| Domain | Technologies |
-| :--- | :--- |
-| **Languages** | <img src="https://skillicons.dev/icons?i=cpp,py,ts,js,html,css&theme=dark" width="168" alt="" /><br />C++ · Python · TypeScript · JavaScript · HTML5 · CSS3 |
-| **MERN & Web Frameworks** | <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,nextjs,tailwind&theme=dark" width="168" alt="" /><br />MongoDB · Express.js · React · Node.js · Next.js · Tailwind CSS |
-| **SQL, Databases & AI / ML** | <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,pytorch,tensorflow&theme=dark" width="168" alt="" /><br />PostgreSQL · MySQL · SQLite · PyTorch · TensorFlow |
-| **Tools & Dev Environment** | <img src="https://skillicons.dev/icons?i=git,github,docker,postman,linux,vscode&theme=dark" width="168" alt="" /><br />Git · GitHub · Docker · Postman · Linux · VS Code |
-
 ## GitHub Winter Analytics
 
 <p align="center">
@@ -94,7 +94,7 @@ A workspace that documents database schemas and turns plain-English questions in
 <br />
 
 <div align="center">
-  <img src="./assets/winter-divider.svg" alt="" width="100%" />
+  <img src="./assets/winter-divider.svg" alt="Two bundled-up figures toss snowballs beside a cabin in falling snow." width="100%" />
 </div>
 
 <div align="center">

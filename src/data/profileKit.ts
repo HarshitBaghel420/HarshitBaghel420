@@ -243,6 +243,8 @@ export const STREAK_CARD_URL =
 export const CABIN_LOG =
   'I build tools that make everyday work easier, from managing a crowded browser to exploring a database in plain English. I also experiment with computer vision and build full-stack apps with MERN.';
 
+export const WINTER_DIVIDER_ALT = 'Two bundled-up figures toss snowballs beside a cabin in falling snow.';
+
 export function generateReadmeMarkdown(): string {
   const badges = SOCIAL_LINKS.map(
     (s) => `  <a href="${s.url}">
@@ -295,6 +297,12 @@ ${badges}
 
 ${CABIN_LOG}
 
+## Tech Stack
+
+| Domain | Technologies |
+| :--- | :--- |
+${techRows}
+
 ## Featured Projects
 
 ${zigzagRows}
@@ -306,12 +314,6 @@ ${compactLinks}
 <p align="center">
 ${compactCards}
 </p>
-
-## Tech Stack
-
-| Domain | Technologies |
-| :--- | :--- |
-${techRows}
 
 ## GitHub Winter Analytics
 
@@ -330,7 +332,7 @@ ${techRows}
 <br />
 
 <div align="center">
-  <img src="./assets/winter-divider.svg" alt="" width="100%" />
+  <img src="./assets/winter-divider.svg" alt="${WINTER_DIVIDER_ALT}" width="100%" />
 </div>
 
 <div align="center">

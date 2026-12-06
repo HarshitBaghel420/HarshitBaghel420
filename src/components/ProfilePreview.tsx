@@ -17,6 +17,7 @@ import {
   PROFILE_INFO,
   SOCIAL_LINKS,
   TECH_STACK,
+  WINTER_DIVIDER_ALT,
   ZIGZAG_PROJECTS,
 } from '../data/profileKit';
 import { WinterStatsCards } from './WinterStatsCards';
@@ -202,6 +203,61 @@ export function ProfilePreview() {
             <p className="max-w-prose text-sm leading-relaxed text-[#EDE4EA]">{CABIN_LOG}</p>
           </div>
 
+          <div className="space-y-3">
+            <h3 className="font-display text-lg font-semibold text-[#F7ECE5] border-b border-[#7F6678]/35 pb-2">
+              Tech Stack
+            </h3>
+            <div className="overflow-x-auto rounded-xl border border-[#7F6678]/45 bg-[#22192B]/55">
+              <table className="w-full border-collapse text-left text-sm">
+                <thead>
+                  <tr className="border-b border-[#7F6678]/40 bg-[#22192B]">
+                    <th className="px-4 py-3 font-semibold text-[#E9A773] w-52">
+                      Domain
+                    </th>
+                    <th className="px-4 py-3 font-semibold text-[#E9A773]">
+                      Technologies
+                    </th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-[#7F6678]/30">
+                  {TECH_STACK.map((row) => (
+                    <tr key={row.category}>
+                      <td className="px-4 py-3.5 font-medium text-[#F7ECE5] align-middle">
+                        {row.category}
+                      </td>
+                      <td className="px-4 py-3.5">
+                        <div className="flex flex-wrap items-center gap-2.5">
+                          {row.items.map((tech) => {
+                            const meta = TECH_ABBR[tech.id] ?? {
+                              code: tech.label.slice(0, 2),
+                              accent: '#DAA48D',
+                            };
+                            return (
+                              <div
+                                key={tech.id}
+                                className="inline-flex items-center gap-2 rounded-lg border border-[#7F6678]/50 bg-[#22192B] px-2.5 py-1.5"
+                              >
+                                <span
+                                  className="inline-flex h-5 min-w-5 px-1 items-center justify-center rounded-xs bg-[#16101E] font-mono text-[10px] font-bold"
+                                  style={{ color: meta.accent }}
+                                >
+                                  {meta.code}
+                                </span>
+                                <span className="text-xs font-medium text-[#EDE4EA]">
+                                  {tech.label}
+                                </span>
+                              </div>
+                            );
+                          })}
+                        </div>
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+
           <div className="space-y-5">
             <h3 className="font-display text-lg font-semibold text-[#F7ECE5] border-b border-[#7F6678]/35 pb-2">
               Featured Projects
@@ -272,61 +328,6 @@ export function ProfilePreview() {
             </div>
           </div>
 
-          <div className="space-y-3">
-            <h3 className="font-display text-lg font-semibold text-[#F7ECE5] border-b border-[#7F6678]/35 pb-2">
-              Tech Stack
-            </h3>
-            <div className="overflow-x-auto rounded-xl border border-[#7F6678]/45 bg-[#22192B]/55">
-              <table className="w-full border-collapse text-left text-sm">
-                <thead>
-                  <tr className="border-b border-[#7F6678]/40 bg-[#22192B]">
-                    <th className="px-4 py-3 font-semibold text-[#E9A773] w-52">
-                      Domain
-                    </th>
-                    <th className="px-4 py-3 font-semibold text-[#E9A773]">
-                      Technologies
-                    </th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-[#7F6678]/30">
-                  {TECH_STACK.map((row) => (
-                    <tr key={row.category}>
-                      <td className="px-4 py-3.5 font-medium text-[#F7ECE5] align-middle">
-                        {row.category}
-                      </td>
-                      <td className="px-4 py-3.5">
-                        <div className="flex flex-wrap items-center gap-2.5">
-                          {row.items.map((tech) => {
-                            const meta = TECH_ABBR[tech.id] ?? {
-                              code: tech.label.slice(0, 2),
-                              accent: '#DAA48D',
-                            };
-                            return (
-                              <div
-                                key={tech.id}
-                                className="inline-flex items-center gap-2 rounded-lg border border-[#7F6678]/50 bg-[#22192B] px-2.5 py-1.5"
-                              >
-                                <span
-                                  className="inline-flex h-5 min-w-5 px-1 items-center justify-center rounded-xs bg-[#16101E] font-mono text-[10px] font-bold"
-                                  style={{ color: meta.accent }}
-                                >
-                                  {meta.code}
-                                </span>
-                                <span className="text-xs font-medium text-[#EDE4EA]">
-                                  {tech.label}
-                                </span>
-                              </div>
-                            );
-                          })}
-                        </div>
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          </div>
-
           <hr className="border-[#7F6678]/30" />
 
           {/* 7. GitHub Winter Analytics */}
@@ -341,7 +342,7 @@ export function ProfilePreview() {
           <div className="pt-2 overflow-hidden rounded-lg">
             <img
               src={dividerSvgUrl}
-              alt=""
+              alt={WINTER_DIVIDER_ALT}
               className="block w-full h-auto"
             />
           </div>

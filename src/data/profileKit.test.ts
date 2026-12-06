@@ -73,6 +73,11 @@ test('tech stack covers all 23 tools including C++, SQL, and MERN', () => {
   assert.equal(totalTools, 23);
 });
 
+test('the tech stack sits between the Cabin Log and featured projects', () => {
+  const sections = Array.from(readmeOnDisk.matchAll(/^## (.+)$/gm), ([, heading]) => heading);
+  assert.deepEqual(sections.slice(0, 3), ['Cabin Log', 'Tech Stack', 'Featured Projects']);
+});
+
 test('deliverables on disk pass every winter-cabin compliance check', () => {
   const result = auditKitCompliance({
     readme: readmeOnDisk,
