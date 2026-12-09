@@ -21,7 +21,7 @@
 
   <g transform="translate(30, 86)" font-family="'Segoe UI', Ubuntu, sans-serif">
     <text x="0" y="0" font-size="13" fill="#DAA48D">Commits (1y)</text>
-    <text x="176" y="0" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" fill="#F7ECE5">81</text>
+    <text x="176" y="0" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" fill="#F7ECE5">82</text>
 
     <text x="206" y="0" font-size="13" fill="#DAA48D">Public Repos</text>
     <text x="380" y="0" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" fill="#F7ECE5">17</text>
@@ -32,7 +32,7 @@
     <text x="176" y="38" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" fill="#E9A773">0</text>
 
     <text x="206" y="38" font-size="13" fill="#DAA48D">PRs Merged</text>
-    <text x="380" y="38" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" fill="#F7ECE5">2</text>
+    <text x="380" y="38" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" fill="#F7ECE5">3</text>
 
     <line x1="0" y1="52" x2="380" y2="52" stroke="#7F6678" stroke-opacity="0.32" />
 
